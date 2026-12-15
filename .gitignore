@@ -1,0 +1,36 @@
+# 本地 / IDE / 助手数据
+.workbuddy/
+.vscode/
+.idea/
+*.swp
+
+# 编译产物
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+build/CMakeFiles/
+build/CMakeCache.txt
+build/cmake_install.cmake
+build/Makefile
+build/*.sln
+build/*.vcxproj*
+build/windows-release/
+
+# 生成中的临时数据
+build/_bank_fix.txt
+build/_new_points.txt
+build/_new_questions.txt
+
+# 日志与缓存
+logs/
+*.log
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
+Thumbs.db

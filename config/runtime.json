@@ -1,0 +1,18 @@
+{
+  "ollama": {
+    "managed": true,
+    "version": "0.34.1",
+    "windows_amd64_sha256": "428c94622a04764b318ddf13a061898edf69e32ffa896f638ed6015fd3f33288",
+    "host": "127.0.0.1:11434",
+    "models_dir": "models/ollama",
+    "cloud_disabled": true,
+    "keep_alive": "10m",
+    "num_parallel": 1,
+    "max_loaded_models": 1,
+    "max_queue": 32
+  },
+  "models": {
+    "chat": "qwen3:8b",
+    "embedding": "qwen3-embedding:0.6b"
+  }
+}

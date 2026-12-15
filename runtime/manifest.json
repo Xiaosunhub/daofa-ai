@@ -1,0 +1,15 @@
+{
+  "ollama": {
+    "version": "0.34.1",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.34.1/ollama-windows-amd64.zip",
+    "sha256": "428c94622a04764b318ddf13a061898edf69e32ffa896f638ed6015fd3f33288"
+  },
+  "sqlite_vec": {
+    "version": "0.1.9",
+    "url": "https://github.com/asg017/sqlite-vec/releases/download/v0.1.9/sqlite-vec-0.1.9-loadable-windows-x86_64.tar.gz"
+  },
+  "tesseract_data": {
+    "chi_sim": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/chi_sim.traineddata",
+    "eng": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/eng.traineddata"
+  }
+}
