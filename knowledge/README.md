@@ -6,7 +6,7 @@
 
 ### JSON（权威数据源，推荐编辑）
 
-- `questions/daofa_bank.json` —— **题目库**（498 题：329 单选 / 16 多选 / 100 判断 / 10 填空 / 43 简答）
+- `questions/daofa_bank.json` —— **题目库**（497 题：328 单选 / 16 多选 / 100 判断 / 10 填空 / 43 简答）
   - 覆盖：初中统编版七～九年级逐框 + 小学道德与法治 + 高中思想政治（必修+选必）+ 大学思政课
   - 结构：`{meta, questions:[{type, typeName, stem, aliases[], options[], answer, explanation}]}`
     - `aliases` 为同义题干（对应旧 txt 的 `题干;;题干2`）；`options` 为选项数组

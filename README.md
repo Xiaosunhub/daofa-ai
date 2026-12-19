@@ -11,7 +11,7 @@
 include/daofa_ai.h                  ← 整个库就这一个文件，拷走即用
 web/index.html                      ← 网页版（单文件，无 CDN、无后端，内置两份库）
 examples/demo.cpp                   ← 20 行最小 C++ 示例
-knowledge/questions/daofa_bank.json ← 题目库（498 题，JSON 权威数据源，精确命中，C++ 自动加载；同名 .txt 为兼容快照）
+knowledge/questions/daofa_bank.json ← 题目库（497 题，JSON 权威数据源，精确命中，C++ 自动加载；同名 .txt 为兼容快照）
 knowledge/points/daofa_points.json  ← 知识点库（377 条，JSON 权威数据源，模糊检索+详细解析，自动加载；同名 .txt 为兼容快照）
 daofa-ai.zip                        ← 上面五项 + 本 README 的分发包
 CMakeLists.txt                      ← 可选，INTERFACE 库 daofa::ollama
@@ -99,7 +99,7 @@ void       clearKbPreferences();
 
 库内置**两份**初中《道德与法治》知识数据，网页版 `web/index.html` 已把两份都内嵌：
 
-1. **题目库** `knowledge/questions/daofa_bank.json`（兼容快照 `daofa_bank.txt`）：498 题（329 单选 / 16 多选 / 100 判断 / 10 填空 / 43 简答），覆盖**小学道德与法治、初中七～九年级（统编版逐框）、高中思想政治（必修 1-4 + 选择性必修）、大学思政课（思修法治 / 马原 / 毛概 / 习概 / 史纲）**全学段——负责**精确命中**，给标准答案，判断题 100% 正确。JSON 结构：`{meta, questions:[{type, typeName, stem, aliases, options, answer, explanation}]}`。
+1. **题目库** `knowledge/questions/daofa_bank.json`（兼容快照 `daofa_bank.txt`）：497 题（328 单选 / 16 多选 / 100 判断 / 10 填空 / 43 简答），覆盖**小学道德与法治、初中七～九年级（统编版逐框）、高中思想政治（必修 1-4 + 选择性必修）、大学思政课（思修法治 / 马原 / 毛概 / 习概 / 史纲）**全学段——负责**精确命中**，给标准答案，判断题 100% 正确。JSON 结构：`{meta, questions:[{type, typeName, stem, aliases, options, answer, explanation}]}`。
 2. **知识点库** `knowledge/points/daofa_points.json`（兼容快照 `daofa_points.txt`）：377 条知识点——初中按统编版逐单元、逐课、逐框覆盖七～九年级全部框题（152 条）；另覆盖**小学道德与法治**（59 条，按一至六年级细化）、**高中思想政治**（92 条，必修 1-4 + 选择性必修 1-3 全覆盖）与**大学思政课**（74 条，马原/毛概/习概/思修/史纲）——负责**模糊检索**，命中后返回**成段详细解析**。JSON 结构：`{meta, points:[{topic, aliases, category, detail}]}`。
 
 > **JSON 是权威数据源**：C++ 加载器自动识别 `.json`/`.txt`（优先 `.json`），网页注入脚本 `build/inject_kb.js` 也优先读 JSON。改库后运行 `node build/txt_to_json.js`（或反向 `json_to_txt.js`）→ `node build/inject_kb.js` 即可同步。网页「知识库」页可下载这两份 JSON。详见 `knowledge/README.md`。
