@@ -6,7 +6,7 @@
 
 ### JSON（权威数据源，推荐编辑）
 
-- `questions/daofa_bank.json` —— **题目库**（497 题：328 单选 / 16 多选 / 100 判断 / 10 填空 / 43 简答）
+- `questions/daofa_bank.json` —— **题目库**（544 题：368 单选 / 16 多选 / 107 判断 / 10 填空 / 43 简答）
   - 覆盖：初中统编版七～九年级逐框 + 小学道德与法治 + 高中思想政治（必修+选必）+ 大学思政课
   - 结构：`{meta, questions:[{type, typeName, stem, aliases[], options[], answer, explanation}]}`
     - `aliases` 为同义题干（对应旧 txt 的 `题干;;题干2`）；`options` 为选项数组
@@ -28,6 +28,7 @@
    - `node build/json_to_txt.js`（JSON → txt，保留原 `#` 注释位置）
    - 或反向：`node build/txt_to_json.js`（txt → JSON）
 3. 校验：`node build/check_bank.js`、`node build/check_points.js`、数据行一致性 `node build/check_roundtrip.js`。
+   可选：新增题目后可运行 `node build/add_aliases.js` 自动补同义问法别名（如「…是____」→ 去掉「是」的短问法），只添加与已有键无冲突的别名，保证不改变答案。
 4. 注入网页：`node build/inject_kb.js` —— 优先从 JSON 读取，把库内嵌进 `web/index.html`
    的 `KB_RAW` / `KB_POINTS_RAW`（行格式）与 `KB_BANK_JSON` / `KB_POINTS_JSON`（JSON 原文）。
 5. 网页「知识库」页提供「↓ 题库 JSON / ↓ 知识点 JSON」下载按钮，导出当前内嵌 JSON。

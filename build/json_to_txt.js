@@ -39,6 +39,11 @@ function collectComments(lines) {
 function emit(linesOut, blocks, idx) {
   (blocks.get(idx) || []).forEach(c => linesOut.push(c));
 }
+// 写文件前去掉尾部空行：避免每运行一次就多累积一个空行
+function writeLines(p, lines) {
+  while (lines.length && String(lines[lines.length - 1]).trim() === '') lines.pop();
+  fs.writeFileSync(p, lines.join('\n') + '\n', 'utf8');
+}
 
 // ---------- 题库 ----------
 const bankBlocks = collectComments(readLines(bankTxt));
@@ -51,7 +56,7 @@ bank.questions.forEach((q, i) => {
     (q.options || []).join(';'), q.answer, q.explanation || ''].join('|'));
 });
 emit(bankLines, bankBlocks, bank.questions.length);
-fs.writeFileSync(bankTxt, bankLines.join('\n') + '\n', 'utf8');
+writeLines(bankTxt, bankLines);
 
 // ---------- 知识点 ----------
 const pointBlocks = collectComments(readLines(pointsTxt));
@@ -62,7 +67,7 @@ points.points.forEach((p, i) => {
   pointLines.push([p.topic, (p.aliases || []).join(';'), p.category || '', p.detail].join('|'));
 });
 emit(pointLines, pointBlocks, points.points.length);
-fs.writeFileSync(pointsTxt, pointLines.join('\n') + '\n', 'utf8');
+writeLines(pointsTxt, pointLines);
 
 console.log('已生成:', path.relative(root, bankTxt), '-', bank.questions.length, '题');
 console.log('已生成:', path.relative(root, pointsTxt), '-', points.points.length, '条知识点');

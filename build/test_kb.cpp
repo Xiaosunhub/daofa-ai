@@ -39,6 +39,15 @@ int main() {
         const auto r = daofa::kbLookup("我国的根本政治制度是什么");
         check(r.found, "sc-rephrase", r.formatted);
     }
+    // 2b) 别名短问法命中（题干去尾词生成的 aliases）
+    {
+        const auto r = daofa::kbLookup("我国的根本政治制度");
+        check(r.found && r.formatted.find("人民代表大会制度") != std::string::npos, "alias-short", r.formatted);
+    }
+    {
+        const auto r = daofa::kbLookup("公民的人身自由");
+        check(r.found, "alias-short-2", r.formatted);
+    }
     // 3) 判断题
     {
         const auto r = daofa::kbLookup("宪法具有最高的法律效力，是其他法律的立法基础和立法依据");
