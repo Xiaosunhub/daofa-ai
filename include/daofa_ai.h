@@ -1139,9 +1139,17 @@ inline std::string kbNormalizeCore(const std::string& s, bool keepAlnum) {
     return out;
 }
 
-/// 题干归一化：去空白、去标点、去字母数字、去疑问/填空词，使「同一道题的不同说法」能精确命中。
+/// 题干归一化：去空白、去标点、去疑问/填空词，使「同一道题的不同说法」能精确命中。
+/// 纯中文题干按原逻辑剔除字母数字（兼容道法题库）；含英文字母的题干（英语题库）保留字母数字并忽略大小写。
 inline std::string kbNormalizeStem(const std::string& s) {
-    std::string out = kbNormalizeCore(s, /*keepAlnum=*/false);
+    bool hasAsciiLetter = false;
+    for (char c : s) {
+        if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z')) { hasAsciiLetter = true; break; }
+    }
+    std::string out = kbNormalizeCore(s, /*keepAlnum=*/hasAsciiLetter);
+    if (hasAsciiLetter) {
+        for (char& c : out) if (c >= 'A' && c <= 'Z') c = static_cast<char>(c - 'A' + 'a');
+    }
     // 去掉疑问 / 填空词（使「X 是什么」与「X 是 ____」等价）
     static const char* particles[] = {"____", "什么", "怎么", "怎样", "如何", "为何",
                                       "为什么", "为啥", "哪些", "多少", "几", nullptr};

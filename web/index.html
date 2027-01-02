@@ -2201,7 +2201,9 @@ function kbNormCore(s, keepAlnum){
   return out;
 }
 function kbNormStem(s){
-  let out=kbNormCore(s,false);
+  const hasEn=/[A-Za-z]/.test(s);
+  let out=kbNormCore(s,hasEn);
+  if(hasEn) out=out.toLowerCase();
   for (const w of ["____","什么","怎么","怎样","如何","为何","为什么","为啥","哪些","多少","几"]) out=out.split(w).join("");
   for (const w of ["是否正确","是不是","对吗","错吗","吗","呢","对","错"]) if(out.endsWith(w)) out=out.slice(0,out.length-w.length);
   if (out.endsWith("的有")) out=out.slice(0,-2);

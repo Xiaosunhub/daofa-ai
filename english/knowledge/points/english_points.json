@@ -1,0 +1,4457 @@
+{
+  "meta": {
+    "title": "英语智能体知识点库",
+    "description": "模糊检索知识点：主题|别名|分类|详细解析。覆盖小学至大学全学段。",
+    "version": 1,
+    "count": 409
+  },
+  "points": [
+    {
+      "topic": "26个英文字母",
+      "aliases": [
+        "字母表",
+        "ABC",
+        "字母顺序"
+      ],
+      "category": "小学·字母语音",
+      "detail": "英语共有 26 个字母，按固定顺序排列为 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z。每个字母都有大写和小写两种形式，书写时要分清占格：大写字母一律占上中两格，小写字母则分别占中格、上中格或中下格。熟记字母顺序是查词典、排列单词和书写音标的基础，建议配合字母歌反复朗读与默写。"
+    },
+    {
+      "topic": "元音字母与辅音字母",
+      "aliases": [
+        "元音字母",
+        "辅音字母",
+        "AEIOU",
+        "半元音Y"
+      ],
+      "category": "小学·字母语音",
+      "detail": "26 个字母中，A、E、I、O、U 五个是元音字母，其余 21 个是辅音字母；字母 Y 有时作辅音（yes），有时作元音（happy、my），称为半元音。注意「元音字母」和「元音音素」不是一回事：判断用 a 还是 an 要看读音，例如 an hour 中 h 不发音，hour 以元音音素开头，所以用 an。"
+    },
+    {
+      "topic": "字母书写规范",
+      "aliases": [
+        "四线三格",
+        "大小写占格",
+        "书写笔顺"
+      ],
+      "category": "小学·字母语音",
+      "detail": "英文书写使用四线三格：第一线到第二线是上格，第二线到第三线是中格，第三线到第四线是下格。大写字母占上中两格且顶第一线；小写 a、c、e、m、n、o、r、s、u、v、w、x、z 只占中格；b、d、f、h、k、l、t 占上中格；g、j、p、q、y 占中下格；i、t 的点或横在上格。字母要略向右倾斜，间距均匀，标点紧跟词后空一格。"
+    },
+    {
+      "topic": "字母本身音",
+      "aliases": [
+        "字母读音",
+        "字母名称音"
+      ],
+      "category": "小学·字母语音",
+      "detail": "每个字母都有自己的名称音，如 A /eɪ/、B /biː/、C /siː/、G /dʒiː/、J /dʒeɪ/、Q /kjuː/、W /ˈdʌbljuː/、Y /waɪ/、Z /zed/（美音 /ziː/）。读单词时我们读的是音素组合，不是把字母名称逐个拼起来；但在读缩写词（如 NBA、CEO）和拼读人名、网址时，用的正是字母名称音。"
+    },
+    {
+      "topic": "音素与音标",
+      "aliases": [
+        "48个音标",
+        "音素",
+        "国际音标IPA"
+      ],
+      "category": "小学·字母语音",
+      "detail": "音素是语音中最小的单位，音标是记录音素的符号。英语通常有 48 个音标，分为 20 个元音音素和 28 个辅音音素，写在 // 或 [] 中。元音发音时气流不受阻碍，辅音发音时气流受到唇、齿、舌等部位的阻碍。学音标能帮你看到单词就会读、听到读音就会拼，是摆脱「哑巴英语」的关键工具。"
+    },
+    {
+      "topic": "自然拼读法",
+      "aliases": [
+        "Phonics",
+        "见词能读",
+        "听音能写"
+      ],
+      "category": "小学·字母语音",
+      "detail": "自然拼读（Phonics）是建立字母（组合）与发音之间对应关系的拼读方法。例如 a 在 cat 中读 /æ/，sh 读 /ʃ/，ee 读 /iː/。掌握常见字母及字母组合的发音规律后，遇到没学过的生词也能尝试拼读，听到单词也能大致写出拼写。它与音标互补：音标给出准确标注，拼读训练快速解码能力。"
+    },
+    {
+      "topic": "开音节",
+      "aliases": [
+        "绝对开音节",
+        "相对开音节",
+        "长元音"
+      ],
+      "category": "小学·字母语音",
+      "detail": "开音节分两种：一是以元音字母结尾，如 he、no、go；二是「元音字母 + 辅音字母 + 不发音的 e」结尾，如 cake、name、bike、home、use。开音节中的元音字母通常读它本身的字母音（长音），如 a /eɪ/、e /iː/、i /aɪ/、o /əʊ/、u /juː/ 或 /uː/。记住「末尾有个哑巴 e，前面的元音读本身」这个口诀非常实用。"
+    },
+    {
+      "topic": "闭音节",
+      "aliases": [
+        "短元音",
+        "重读闭音节"
+      ],
+      "category": "小学·字母语音",
+      "detail": "闭音节以一个或多个辅音字母结尾，且中间只有一个元音字母，如 cat、bed、pig、dog、cup、map、pen。闭音节中的元音字母读短音：a /æ/、e /e/、i /ɪ/、o /ɒ/、u /ʌ/。比较 cake 与 cat、bike 与 big，就能明显听出「有 e 读长、无 e 读短」的差别，这也是判断动词加 -ing 是否双写末尾辅音的重要依据。"
+    },
+    {
+      "topic": "ee 与 ea 组合",
+      "aliases": [
+        "ee",
+        "ea",
+        "长音i"
+      ],
+      "category": "小学·字母语音",
+      "detail": "字母组合 ee 和 ea 在多数单词中读长音 /iː/，如 see、tree、feet、feel 与 tea、eat、meat、sea、read（原形）。其中 ea 有少数例外读 /e/，如 head、bread、ready、weather、heavy，需要单独记忆。发音时嘴角向两边咧开，舌位较高，声音拉长，不要读成短音 /ɪ/。"
+    },
+    {
+      "topic": "oo 组合",
+      "aliases": [
+        "oo",
+        "/uː/",
+        "/ʊ/"
+      ],
+      "category": "小学·字母语音",
+      "detail": "oo 组合有两种常见读音：长音 /uː/，如 food、moon、school、room、too、zoo；短音 /ʊ/，如 book、look、good、foot、cook、wood。可以用口诀「木头做饭看书好，oo 读短音要记牢」帮助区分。此外 blood、flood 读 /ʌ/，属于少见例外。读 /uː/ 时嘴唇收圆并向前突出，读 /ʊ/ 时嘴唇放松、音短促。"
+    },
+    {
+      "topic": "ai 与 ay 组合",
+      "aliases": [
+        "ai",
+        "ay",
+        "/eɪ/"
+      ],
+      "category": "小学·字母语音",
+      "detail": "ai 与 ay 通常都读 /eɪ/，与字母 A 的名称音相同。ai 多出现在词中，如 rain、train、wait、paint、main；ay 多出现在词尾，如 day、play、say、way、may、today。口诀「ai 在中间，ay 站末尾」。发 /eɪ/ 时由 /e/ 向 /ɪ/ 滑动，口型由半开到合，注意不要读成 /æ/。"
+    },
+    {
+      "topic": "oa 与 ow 组合",
+      "aliases": [
+        "oa",
+        "ow",
+        "/əʊ/"
+      ],
+      "category": "小学·字母语音",
+      "detail": "oa 一般出现在词中，读 /əʊ/，如 boat、coat、goat、road、soap；ow 在词尾时也常读 /əʊ/，如 snow、yellow、window、know、show。但 ow 在 cow、how、now、down、flower 中读 /aʊ/，需要按词记忆。/əʊ/ 由 /ə/ 滑向 /ʊ/，嘴唇由平展逐渐收圆。"
+    },
+    {
+      "topic": "ou 与 ow 读 /aʊ/",
+      "aliases": [
+        "ou",
+        "ow",
+        "双元音"
+      ],
+      "category": "小学·字母语音",
+      "detail": "ou 组合常读 /aʊ/，如 house、mouth、mouse、out、cloud、about；ow 在 cow、how、now、town、brown、flower 中也读 /aʊ/。发音时先张大嘴发 /a/，再快速滑向 /ʊ/，口型由大到小。注意 ought、though、through 中的 ou/ough 有特殊读音，不能套用一般规律。"
+    },
+    {
+      "topic": "th 组合",
+      "aliases": [
+        "清辅音th",
+        "浊辅音th",
+        "咬舌音"
+      ],
+      "category": "小学·字母语音",
+      "detail": "th 有两种读音：清辅音 /θ/，声带不振动，如 think、three、thank、mouth、math；浊辅音 /ð/，声带振动，如 this、that、they、the、father、mother。发这两个音时舌尖轻放在上下齿之间，气流从舌齿缝隙送出。虚词 the、this、that、they 多读浊音，数词与实词多读清音，可通过摸喉咙感受声带振动来区分。"
+    },
+    {
+      "topic": "sh 与 ch 组合",
+      "aliases": [
+        "sh",
+        "ch",
+        "/ʃ/",
+        "/tʃ/"
+      ],
+      "category": "小学·字母语音",
+      "detail": "sh 读 /ʃ/，如 ship、she、fish、wash、shop，发音时嘴唇噘起、舌尖靠近上齿龈，气流摩擦而出；ch 读 /tʃ/，如 chair、child、watch、much、cheese，先做一个 /t/ 的阻断再爆破摩擦。对比 sheep 与 cheap、ship 与 chip，体会「摩擦音」与「破擦音」的差别。少数 ch 读 /k/（school、Christmas）或 /ʃ/（machine），需单独记。"
+    },
+    {
+      "topic": "ph 与 wh 组合",
+      "aliases": [
+        "ph",
+        "wh",
+        "/f/",
+        "/w/"
+      ],
+      "category": "小学·字母语音",
+      "detail": "ph 通常读 /f/，如 phone、photo、elephant、alphabet、graph；wh 一般读 /w/，如 what、when、where、white、why。在字母 o 前，wh 常读 /h/，如 who、whose、whole；此外 hour、honest 中的 h 不发音，读音以元音开头，所以前面要用 an。掌握这些组合能显著提升拼读准确率。"
+    },
+    {
+      "topic": "辅音连缀",
+      "aliases": [
+        "bl",
+        "cl",
+        "fl",
+        "br",
+        "cr",
+        "gr",
+        "辅音丛"
+      ],
+      "category": "小学·字母语音",
+      "detail": "两个或三个辅音连在一起、中间不插元音的现象叫辅音连缀，如 black、clock、flag、bread、cry、green、street、spring。读的时候两个辅音要快速连贯，不能在中间加 /ə/，例如 black 不能读成「布莱克」式两个音节，而应只有一个音节。中文母语者尤其要避免随意添加元音的习惯。"
+    },
+    {
+      "topic": "音节",
+      "aliases": [
+        "音节划分",
+        "元音核心"
+      ],
+      "category": "小学·字母语音",
+      "detail": "音节是读音的基本单位，一个元音音素可以构成一个音节，元音是音节的核心。例如 I /aɪ/ 是一个音节，apple /ˈæpl/ 有两个音节，banana /bəˈnɑːnə/ 有三个音节，computer /kəmˈpjuːtə/ 有三个音节。数单词有几个音节，最可靠的方法是数其中的元音音素个数，而不是数字母个数。"
+    },
+    {
+      "topic": "重读音节",
+      "aliases": [
+        "重音",
+        "stress",
+        "音节轻重"
+      ],
+      "category": "小学·字母语音",
+      "detail": "多音节词中总有一个音节读得较重、较响、时间较长，这就是重读音节，音标里用 ˈ 标在重读音节前，如 'apple、ba'nana、'computer。双音节名词重音多在首音节（'table、'window），动词重音多在次音节（be'gin、for'get）。重音放错会让母语者难以听懂，朗读时要刻意练习强弱对比。"
+    },
+    {
+      "topic": "英语大小写规则",
+      "aliases": [
+        "大写",
+        "句首大写",
+        "专有名词"
+      ],
+      "category": "小学·字母语音",
+      "detail": "以下情况必须大写：句子第一个字母；人称代词 I 永远大写；人名、地名、国家、城市、街道、学校名；星期（Monday）、月份（January）、节日（Christmas）；语言与国籍（Chinese、English）；书名、标题的实词；称呼语与头衔（Mr、Miss、Dr）。普通名词如 book、teacher 在句中不必大写，除非出现在标题或句首。"
+    },
+    {
+      "topic": "数字 1-100",
+      "aliases": [
+        "基数词",
+        "one to one hundred",
+        "数字"
+      ],
+      "category": "小学·词汇",
+      "detail": "1-12 需逐个记忆：one、two、three、four、five、six、seven、eight、nine、ten、eleven、twelve；13-19 多以 -teen 结尾（thirteen、fourteen、fifteen、sixteen、seventeen、eighteen、nineteen）；整十以 -ty 结尾（twenty、thirty、forty、fifty、sixty、seventy、eighty、ninety）。21-99 用「整十 + 连字符 + 个位」，如 twenty-one、thirty-five。注意 thirteen 与 thirty、fourteen 与 forty 的重音与拼写区别。"
+    },
+    {
+      "topic": "颜色词",
+      "aliases": [
+        "colour",
+        "color",
+        "红黄蓝绿"
+      ],
+      "category": "小学·词汇",
+      "detail": "常用颜色词有 red 红、yellow 黄、blue 蓝、green 绿、orange 橙、purple 紫、pink 粉、brown 棕、black 黑、white 白、grey/gray 灰。询问颜色用 What color is it? 回答 It's red. 多个颜色并列时用 and 连接；颜色词作定语放在名词前，如 a red apple、a blue bag。orange 既可作颜色也可作水果，要靠语境判断。"
+    },
+    {
+      "topic": "家庭成员",
+      "aliases": [
+        "family",
+        "father",
+        "mother",
+        "亲属称谓"
+      ],
+      "category": "小学·词汇",
+      "detail": "核心家庭成员：father/dad 父亲、mother/mum 母亲、parents 父母、grandfather/grandpa 爷爷或外公、grandmother/grandma 奶奶或外婆、brother 兄弟、sister 姐妹、uncle 叔叔或舅舅、aunt 姑姑或阿姨、cousin 堂（表）兄弟姐妹。英语中 brother、sister 不区分长幼，要说明年龄时加 elder/younger，如 elder brother 哥哥。介绍用 This is my mother. 而不是 He is my mother."
+    },
+    {
+      "topic": "学校与文具",
+      "aliases": [
+        "school things",
+        "pen",
+        "pencil",
+        "book"
+      ],
+      "category": "小学·词汇",
+      "detail": "学校场所：school、classroom、library、playground、teacher's office、computer room；文具：pen、pencil、pencil box/pencil case、book、ruler、eraser、crayon、bag、desk、chair、blackboard。询问「这是什么」用 What's this? 回答 It's a pencil. 注意可数名词单数前必须有 a/an/the 或物主代词，不能只说 It's pencil。"
+    },
+    {
+      "topic": "身体部位",
+      "aliases": [
+        "body",
+        "head",
+        "face",
+        "五官"
+      ],
+      "category": "小学·词汇",
+      "detail": "常用词：head 头、hair 头发、face 脸、eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴、tooth 牙齿（复数 teeth）、neck 脖子、shoulder 肩膀、arm 手臂、hand 手、finger 手指、leg 腿、knee 膝盖、foot 脚（复数 feet）、toe 脚趾。表达身体不适常用 I have a headache / toothache / cold，其中 tooth→teeth、foot→feet 是不规则复数，容易考到。"
+    },
+    {
+      "topic": "动物名称",
+      "aliases": [
+        "animals",
+        "zoo",
+        "宠物"
+      ],
+      "category": "小学·词汇",
+      "detail": "常见动物：cat、dog、bird、fish、rabbit、panda、tiger、lion、elephant、monkey、bear、horse、cow、pig、duck、chicken、sheep（单复数同形）、snake、giraffe、zebra、whale、dolphin。注意 fish 表「鱼的种类」时复数为 fishes，表「鱼肉」不可数；sheep、deer 单复数同形，不能加 -s。描述能力常用 Can a bird fly? Yes, it can."
+    },
+    {
+      "topic": "食物与饮料",
+      "aliases": [
+        "food",
+        "drink",
+        "三餐"
+      ],
+      "category": "小学·词汇",
+      "detail": "食物：rice、noodles、bread、cake、hamburger、sandwich、egg、meat、beef、chicken、fish、soup、salad、dumpling；饮料：water、milk、juice、tea、coffee、Coke。三餐 breakfast、lunch、dinner/supper 前一般不加冠词，如 have breakfast。不可数名词（rice、bread、water、milk）不能直接加 -s，要表达数量需用 a glass of water、two cups of tea、some bread 等量词结构。"
+    },
+    {
+      "topic": "水果与蔬菜",
+      "aliases": [
+        "fruit",
+        "vegetable",
+        "apple",
+        "tomato"
+      ],
+      "category": "小学·词汇",
+      "detail": "水果：apple、banana、orange、pear、grape、watermelon、strawberry（复数 strawberries）、peach（复数 peaches）；蔬菜：tomato（tomatoes）、potato（potatoes）、carrot、onion、cucumber、bean。以 o 结尾的 tomato、potato、hero 加 -es，而 photo、piano、radio 只加 -s，这是常考的复数变化点。表达喜好：I like apples. 泛指一类可数名词通常用复数。"
+    },
+    {
+      "topic": "服装",
+      "aliases": [
+        "clothes",
+        "shirt",
+        "dress",
+        "wear"
+      ],
+      "category": "小学·词汇",
+      "detail": "衣物：shirt、T-shirt、coat、jacket、sweater、dress、skirt、trousers、pants、shorts、shoes、socks、hat、cap、scarf、gloves。注意 trousers、pants、shorts、shoes、socks、gloves 常以复数形式出现，说「一条裤子」要用 a pair of trousers，「两双鞋」用 two pairs of shoes。动词 wear 表「穿着」的状态，put on 表「穿上」的动作。"
+    },
+    {
+      "topic": "天气与季节",
+      "aliases": [
+        "weather",
+        "season",
+        "spring",
+        "rainy"
+      ],
+      "category": "小学·词汇",
+      "detail": "四季：spring 春、summer 夏、autumn/fall 秋、winter 冬；天气形容词：sunny、rainy、cloudy、windy、snowy、foggy、hot、warm、cool、cold。询问天气用 What's the weather like today? 或 How is the weather today? 回答 It's sunny. 注意 weather 是不可数名词，不能说 a weather 或 weathers；名词变形容词一般在词尾加 -y（rain→rainy、wind→windy、snow→snowy），sun 要双写 n 变 sunny。"
+    },
+    {
+      "topic": "星期与月份",
+      "aliases": [
+        "week",
+        "month",
+        "Monday",
+        "January"
+      ],
+      "category": "小学·词汇",
+      "detail": "星期：Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday，全部首字母大写，介词用 on，如 on Monday；月份：January、February、March、April、May、June、July、August、September、October、November、December，也全部大写，介词用 in，如 in May。询问今天星期几用 What day is it today? 询问日期用 What's the date today? 两者不要混淆。"
+    },
+    {
+      "topic": "时间表达",
+      "aliases": [
+        "time",
+        "o'clock",
+        "half past",
+        "时间读法"
+      ],
+      "category": "小学·词汇",
+      "detail": "整点用「数字 + o'clock」，如 seven o'clock；半点用 half past + 小时，如 half past six（六点半）；几点几分可直接读「小时 + 分钟」，如 seven thirty，也可用 past/to：分钟 ≤30 用 past（ten past seven 七点十分），分钟 >30 用 to（ten to eight 七点五十分，即「差十分到八点」）。15 分钟可读 a quarter，45 分钟可读 three quarters。询问用 What time is it? 或 What's the time?"
+    },
+    {
+      "topic": "交通工具",
+      "aliases": [
+        "transport",
+        "bus",
+        "subway",
+        "by"
+      ],
+      "category": "小学·词汇",
+      "detail": "常见词：bus、car、taxi、bike/bicycle、train、subway/underground、plane、ship、boat、motorbike。表达「乘某种交通工具」用 by + 单数交通工具且不加冠词，如 by bus、by bike、by plane；也可用 take a bus / ride a bike / drive a car。注意 on foot（步行）是固定搭配，不能说 by foot。特殊：in a car、on a bus 有具体冠词时介词不同。"
+    },
+    {
+      "topic": "房间与家具",
+      "aliases": [
+        "room",
+        "furniture",
+        "bedroom",
+        "kitchen"
+      ],
+      "category": "小学·词汇",
+      "detail": "房间：bedroom、living room、kitchen、bathroom、study、dining room；家具：bed、desk、chair、table、sofa、bookcase、shelf、wardrobe、fridge、TV、clock、picture。There be 句型常用来描述房间陈设：There is a bed in the bedroom. There are two chairs near the desk. 注意就近原则：be 动词与最近的名词保持一致。"
+    },
+    {
+      "topic": "职业名称",
+      "aliases": [
+        "jobs",
+        "professions",
+        "teacher",
+        "doctor"
+      ],
+      "category": "小学·词汇",
+      "detail": "常见职业：teacher、doctor、nurse、driver、farmer、worker、policeman/policewoman、cook/chef、waiter、singer、dancer、actor、artist、writer、scientist、engineer、pilot、student。询问职业用 What does your father do? 或 What is your father's job? 回答 He is a doctor. 职业单数前一般要加 a/an，如 an actor、an engineer（元音音素前用 an）。"
+    },
+    {
+      "topic": "体育运动",
+      "aliases": [
+        "sports",
+        "play football",
+        "运动"
+      ],
+      "category": "小学·词汇",
+      "detail": "运动项目：run、jump、swim、play football、play basketball、play ping-pong/table tennis、play tennis、play badminton、ride a bike、skate、ski、climb mountains。球类运动名词前不加 the，如 play football、play basketball；而乐器前要加 the，如 play the piano、play the guitar，这是最常考的固定规则。"
+    },
+    {
+      "topic": "学科名称",
+      "aliases": [
+        "subjects",
+        "Chinese",
+        "Math",
+        "English"
+      ],
+      "category": "小学·词汇",
+      "detail": "学科：Chinese、Math/Maths、English、Science、Art、Music、PE、History、Geography、Computer Science、Biology、Physics、Chemistry。询问最喜欢什么科目用 What's your favorite subject? 回答 My favorite subject is English. 或 I like English best. 语言类与学科类词首字母习惯大写，科目作一般课程名时多数教材也大写。"
+    },
+    {
+      "topic": "方位介词",
+      "aliases": [
+        "in",
+        "on",
+        "under",
+        "behind",
+        "方位词"
+      ],
+      "category": "小学·词汇",
+      "detail": "表示位置：in 在……里面，on 在……上面（接触表面），under 在……正下方，behind 在……后面，in front of 在……前面（外部），near/next to 在……旁边，between 在两者之间，above 在……上方（不接触），below 在……下方。特别区分 in the tree（外来物停在树上，如鸟）与 on the tree（树本身长出的果实、叶子）。"
+    },
+    {
+      "topic": "描述性形容词",
+      "aliases": [
+        "big",
+        "small",
+        "long",
+        "short",
+        "形容词"
+      ],
+      "category": "小学·词汇",
+      "detail": "常用成对反义词：big/small、long/short、tall/short、fat/thin、young/old、new/old、clean/dirty、happy/sad、hot/cold、fast/slow、strong/weak、heavy/light。形容词作定语放在名词前（a tall boy），作表语放在 be 动词后（The boy is tall.）。两个以上形容词并列时，一般按「大小—长短—形状—颜色—国籍—材料」顺序，如 a big round red table。"
+    },
+    {
+      "topic": "指示代词（入门）",
+      "aliases": [
+        "this",
+        "that",
+        "these",
+        "those"
+      ],
+      "category": "小学·词汇",
+      "detail": "this 这个（近处单数）、that 那个（远处单数）、these 这些（近处复数）、those 那些（远处复数）。作主语时，this/that 接 is，these/those 接 are：This is a book. / Those are apples. 介绍人时常用 This is my friend Tom.，不用 He is...。打电话时介绍自己用 This is Tom (speaking).，问对方是谁用 Who's that? 这是电话用语的固定习惯。"
+    },
+    {
+      "topic": "常用动词",
+      "aliases": [
+        "go",
+        "come",
+        "do",
+        "have",
+        "like",
+        "基础动词"
+      ],
+      "category": "小学·词汇",
+      "detail": "高频动词：go 去、come 来、do 做、have 有/吃、like 喜欢、play 玩/踢、eat 吃、drink 喝、sleep 睡觉、read 读、write 写、run 跑、jump 跳、swim 游泳、sing 唱、dance 跳（舞）、draw 画、learn 学、teach 教、help 帮助、buy 买、see 看见、look 看、listen 听、speak 说。动词形式随人称和时态变化，是英语语法的核心，务必连同基本搭配一起记。"
+    },
+    {
+      "topic": "礼貌用语词",
+      "aliases": [
+        "please",
+        "thank you",
+        "sorry",
+        "excuse me"
+      ],
+      "category": "小学·词汇",
+      "detail": "please 请（可放句首或句末，句末前常加逗号）；Thank you / Thanks 谢谢，回应 You're welcome / That's all right / Not at all；Sorry 对不起（犯错道歉），回应 That's OK / Never mind；Excuse me 劳驾、打扰一下（用于引起注意、问路、借过，事前使用）。要区分 Sorry 与 Excuse me：前者用于已造成不便后的道歉，后者用于事先打扰别人。"
+    },
+    {
+      "topic": "人称代词",
+      "aliases": [
+        "I",
+        "you",
+        "he",
+        "she",
+        "it",
+        "we",
+        "they"
+      ],
+      "category": "小学·词汇",
+      "detail": "主格作主语：I 我、you 你/你们、he 他、she 她、it 它、we 我们、they 他们；宾格作宾语：me、you、him、her、it、us、them。例：He likes her. 中 he 是主格，her 是宾格。人称排列顺序单数通常为 you → he/she → I（You and I are friends.），表示礼貌时把 you 放前面；I 在句中任何位置都大写。"
+    },
+    {
+      "topic": "物主代词",
+      "aliases": [
+        "my",
+        "your",
+        "his",
+        "her",
+        "形容词性物主代词"
+      ],
+      "category": "小学·词汇",
+      "detail": "形容词性物主代词有 my、your、his、her、its、our、their，后面必须跟名词，如 my book、her bag，不能单独使用（不能说 This is my.）。名词性物主代词 mine、yours、his、hers、its、ours、theirs 相当于「形容词性物主代词 + 名词」，可独立使用：This book is mine. = This is my book. 注意 its 没有撇号，it's 是 it is 的缩写。"
+    },
+    {
+      "topic": "不定冠词 a 与 an",
+      "aliases": [
+        "a",
+        "an",
+        "元音音素"
+      ],
+      "category": "小学·词汇",
+      "detail": "a 用在以辅音音素开头的词前，an 用在以元音音素开头的词前，判断依据是读音而不是字母：a book、a pen、a university（读 /juː/，辅音音素）、an apple、an egg、an hour（h 不发音）、an English book。若名词前有形容词，则看形容词的读音：a good apple、an old man。a/an 只修饰可数名词单数，表示「一个」。"
+    },
+    {
+      "topic": "be 动词 am/is/are",
+      "aliases": [
+        "am",
+        "is",
+        "are",
+        "系动词"
+      ],
+      "category": "小学·语法",
+      "detail": "be 动词随主语变化：I 用 am；you/we/they 及复数名词用 are；he/she/it 及单数名词用 is。口诀「我用 am，你用 are，is 跟着他她它，单数 is 复数 are」。例句：I am a student. / She is my sister. / They are happy. be 动词后接名词、形容词或介词短语作表语，构成主系表结构，不能直接接实义动词原形。"
+    },
+    {
+      "topic": "be 动词的否定与疑问",
+      "aliases": [
+        "isn't",
+        "aren't",
+        "一般疑问句"
+      ],
+      "category": "小学·语法",
+      "detail": "否定形式在 be 后加 not：am not（不缩写为 amn't）、is not = isn't、are not = aren't。变一般疑问句时把 be 动词提到主语前，句末加问号：Are you a student? 肯定回答 Yes, I am.（不能缩写成 Yes, I'm.），否定回答 No, I'm not. / No, he isn't. 作答时提问用什么动词，回答就用什么动词。"
+    },
+    {
+      "topic": "人称代词主格与宾格",
+      "aliases": [
+        "主格",
+        "宾格",
+        "me",
+        "him",
+        "them"
+      ],
+      "category": "小学·语法",
+      "detail": "主格在句中作主语，放动词前：I/You/He/She/It/We/They；宾格作动词或介词的宾语，放动词或介词后：me/you/him/her/it/us/them。例：She gives me a book.（she 主格作主语，me 宾格作间接宾语）；Look at him.（at 是介词，后接 him）。判断格位的最简单方法是看这个词在动词前还是动词/介词后。"
+    },
+    {
+      "topic": "形容词性物主代词",
+      "aliases": [
+        "my",
+        "your",
+        "his",
+        "her",
+        "our",
+        "their"
+      ],
+      "category": "小学·语法",
+      "detail": "形容词性物主代词表示「谁的」，相当于形容词，必须放在名词前：my pen、your name、his father、her mother、our school、their toys。不能与 a/an/the 连用，不能说 a my book 或 the my pen。回答 Whose book is this? 用 It's my book. 或 It's mine. 后者用名词性物主代词独立成句。"
+    },
+    {
+      "topic": "名词复数规则变化",
+      "aliases": [
+        "复数",
+        "-s",
+        "-es",
+        "名词变复数"
+      ],
+      "category": "小学·语法",
+      "detail": "一般情况直接加 -s：book→books、dog→dogs；以 s、x、ch、sh 结尾加 -es：bus→buses、box→boxes、watch→watches、dish→dishes；以「辅音字母 + y」结尾变 y 为 i 再加 -es：baby→babies、city→cities，而「元音字母 + y」直接加 -s：boy→boys、toy→toys；以 o 结尾部分加 -es：tomato→tomatoes、potato→potatoes，部分只加 -s：photo→photos、piano→pianos。"
+    },
+    {
+      "topic": "名词复数不规则变化",
+      "aliases": [
+        "children",
+        "men",
+        "feet",
+        "单复数同形"
+      ],
+      "category": "小学·语法",
+      "detail": "必须单独记忆的不规则复数：man→men、woman→women、child→children、foot→feet、tooth→teeth、mouse→mice、goose→geese；Chinese、Japanese、sheep、deer、fish（表条数）单复数同形；复合名词 man teacher→men teachers，但 boy student→boy students（只变中心词）。These children are playing. 中 children 与 are 保持一致。"
+    },
+    {
+      "topic": "不可数名词",
+      "aliases": [
+        "uncountable",
+        "water",
+        "milk",
+        "量词"
+      ],
+      "category": "小学·语法",
+      "detail": "不可数名词没有复数形式，不能与 a/an 或数字直接连用：water、milk、juice、tea、rice、bread、meat、beef、soup、money、homework、information、weather、news。表达数量要用「数词 + 量词 + of + 不可数名词」：a glass of water、two cups of tea、a piece of bread、three bags of rice。谓语用单数：The milk is fresh. / News is spreading."
+    },
+    {
+      "topic": "定冠词 the",
+      "aliases": [
+        "the",
+        "特指",
+        "独一无二"
+      ],
+      "category": "小学·语法",
+      "detail": "the 表示特指，即说话双方都知道是哪一个：the book on the desk、the boy in blue。用于独一无二的事物（the sun、the moon、the earth）、序数词与最高级前（the first、the best）、某些专有名词（the Great Wall、the United States）、乐器前（play the piano）、姓氏复数表一家人（the Smiths）。三餐、球类、学科、月份星期前一般不用 the。"
+    },
+    {
+      "topic": "一般现在时（入门）",
+      "aliases": [
+        "一般现在时",
+        "习惯",
+        "客观事实"
+      ],
+      "category": "小学·语法",
+      "detail": "一般现在时表示经常发生的动作、习惯或客观事实，常与 every day、usually、often、always、sometimes、on Sundays 连用。主语为第三人称单数时，动词加 -s/-es：He plays football every day.；其余主语用动词原形：I play football. 否定用 don't/doesn't + 动词原形，疑问用 Do/Does + 主语 + 动词原形。注意用了 does 后，实义动词必须恢复原形：Does he like apples? 不能说 Does he likes..."
+    },
+    {
+      "topic": "第三人称单数变化",
+      "aliases": [
+        "动词加s",
+        "三单",
+        "-es"
+      ],
+      "category": "小学·语法",
+      "detail": "第三人称单数（he/she/it、单数人名、单数名词）在一般现在时中动词要变形：一般加 -s（play→plays、like→likes）；以 s、x、ch、sh、o 结尾加 -es（go→goes、do→does、watch→watches、wash→washes）；「辅音字母 + y」结尾变 y 为 i 加 -es（study→studies、fly→flies），元音 + y 直接加 -s（play→plays）。have 的三单是 has，不规则须牢记。"
+    },
+    {
+      "topic": "一般现在时否定与疑问",
+      "aliases": [
+        "don't",
+        "doesn't",
+        "Do",
+        "Does"
+      ],
+      "category": "小学·语法",
+      "detail": "主语非三单时否定用 don't + 动词原形（I don't like coffee.），疑问用 Do + 主语 + 动词原形（Do you like coffee?）；主语为三单时否定用 doesn't + 动词原形（He doesn't like coffee.），疑问用 Does + 主语 + 动词原形（Does he like coffee?）。核心口诀：「does/doesn't 一出现，动词立刻回原形」。肯定回答 Yes, I do. / Yes, he does.；否定回答 No, I don't. / No, he doesn't."
+    },
+    {
+      "topic": "现在进行时（入门）",
+      "aliases": [
+        "be+V-ing",
+        "正在做",
+        "现在进行时"
+      ],
+      "category": "小学·语法",
+      "detail": "现在进行时表示此刻正在进行的动作，结构为 am/is/are + 动词-ing，常与 now、look、listen、at the moment 连用：Look! The boy is running. 否定在 be 后加 not，疑问把 be 提到句前：Is she reading? 注意与一般现在时区分：often/every day 用一般现在时，now/Look!/Listen! 用现在进行时。状态动词（like、know、have 表「有」）一般不用进行时。"
+    },
+    {
+      "topic": "动词-ing 变化规则",
+      "aliases": [
+        "V-ing",
+        "双写",
+        "去e"
+      ],
+      "category": "小学·语法",
+      "detail": "动词加 -ing 的规则：一般直接加 -ing（play→playing、read→reading）；以不发音的 e 结尾去 e 加 -ing（make→making、write→writing、dance→dancing）；重读闭音节且末尾只有一个辅音字母时双写该辅音再加 -ing（run→running、swim→swimming、sit→sitting、get→getting、put→putting）；以 ie 结尾变 ie 为 y 再加 -ing（lie→lying、die→dying）。"
+    },
+    {
+      "topic": "一般过去时 be 动词",
+      "aliases": [
+        "was",
+        "were",
+        "过去时"
+      ],
+      "category": "小学·语法",
+      "detail": "一般过去时表示过去某个时间发生的动作或存在的状态，常与 yesterday、last week、two days ago、in 2020 连用。be 动词过去式：I/he/she/it 用 was，you/we/they 用复数 were。否定 was not = wasn't、were not = weren't；疑问把 was/were 提前：Were you at home yesterday? 回答 Yes, I was. / No, I wasn't."
+    },
+    {
+      "topic": "一般过去时实义动词",
+      "aliases": [
+        "过去式",
+        "-ed",
+        "规则变化"
+      ],
+      "category": "小学·语法",
+      "detail": "规则动词过去式：一般加 -ed（look→looked、play→played）；以 e 结尾只加 -d（live→lived、like→liked）；「辅音字母 + y」结尾变 y 为 i 加 -ed（study→studied、cry→cried），元音 + y 直接加 -ed（play→played）；重读闭音节末尾单辅音双写再加 -ed（stop→stopped、plan→planned）。-ed 读音有三种：/t/（worked）、/d/（played）、/ɪd/（wanted、visited）。"
+    },
+    {
+      "topic": "常见不规则动词过去式",
+      "aliases": [
+        "went",
+        "had",
+        "saw",
+        "ate",
+        "不规则动词"
+      ],
+      "category": "小学·语法",
+      "detail": "高频不规则过去式：go→went、come→came、do→did、have→had、see→saw、eat→ate、drink→drank、take→took、give→gave、buy→bought、get→got、make→made、say→said、tell→told、read→read（拼写不变，读音变 /red/）、write→wrote、run→ran、swim→swam、sing→sang、sit→sat、stand→stood、sleep→slept、fly→flew、teach→taught、think→thought、catch→caught、am/is→was、are→were。没有 -ed 的一律靠积累。"
+    },
+    {
+      "topic": "一般过去时否定与疑问",
+      "aliases": [
+        "didn't",
+        "Did",
+        "动词原形"
+      ],
+      "category": "小学·语法",
+      "detail": "实义动词过去时的否定用 didn't + 动词原形（I didn't go to school yesterday.），疑问用 Did + 主语 + 动词原形（Did you watch TV last night?）。关键规则：did/didn't 之后动词必须恢复原形，不能再用过去式，例如不能说 Did you went... 或 He didn't ate...。肯定回答 Yes, I did.；否定回答 No, I didn't."
+    },
+    {
+      "topic": "一般将来时 be going to",
+      "aliases": [
+        "be going to",
+        "计划",
+        "打算"
+      ],
+      "category": "小学·语法",
+      "detail": "be going to + 动词原形表示「打算、计划做某事」或「有迹象表明即将发生」，常与 tomorrow、next week、this afternoon 连用：I am going to visit my grandma tomorrow. 变否定在 be 后加 not，变疑问把 be 提前：Are you going to play football? 注意 to 后面接动词原形，be 随主语变 am/is/are。"
+    },
+    {
+      "topic": "一般将来时 will",
+      "aliases": [
+        "will",
+        "shall",
+        "将来时"
+      ],
+      "category": "小学·语法",
+      "detail": "will + 动词原形表示将来动作、临时决定或意愿，各人称通用：I will call you later. / It will be sunny tomorrow. 否定 will not = won't；疑问把 will 提到句前：Will you come? 肯定回答 Yes, I will.（不缩写），否定回答 No, I won't.。be going to 侧重事先计划，will 侧重临时决定或客观预测，两者在小学阶段常可互换。"
+    },
+    {
+      "topic": "There be 句型",
+      "aliases": [
+        "There is",
+        "There are",
+        "就近原则"
+      ],
+      "category": "小学·语法",
+      "detail": "There be 表示「某地有某物/某人」，结构为 There is/are + 名词 + 地点状语。单数或不可数名词用 There is（There is a book on the desk. / There is some water in the cup.），复数用 There are（There are three apples.）。若并列多个名词，be 动词与最近的一个保持一致（就近原则）：There is a book and two pens on the desk. 否定加 not，疑问把 be 提到 there 前：Is there a bank near here?"
+    },
+    {
+      "topic": "情态动词 can",
+      "aliases": [
+        "can",
+        "能力",
+        "can't"
+      ],
+      "category": "小学·语法",
+      "detail": "can 表示「能、会、可以」，后接动词原形，无人称和数的变化：I can swim. / She can dance. 否定 can not = cannot = can't；疑问把 can 提前：Can you ride a bike? 肯定回答 Yes, I can.；否定回答 No, I can't. can 也用于请求许可：Can I use your ruler? 注意 can 后永远跟动词原形，不能说 She cans swim 或 He can swims。"
+    },
+    {
+      "topic": "介词 in/on/at 表时间",
+      "aliases": [
+        "in",
+        "on",
+        "at",
+        "时间介词"
+      ],
+      "category": "小学·语法",
+      "detail": "in 用于较长的时间段（年、月、季节、上午/下午/晚上）：in 2024、in May、in summer、in the morning；on 用于具体某一天或某天的上午下午晚上：on Monday、on May 1st、on Sunday morning、on a rainy day；at 用于具体时刻和固定搭配：at six o'clock、at noon、at night、at the weekend（英式）。口诀「年月季节用 in，具体某天用 on，钟点时刻用 at」。"
+    },
+    {
+      "topic": "介词表位置",
+      "aliases": [
+        "in",
+        "on",
+        "under",
+        "behind",
+        "next to"
+      ],
+      "category": "小学·语法",
+      "detail": "in 在内部（in the box）、on 在表面接触（on the desk）、under 在正下方（under the chair）、behind 在后面、in front of 在前面、next to/near 在附近、between A and B 在两者之间、over 在正上方不接触。The cat is under the table. 与 The cat is in the table. 意思完全不同，做题要结合常识判断具体位置关系。"
+    },
+    {
+      "topic": "祈使句（入门）",
+      "aliases": [
+        "祈使句",
+        "Don't",
+        "动词原形"
+      ],
+      "category": "小学·语法",
+      "detail": "祈使句用来表示命令、请求、建议，省略主语 you，以动词原形开头：Open the door. / Sit down, please. 否定形式为 Don't + 动词原形：Don't eat in class. / Don't be late. 加 please 使语气更礼貌，可放句首或句末（句末前加逗号）。Let's + 动词原形表示「让我们……」：Let's go to school. 其否定为 Let's not...。"
+    },
+    {
+      "topic": "问候与回应",
+      "aliases": [
+        "Hello",
+        "Hi",
+        "How are you",
+        "打招呼"
+      ],
+      "category": "小学·句型交际",
+      "detail": "见面打招呼用 Hello / Hi / Good morning / Good afternoon / Good evening；询问近况用 How are you? 回答 I'm fine, thank you. / I'm OK. / Very well, thanks. 再回问 And you? 告别用 Goodbye / Bye / See you。注意 Good night 是「晚安」（告别或睡前用），不是晚上见面时的问候语，晚上见面应说 Good evening。"
+    },
+    {
+      "topic": "自我介绍",
+      "aliases": [
+        "My name is",
+        "I'm",
+        "介绍姓名"
+      ],
+      "category": "小学·句型交际",
+      "detail": "介绍姓名用 My name is Tom. 或 I'm Tom. / I am Tom.；询问对方姓名用 What's your name? 回答 My name is... 更正式，I'm... 更口语。介绍国籍或年龄可接着说 I'm from China. / I'm ten years old. 注意中文「我叫……」不要错译成 I call Tom，call 表示「称呼」，My name is 才是「名字是」。"
+    },
+    {
+      "topic": "询问年龄",
+      "aliases": [
+        "How old",
+        "年龄",
+        "years old"
+      ],
+      "category": "小学·句型交际",
+      "detail": "问年龄用 How old are you? 回答 I'm ten (years old). 也可直接说 I'm ten. 询问第三人称用 How old is he/she? 回答 He/She is nine. 注意不要说 What age are you? 或 How old is your age?；「几岁」用数字 + year(s) old，1 岁用 one year old，2 岁及以上用 years old。"
+    },
+    {
+      "topic": "询问颜色",
+      "aliases": [
+        "What color",
+        "颜色问句"
+      ],
+      "category": "小学·句型交际",
+      "detail": "问颜色用 What color is it? / What color are they? 回答 It's red. / They are blue. 若问具体物品，可说 What color is your bag? 回答 My bag is black. 注意 color 为美式拼写，英式为 colour，两种均正确但同一篇作文要统一；is/are 要与所问名词的单复数一致。"
+    },
+    {
+      "topic": "询问数量",
+      "aliases": [
+        "How many",
+        "How much",
+        "数量"
+      ],
+      "category": "小学·句型交际",
+      "detail": "问可数名词数量用 How many + 复数名词：How many books do you have? 回答 I have five books. 问不可数名词数量或价格用 How much + 不可数名词 / How much is it?：How much water is there? / How much is the pen? 核心区别：many 配可数复数，much 配不可数；问价格时 How much 后不接名词，直接用 is/are。"
+    },
+    {
+      "topic": "询问位置",
+      "aliases": [
+        "Where is",
+        "Where are",
+        "问位置"
+      ],
+      "category": "小学·句型交际",
+      "detail": "问位置用 Where is + 单数 / Where are + 复数：Where is my pencil? 回答 It's in your pencil box. / Where are my shoes? 回答 They are under the bed. 回答时用 it 或 they 代替问句中的名词，避免重复；介词 in/on/under/behind 要准确表达位置关系。"
+    },
+    {
+      "topic": "表达喜好",
+      "aliases": [
+        "I like",
+        "I don't like",
+        "favorite"
+      ],
+      "category": "小学·句型交际",
+      "detail": "表达喜欢用 I like + 可数名词复数或不可数名词：I like apples. / I like milk. 也可以说 I like playing football. 否定 I don't like...；问对方 Do you like...? 肯定 Yes, I do. 否定 No, I don't. 表达「最喜欢」用 My favorite ... is ... 或 I like ... best，如 My favorite food is noodles. 注意 favorite 本身已含「最」，不需要再加 very/most。"
+    },
+    {
+      "topic": "询问能力",
+      "aliases": [
+        "Can you",
+        "能力问答"
+      ],
+      "category": "小学·句型交际",
+      "detail": "问能力用 Can you + 动词原形? 回答 Yes, I can. / No, I can't. 追问第三人称 Can she swim? 回答 Yes, she can. / No, she can't. 也可说 I can't ride a bike. 注意回答要沿用 can，不能说 Yes, I do.；can 后永远接动词原形。"
+    },
+    {
+      "topic": "询问正在做的事",
+      "aliases": [
+        "What are you doing",
+        "现在进行时问句"
+      ],
+      "category": "小学·句型交际",
+      "detail": "问「现在正在做什么」用 What are you doing? 回答 I'm reading a book. 问第三人称用 What is he/she doing? 回答 He/She is watching TV. 问复数用 What are they doing? 回答 They are playing games. 问句与答句都用现在进行时（be + V-ing），be 动词随主语一致。"
+    },
+    {
+      "topic": "询问过去做了什么",
+      "aliases": [
+        "What did you do",
+        "过去时问句"
+      ],
+      "category": "小学·句型交际",
+      "detail": "问过去做了什么用 What did you do yesterday/last weekend? 回答 I played football. / I visited my grandma. 因为 did 已经表示过去，实义动词必须用原形，所以问句中是 do 而不是 did：What did you do?（不是 What did you did?）。答句则要把动词变成过去式。常见搭配：last night、last Sunday、yesterday、two days ago。"
+    },
+    {
+      "topic": "询问将来计划",
+      "aliases": [
+        "What are you going to do",
+        "将来计划"
+      ],
+      "category": "小学·句型交际",
+      "detail": "问计划用 What are you going to do tomorrow? 回答 I'm going to do my homework. 或 What will you do? 回答 I will go to the park. 注意 be going to 中的 be 随主语变，to 后接动词原形；回答时主语 I 对应 am，you 对应 are，he/she 对应 is。"
+    },
+    {
+      "topic": "购物用语",
+      "aliases": [
+        "Can I help you",
+        "How much",
+        "购物"
+      ],
+      "category": "小学·句型交际",
+      "detail": "店员常先说 Can I help you? / What can I do for you? 顾客回答 I'd like a pen. / I want to buy a hat. 问价格用 How much is it? / How much are they? 回答 It's ten yuan. / They are twenty yuan. 试穿用 Can I try it on? 讨价还价或决定购买说 I'll take it. 注意 yuan 单复数同形，不加 -s。"
+    },
+    {
+      "topic": "点餐用语",
+      "aliases": [
+        "What would you like",
+        "I'd like",
+        "点餐"
+      ],
+      "category": "小学·句型交际",
+      "detail": "服务员问 What would you like? / Can I take your order? 顾客答 I'd like a hamburger and a glass of milk.（I'd like = I would like，比 I want 更礼貌）。问「想要什么」也可说 What do you want? 但语气较直接。结账用 How much is it? / Here's the money. 注意 would like 后接名词或 to do，如 I'd like to drink some water."
+    },
+    {
+      "topic": "问路用语",
+      "aliases": [
+        "Where is",
+        "turn left",
+        "问路指路"
+      ],
+      "category": "小学·句型交际",
+      "detail": "问路先礼貌地说 Excuse me，再问 Where is the post office? / How can I get to the library? / Is there a bank near here? 指路常用 Go straight. / Turn left at the second crossing. / Turn right. / It's next to the supermarket. / It's on your left. 注意 turn left/right 中间不加 the，而 at the... crossing 要加 the。"
+    },
+    {
+      "topic": "打电话用语",
+      "aliases": [
+        "This is",
+        "speaking",
+        "May I speak to"
+      ],
+      "category": "小学·句型交际",
+      "detail": "打电话介绍自己用 This is Tom (speaking). 或 It's Tom.，不能说 I am Tom.；问对方是谁用 Who's that (speaking)?，不能说 Who are you?；找某人用 May I speak to Mary? / Is Mary there? 回答 Hold on, please. / Sorry, she's not in. 留言用 Can I leave a message? 这些是电话场景的固定句型。"
+    },
+    {
+      "topic": "感谢与道歉",
+      "aliases": [
+        "Thank you",
+        "You're welcome",
+        "Sorry"
+      ],
+      "category": "小学·句型交际",
+      "detail": "致谢：Thank you (very much). / Thanks a lot. / Many thanks. 回应：You're welcome. / That's all right. / Not at all. / My pleasure. 道歉：Sorry. / I'm sorry. 回应：That's OK. / That's all right. / Never mind. / It doesn't matter. 注意 Sorry 用于事后道歉，Excuse me 用于事前打扰；I'm sorry to hear that 用于听到坏消息时表示同情。"
+    },
+    {
+      "topic": "课堂用语",
+      "aliases": [
+        "Stand up",
+        "Open your book",
+        "课堂指令"
+      ],
+      "category": "小学·句型交际",
+      "detail": "教师常用指令：Stand up, please. / Sit down, please. / Open your book (to page 10). / Close your book. / Listen carefully. / Read after me. / Write it down. / Put up your hand. / Work in pairs. / Don't talk in class. 学生请求可用 May I come in? / Can I ask a question? / I don't understand. 这些祈使句一律以动词原形开头。"
+    },
+    {
+      "topic": "并列连词 and/but/or",
+      "aliases": [
+        "and",
+        "but",
+        "or",
+        "并列连词"
+      ],
+      "category": "小学·句型交际",
+      "detail": "and 表并列或顺承（Tom and Jerry、I like apples and bananas）；but 表转折（The book is old, but it's interesting.）；or 表选择或否定并列（Do you want tea or coffee? / I don't like apples or pears. 否定句中并列用 or 不用 and）。so 表结果（It was raining, so I stayed at home.），because 表原因，中文常「因为……所以……」连用，英语中 because 与 so 不能同时出现在一个句子里。"
+    },
+    {
+      "topic": "形容词比较级入门",
+      "aliases": [
+        "比较级",
+        "than",
+        "-er",
+        "more"
+      ],
+      "category": "小学·句型交际",
+      "detail": "两者比较用「比较级 + than」：Tom is taller than Jim. 单音节和部分双音节词加 -er（tall→taller、short→shorter、big→bigger 双写、happy→happier 变 y 为 i）；多音节词前加 more（beautiful→more beautiful、interesting→more interesting）。不规则：good→better、bad→worse、many/much→more、little→less。比较对象要同类，不能说 My bag is bigger than Tom.（应是 Tom's bag）。"
+    },
+    {
+      "topic": "简单句基本语序",
+      "aliases": [
+        "主谓宾",
+        "SVO",
+        "语序"
+      ],
+      "category": "小学·句型交际",
+      "detail": "英语简单句基本语序为「主语 + 谓语 + 宾语」，与中文大体一致：I like English. 若有时间、地点状语，通常地点在前、时间在后：I play football in the park every Sunday. 状语放句首时常用逗号隔开：Every Sunday, I play football in the park. there be 句型则用「There + be + 名词 + 地点」倒装语序，与汉语「桌上有本书」语序不同。"
+    },
+    {
+      "topic": "看图写单词",
+      "aliases": [
+        "看图写词",
+        "图片题"
+      ],
+      "category": "小学·题型方法",
+      "detail": "做看图写单词题，先仔细观察图片中的物品、动作或数量，再判断是名词、动词还是形容词，最后检查拼写、大小写和单复数。若图中出现多个同类物品，名词一般要用复数，如 three apples、two cats。书写时看清四线三格占格，不要漏掉不发音的字母（如 hour、write 中的 w）。"
+    },
+    {
+      "topic": "连词成句",
+      "aliases": [
+        "连词成句",
+        "排序"
+      ],
+      "category": "小学·题型方法",
+      "detail": "连词成句按四步走：①找标点判断陈述句、疑问句还是祈使句；②找主语和谓语（或 be 动词/助动词）；③按「主—谓—宾—地点—时间」排列，疑问句把 be/助动词/情态动词提到主语前；④通读检查大小写、单复数、冠词与标点。例：often / I / football / play → I often play football. 句首首字母和 I 必须大写，句末不能漏标点。"
+    },
+    {
+      "topic": "抄写与标点规范",
+      "aliases": [
+        "书写规范",
+        "标点",
+        "大小写"
+      ],
+      "category": "小学·题型方法",
+      "detail": "英文句号是实心小圆点 .（不是中文句号 。），逗号、问号、感叹号后紧跟下一个词但空一格；引号、括号成对使用；缩写撇号要写在正确位置（don't、it's、John's）。每句话首字母大写，专有名词与 I 永远大写。抄写时字母倾斜度一致、不连写、不涂改，卷面规范在小学阶段是评分的重要部分。"
+    },
+    {
+      "topic": "选词填空",
+      "aliases": [
+        "选词填空",
+        "词形变化"
+      ],
+      "category": "小学·题型方法",
+      "detail": "选词填空先通读全句判断所需词性（名词、动词、形容词、介词、代词），再结合句意和搭配筛选；填完必须检查形式变化：名词单复数、动词三单/过去式/-ing、形容词比较级、代词主宾格、a/an 的选择。很多题目给出的词需要变形，直接照抄原词往往会失分。最后把整句读一遍验证语义通顺。"
+    },
+    {
+      "topic": "情景交际选择",
+      "aliases": [
+        "情景选择",
+        "补全对话"
+      ],
+      "category": "小学·题型方法",
+      "detail": "情景交际题要看清说话人身份、场合和前后句逻辑：先找问句或答句中的关键词（时间、地点、人物、价格、感受），再匹配对应功能句（问候、问路、购物、道歉、建议）。注意上下句人称要对应（问 you 答 I，问 he 答 he），时态要一致（过去问句用过去答，将来问句用将来答），并遵守英语礼貌习惯。"
+    },
+    {
+      "topic": "小学阅读理解方法",
+      "aliases": [
+        "阅读方法",
+        "先读题",
+        "找关键词"
+      ],
+      "category": "小学·题型方法",
+      "detail": "小学阅读篇幅短，建议先看题再读文，带着问题圈出关键词（人名、数字、时间、地点、颜色、动作）。细节题回到原文逐句定位，不要凭想象作答；判断正误题要核对原文每一处信息，尤其是 not、don't、only 等否定与限定词；遇到生词可先跳过，通过上下文和图片猜测，不必逐个查词。"
+    },
+    {
+      "topic": "单词记忆方法",
+      "aliases": [
+        "背单词",
+        "分类记忆",
+        "联想记忆"
+      ],
+      "category": "小学·题型方法",
+      "detail": "高效记词建议分类记忆（颜色、食物、动物、星期成组记）、音形结合（按自然拼读把读音与拼写对应）、联想与卡片复习（图片配词、词配例句）、以及间隔重复（当天、次日、一周后分别复习）。切忌只抄写不读音、只记中文不记例句；把单词放进短语和句子里（a red apple、play football）才不容易忘，也更会用。"
+    },
+    {
+      "topic": "听音选图与听力",
+      "aliases": [
+        "听力",
+        "听音选图",
+        "预判"
+      ],
+      "category": "小学·题型方法",
+      "detail": "听力播放前先快速浏览选项图片或文字，预判可能涉及的话题（数字、颜色、动作、地点），并圈出易混项；听第一遍抓主旨与关键词，第二遍核对细节。特别注意数字（thirteen/thirty）、时间（six/sixteen）、否定词（not/don't）和转折词（but）。没听清不要慌，先锁定能确定的题，避免纠缠一题错过后面。"
+    },
+    {
+      "topic": "错题整理方法",
+      "aliases": [
+        "错题本",
+        "复习",
+        "查漏补缺"
+      ],
+      "category": "小学·题型方法",
+      "detail": "整理错题不要只抄答案，要写清三步：①错在哪里（拼写、冠词、时态、介词、粗心）；②正确规则是什么（如「三单动词加 -s」「does 后用原形」）；③再造一个同类例句。按周回看并重做错题，能把同类错误一次消灭。把反复错的知识点标星，考前重点复习，比盲目刷新题更有效。"
+    },
+    {
+      "topic": "英语朗读与背诵",
+      "aliases": [
+        "朗读",
+        "跟读",
+        "背诵课文"
+      ],
+      "category": "小学·题型方法",
+      "detail": "朗读时做到眼到、口到、耳到、心到：先听标准录音标出重音和停顿，再逐句跟读模仿语音语调，最后连读成篇。背诵可分层进行：先背熟关键词框架，再按「句—段—篇」逐步扩展，并配合默写检查拼写。每天坚持 10 分钟朗读，比一次突击一小时更能培养语感和流利度。"
+    },
+    {
+      "topic": "48个国际音标总览",
+      "aliases": [
+        "音标总览",
+        "48音标",
+        "IPA"
+      ],
+      "category": "初中·语音",
+      "detail": "国际音标（IPA）是记录英语读音的标准符号，常用体系共 48 个：20 个元音音素与 28 个辅音音素。元音又分 12 个单元音与 8 个双元音，辅音按发音方式分爆破音、摩擦音、破擦音、鼻音、舌边音与半元音。音标写在 // 内，与字母不是一一对应关系，例如字母 a 在不同词中可读 /eɪ/、/æ/、/ɑː/、/ə/，因此「看音标读词、按规则拼词」比死记字母更可靠。"
+    },
+    {
+      "topic": "元音与辅音分类",
+      "aliases": [
+        "单元音",
+        "双元音",
+        "清辅音",
+        "浊辅音"
+      ],
+      "category": "初中·语音",
+      "detail": "元音发音时气流从口腔畅通而出、声带振动，分单元音（如 /iː/、/ɪ/、/e/、/æ/、/ɜː/、/ə/、/uː/、/ʊ/、/ɔː/、/ɒ/、/ɑː/、/ʌ/）和双元音（/eɪ/、/aɪ/、/ɔɪ/、/aʊ/、/əʊ/、/ɪə/、/eə/、/ʊə/）。辅音发音时气流受阻碍，按声带是否振动分清辅音（/p/ /t/ /k/ /f/ /s/ /ʃ/ /θ/ /tʃ/ /tr/ /ts/ /h/）与浊辅音（/b/ /d/ /g/ /v/ /z/ /ʒ/ /ð/ /dʒ/ /dr/ /dz/ /m/ /n/ /ŋ/ /l/ /r/ /j/ /w/）。"
+    },
+    {
+      "topic": "前元音 /iː/ /ɪ/ /e/ /æ/",
+      "aliases": [
+        "前元音",
+        "舌位",
+        "长短音"
+      ],
+      "category": "初中·语音",
+      "detail": "四个前元音舌位都在口腔前部，区别在开口度与时长：/iː/ 瘦长紧绷（see、feel、meat），/ɪ/ 短促放松（sit、big、book 中的 u 例外），/e/ 中开口（bed、head、bread），/æ/ 开口最大、嘴角向两侧（cat、map、bad）。中国学生常把 /iː/ 与 /ɪ/ 混读（如 sheep 与 ship 不分），或把 /e/ 读成 /æ/，练习时可用最小对立对（sheep-ship、bed-bad）对比。"
+    },
+    {
+      "topic": "中后元音",
+      "aliases": [
+        "中元音",
+        "后元音",
+        "/ə/",
+        "/ɜː/",
+        "/uː/"
+      ],
+      "category": "初中·语音",
+      "detail": "中元音 /ɜː/ 长而紧（bird、work、learn）、/ə/ 短而松且只出现在非重读音节（about、banana、teacher），/ə/ 是英语中出现频率最高的音素。后元音包括 /uː/（food、moon）、/ʊ/（book、good）、/ɔː/（for、short、morning）、/ɒ/（hot、dog、box）、/ɑː/（father、car、arm）、/ʌ/（cup、bus、love）。发后元音时舌身往后缩，双唇形状从圆到平依次变化。"
+    },
+    {
+      "topic": "8个双元音",
+      "aliases": [
+        "双元音",
+        "/eɪ/",
+        "/aɪ/",
+        "/əʊ/",
+        "/aʊ/"
+      ],
+      "category": "初中·语音",
+      "detail": "双元音由两个元音音素滑读而成，前重后轻、口型由前到后连续变化：/eɪ/（name、day）、/aɪ/（bike、my）、/ɔɪ/（boy、coin）、/aʊ/（house、now）、/əʊ/（go、boat、snow）、/ɪə/（here、near、ear）、/eə/（there、where、air）、/ʊə/（tour、sure）。读双元音切忌读成两个割裂的单元音，要把滑动过程一次完成。"
+    },
+    {
+      "topic": "爆破音",
+      "aliases": [
+        "清爆破音",
+        "浊爆破音",
+        "/p/",
+        "/b/",
+        "/t/",
+        "/d/",
+        "/k/",
+        "/g/"
+      ],
+      "category": "初中·语音",
+      "detail": "爆破音有三对六個：/p/ /b/（双唇）、/t/ /d/（舌尖抵上齿龈）、/k/ /g/（舌后抵软腭）。发音分「成阻—持阻—除阻」三步，成对音口型相同，区别只在声带是否振动。/p/ /t/ /k/ 在词首或重读音节送气明显（pin、tin、kin），但在 /s/ 后不送气（spin、stin、skin），此时不必刻意送出强气流。"
+    },
+    {
+      "topic": "摩擦音",
+      "aliases": [
+        "摩擦音",
+        "/f/",
+        "/v/",
+        "/s/",
+        "/z/",
+        "/θ/",
+        "/ð/",
+        "/ʃ/",
+        "/ʒ/"
+      ],
+      "category": "初中·语音",
+      "detail": "摩擦音气流从狭窄缝隙持续挤出：/f/ /v/（唇齿）、/s/ /z/（舌尖近齿龈）、/ʃ/ /ʒ/（舌面近硬腭）、/θ/ /ð/（舌尖轻触齿间）、/h/（声门）。清浊成对：/f/-/v/、/s/-/z/、/ʃ/-/ʒ/、/θ/-/ð/；/h/ 只有清音。/ʒ/ 较少见，出现在 measure、vision、usually 中；/θ/ /ð/ 是中文没有的咬舌音，需专门练习。"
+    },
+    {
+      "topic": "破擦音与其他辅音",
+      "aliases": [
+        "破擦音",
+        "/tʃ/",
+        "/dʒ/",
+        "鼻音",
+        "舌边音",
+        "半元音"
+      ],
+      "category": "初中·语音",
+      "detail": "破擦音先爆破后摩擦：/tʃ/（chair、child、watch）、/dʒ/（jump、bridge、age）、/tr/（tree、train）、/dr/（dream、drive）、/ts/（cats、students）、/dz/（beds、words）。鼻音 /m/ /n/ /ŋ/ 气流从鼻腔出（sing 中 /ŋ/ 舌后抵软腭，不可读成 /n/）；舌边音 /l/ 分清晰 l（leaf）与含糊 l（ball、milk）；半元音 /w/（we）、/j/（yes）发音短促，迅速滑向后面的元音。"
+    },
+    {
+      "topic": "音节划分与音节类型",
+      "aliases": [
+        "音节",
+        "闭音节",
+        "开音节",
+        "r音节"
+      ],
+      "category": "初中·语音",
+      "detail": "英语单词按元音音素划分为音节，一个元音可独立成音节（如 I /aɪ/）， syllabic l/n 也可成音节（apple /ˈæpl/、listen /ˈlɪsn/）。音节类型包括：开音节（he、cake，元音读长音）、闭音节（cat、bed，元音读短音）、r 音节（car、her、bird、for、nurse，元音与 r 组合读卷舌或长音）、re 音节（here、care、pure）。掌握类型能由拼写推读音。"
+    },
+    {
+      "topic": "单词重音规律",
+      "aliases": [
+        "重音",
+        "primary stress",
+        "次重音"
+      ],
+      "category": "初中·语音",
+      "detail": "重音是读得响亮、音高略高、时长略长的音节，音标用 ˈ 标在重读音节前，次重音用 ˌ。规律：单音节词全重读；双音节名词和形容词多首音节重读（'table、'happy），动词和介词多第二音节重读（be'gin、in'to）；带前缀 un-/re-/dis-/pre- 的词通常重音在词根（un'happy、re'view）；-tion/-sion/-ity/-ic 前一节常重读（infor'mation、eco'nomic）。"
+    },
+    {
+      "topic": "连读",
+      "aliases": [
+        "连读",
+        "linking",
+        "辅音+元音"
+      ],
+      "category": "初中·语音",
+      "detail": "在同一个意群中，前一个词以辅音结尾、后一个词以元音开头时，两音要连起来读，如 pick it up 读作 /pɪ-kɪ-tʌp/、look at it 读作 /lʊ-kæ-tɪt/。若前词以元音结尾、后词以元音开头，可加过渡音 /j/（I am → I(y)am）或 /w/（go on → go(w)on）。连读让口语自然流畅，但只在意群内部进行，句间或逗号处一般不连。"
+    },
+    {
+      "topic": "失去爆破与不完全爆破",
+      "aliases": [
+        "失去爆破",
+        "不完全爆破",
+        "爆破音相邻"
+      ],
+      "category": "初中·语音",
+      "detail": "当两个爆破音相邻，或爆破音后接摩擦音、破擦音、鼻音、舌边音时，前一个爆破音只做口型、不送气爆破，称为失去爆破或不完全爆破。如 next day 中 /t/ 不爆破，good morning 中 /d/ 不爆破，sit down 中 /t/ 不爆破，blackboard 中 /k/ 不爆破。学生常见错误是把每个词的尾音都清楚「爆」出来，导致语流生硬。"
+    },
+    {
+      "topic": "语调",
+      "aliases": [
+        "升调",
+        "降调",
+        "intonation"
+      ],
+      "category": "初中·语音",
+      "detail": "英语基本语调有降调与升调：陈述句、特殊疑问句、祈使句、感叹句用降调（I'm fine.↘ / Where are you?↘）；一般疑问句用升调（Are you a teacher?↗）；选择疑问句前项升、后项降（Tea↗ or coffee?↘）；反意疑问句前降后升（表不确定）或前后都降（表确信）。语调承载态度与语气，同样一句 Yes 用不同语调可表示肯定、怀疑或敷衍。"
+    },
+    {
+      "topic": "常见字母组合读音例外",
+      "aliases": [
+        "读音例外",
+        "特殊发音"
+      ],
+      "category": "初中·语音",
+      "detail": "英语拼读有规律也有例外，中考常考：ch 在 school、Christmas、chemistry 中读 /k/，在 machine 中读 /ʃ/；gh 在 laugh、enough 中读 /f/，在 light、night 中不发音；ea 在 head、bread、ready 中读 /e/；oo 在 blood、flood 中读 /ʌ/；h 在 hour、honest、heir 中不发音；k 在 know、knee、knife 中不发音；b 在 climb、comb、debt 中不发音；w 在 write、wrong、answer 中不发音。"
+    },
+    {
+      "topic": "可数名词与不可数名词",
+      "aliases": [
+        "可数",
+        "不可数",
+        "量词"
+      ],
+      "category": "初中·词法",
+      "detail": "可数名词有单复数，可直接用 a/an 或数词修饰（a book、three books）；不可数名词无复数，不能与 a/an 或数词直接连用（不能说 a water、two breads），需借助量词：a cup of tea、two pieces of paper、three bottles of milk。常见不可数名词：water、milk、rice、bread、meat、news、information、advice、homework、weather、money、music、work（工作）。注意 advice、information、homework、news 虽在中文可数，英语一律不可数。"
+    },
+    {
+      "topic": "名词所有格",
+      "aliases": [
+        "'s",
+        "of所有格",
+        "共同所有"
+      ],
+      "category": "初中·词法",
+      "detail": "表示「……的」：有生命的人或动物多用 's（Tom's book、the boy's father）；以 s 结尾的复数只加撇号（the students' books、Teachers' Day）；无生命事物多用 of（the door of the room、a map of China）。表示两人共同拥有时只在最后一人加 's（Tom and Jack's room，一间房）；各自拥有则分别加（Tom's and Jack's rooms，两间房）。所有格后接名词，也可省略名词独立使用（This is Tom's.）。"
+    },
+    {
+      "topic": "名词作定语",
+      "aliases": [
+        "名词定语",
+        "用单数"
+      ],
+      "category": "初中·词法",
+      "detail": "名词可以修饰另一个名词作定语，一般用单数形式：a shoe shop、a school bus、a pencil box、a apple tree（复数为 apple trees，只变中心词）。例外：man/woman 作定语时要随中心词单复数变化（a man teacher → two men teachers）；sports 作定语常用复数（sports shoes、sports meeting）。「数词 + 连字符 + 名词 + 连字符 + 形容词」构成复合定语时用单数：a ten-year-old boy、a three-meter-long bridge。"
+    },
+    {
+      "topic": "人称代词格位",
+      "aliases": [
+        "主格",
+        "宾格",
+        "人称代词"
+      ],
+      "category": "初中·词法",
+      "detail": "主格 I/you/he/she/it/we/they 作主语，宾格 me/you/him/her/it/us/them 作动词或介词宾语。多个人称并列时，单数礼貌顺序为 you → he/she → I（You and I should go.），复数顺序为 we → you → they。介词后一律用宾格：between you and me（不能说 between you and I）、It's for him. 这是中考单选的高频陷阱。"
+    },
+    {
+      "topic": "形容词性物主代词与名词性物主代词",
+      "aliases": [
+        "my",
+        "mine",
+        "物主代词"
+      ],
+      "category": "初中·词法",
+      "detail": "形容词性物主代词 my/your/his/her/its/our/their 后必须接名词（my book）；名词性物主代词 mine/yours/his/hers/its/ours/theirs 相当于「形容词性 + 名词」，后面不接名词（This book is mine. = This is my book.）。注意 his 两种形式同形；its 没有撇号，it's = it is；her 与 hers 不同。常见搭配：of mine（a friend of mine，双重所有格，表示「我的一个朋友」）。"
+    },
+    {
+      "topic": "反身代词",
+      "aliases": [
+        "myself",
+        "yourself",
+        "himself",
+        "反身代词"
+      ],
+      "category": "初中·词法",
+      "detail": "反身代词：myself、yourself、himself、herself、itself、ourselves、yourselves、themselves。用法有三：①作动词或介词宾语且与人称同指（He hurt himself. / Help yourselves.）；②作主语同位语表示强调（I myself did it. / The story itself is interesting.）；③固定搭配 by oneself（独自）、enjoy oneself（玩得开心）、teach oneself（自学）、help oneself to（随便吃）、lose oneself in（沉迷于）。注意反身代词不能作主语。"
+    },
+    {
+      "topic": "指示代词",
+      "aliases": [
+        "this",
+        "that",
+        "these",
+        "those",
+        "such",
+        "same"
+      ],
+      "category": "初中·词法",
+      "detail": "this/that/these/those 表近远与单复数，作主语时与 is/are 一致。that/those 可代替前文提到的名词以避免重复，复数用 those：The weather in Beijing is colder than that in Shanghai. / The books here are newer than those there. 电话用语中 this 指自己、that 指对方。such 表「这样的」（such a good idea），same 前通常加 the（the same as）。"
+    },
+    {
+      "topic": "不定代词 some 与 any",
+      "aliases": [
+        "some",
+        "any",
+        "否定句疑问句"
+      ],
+      "category": "初中·词法",
+      "detail": "some 一般用于肯定句（I have some money.），any 一般用于否定句、疑问句和条件句（I don't have any money. / Do you have any questions?）。例外：表示请求、建议或期待肯定回答的疑问句中用 some（Would you like some tea? / Can I have some water?）；any 用于肯定句时表「任何」（Any student can answer it.）。some/any 可修饰可数复数或不可数名词，不能直接修饰可数单数。"
+    },
+    {
+      "topic": "复合不定代词",
+      "aliases": [
+        "something",
+        "anything",
+        "everything",
+        "someone"
+      ],
+      "category": "初中·词法",
+      "detail": "由 some-/any-/every-/no- 加 -body/-one/-thing/-where 构成：something、anything、everything、nothing、somebody/someone、anybody/anyone、everybody/everyone、nobody/no one、somewhere、anywhere、everywhere、nowhere。用法同 some/any 的肯定否定分布；形容词修饰复合不定代词时须后置（something interesting、nothing important）；作主语时视为单数（Everyone is here.）。注意 no one 指人，none 可指人或物。"
+    },
+    {
+      "topic": "it / one / ones / that 替代",
+      "aliases": [
+        "it",
+        "one",
+        "ones",
+        "that",
+        "替代词"
+      ],
+      "category": "初中·词法",
+      "detail": "it 指代上文提到的「同一个」单数事物（I lost my pen and I found it.）；one 指代「同类中的另一个」可数单数（I don't like this pen. Give me a new one.），ones 指复数；that 指代同类事物但表特指，常带后置定语，可指不可数名词（The weather here is better than that there.）。泛指同类可数单数用 one，特指同类用 that，同一物用 it，三者不可混用。"
+    },
+    {
+      "topic": "基数词与序数词",
+      "aliases": [
+        "基数词",
+        "序数词",
+        "first",
+        "日期"
+      ],
+      "category": "初中·词法",
+      "detail": "基数词表数量（one、two、three...），序数词表顺序（first、second、third、fourth、fifth、eighth、ninth、twelfth、twentieth、thirty-first）。口诀「一二三特殊记，八去 t 九去 e，f 替 ve，ty 变 ti 再加 th」。序数词前一般加 the（the first lesson），但表「又一、再一」用 a/an（a second time）。日期用序数词：May the first / May 1st；编号用基数词：Lesson One、Room 302。"
+    },
+    {
+      "topic": "分数、百分数与编号",
+      "aliases": [
+        "分数",
+        "百分数",
+        "编号"
+      ],
+      "category": "初中·词法",
+      "detail": "分数表达「分子基数词 + 分母序数词」，分子大于 1 时分母加 -s：1/3 one third、2/3 two thirds、3/4 three quarters 或 three fourths；百分数用数字 + percent（/pəˈsent/，不加 s）：60 percent。分数或百分数修饰名词作主语时，谓语单复数由后面名词决定：Two thirds of the water is polluted. / Two thirds of the students are girls. 编号：Lesson 5 = the fifth lesson，Bus No. 12。"
+    },
+    {
+      "topic": "形容词作定语与表语",
+      "aliases": [
+        "定语",
+        "表语",
+        "形容词位置"
+      ],
+      "category": "初中·词法",
+      "detail": "形容词作定语放在名词前（a beautiful city），作表语放在系动词后（The city is beautiful.）。多个形容词并列时顺序为：限定词—观点—尺寸—形状—年龄—颜色—国籍—材料—用途—名词，如 a lovely small round old red French wooden table（记忆口诀「美小圆旧黄，法国木书房」）。系动词后只能用形容词不能用副词：The soup tastes good.（不是 well，除非指味觉能力）。"
+    },
+    {
+      "topic": "比较级规则变化",
+      "aliases": [
+        "比较级",
+        "-er",
+        "双写",
+        "变y为i"
+      ],
+      "category": "初中·词法",
+      "detail": "一般单音节词加 -er（tall→taller、fast→faster）；以不发音 e 结尾只加 -r（nice→nicer、large→larger）；重读闭音节末尾单辅音双写再加 -er（big→bigger、hot→hotter、thin→thinner、fat→fatter）；「辅音字母 + y」结尾变 y 为 i 加 -er（happy→happier、easy→easier、heavy→heavier）；多音节词前加 more（beautiful→more beautiful、important→more important）。"
+    },
+    {
+      "topic": "最高级规则变化与用法",
+      "aliases": [
+        "最高级",
+        "-est",
+        "the most",
+        "三者以上"
+      ],
+      "category": "初中·词法",
+      "detail": "最高级用于三者及以上比较，结构为「the + 最高级 + 范围（in/of/among...）」：He is the tallest in our class. / This is the most interesting book of the three. 变化规则与比较级对应：加 -est、只加 -st、双写加 -est、变 y 为 i 加 -est、前加 the most。注意形容词最高级前通常必须有 the，而副词最高级前的 the 可以省略：He runs (the) fastest. 序数词与最高级连用时，最高级前用 the：the second largest city。"
+    },
+    {
+      "topic": "比较级与最高级不规则变化",
+      "aliases": [
+        "不规则",
+        "good-better-best",
+        "many-most"
+      ],
+      "category": "初中·词法",
+      "detail": "必须死记的不规则三级：good/well → better → best；bad/badly/ill → worse → worst；many/much → more → most；little → less → least；far → farther/further → farthest/furthest（farther 多指距离，further 可指程度「进一步」）；old → older/elder → oldest/eldest（elder 只用于家庭成员长幼，不作比较级 than 连用）。常考：He is better than me at math.（well 的比较级）。"
+    },
+    {
+      "topic": "比较级常用句型",
+      "aliases": [
+        "as...as",
+        "the+比较级",
+        "比较级and比较级"
+      ],
+      "category": "初中·词法",
+      "detail": "①同级比较：as + 原级 + as（as tall as），否定 not as/so + 原级 + as；②「越……越……」：The + 比较级..., the + 比较级...（The more you read, the wiser you become.）；③「越来越……」：比较级 + and + 比较级（better and better），多音节用 more and more + 原级；④「两者中较……的那个」：the + 比较级 + of the two；⑤修饰比较级的词：much、a lot、even、far、a little、a bit（不能修饰原级）：much taller。"
+    },
+    {
+      "topic": "副词分类与位置",
+      "aliases": [
+        "副词",
+        "方式副词",
+        "地点副词",
+        "位置"
+      ],
+      "category": "初中·词法",
+      "detail": "副词修饰动词、形容词、副词或整句，分方式（carefully、quickly）、频率（often、always）、程度（very、quite、too）、地点（here、there、home）、时间（now、then、yesterday）等。位置规律：方式副词多在动词后（run fast / speak carefully）；频度副词在实义动词前、be/助动词/情态动词后（He often goes there. / He is often late.）；地点在时间前（I studied at home last night.）；句首副词常加逗号（Luckily, we caught the bus.）。"
+    },
+    {
+      "topic": "频度副词",
+      "aliases": [
+        "always",
+        "usually",
+        "often",
+        "sometimes",
+        "never"
+      ],
+      "category": "初中·词法",
+      "detail": "频度按高低排序：always（100%）> usually（约 80%）> often（约 60%）> sometimes（约 30%）> seldom/hardly ever（很少）> never（0%）。位置：be 动词、助动词、情态动词之后，实义动词之前（She is always late. / She always gets up early.）。对频度提问用 How often do you...? 回答 Once a week. / Twice a month. / Every day. 注意 hardly 本身表否定「几乎不」，不能与 not 连用。"
+    },
+    {
+      "topic": "enough / too...to / so...that",
+      "aliases": [
+        "enough",
+        "too...to",
+        "so...that"
+      ],
+      "category": "初中·词法",
+      "detail": "①enough 修饰形容词或副词时后置（old enough、carefully enough），修饰名词时前置（enough money、enough books）；结构「形容词/副词 + enough + to do」：He is old enough to go to school. ②too + 形容词/副词 + to do 表「太……而不能」：He is too young to go to school. ③so + 形容词/副词 + that 从句表「如此……以至于」：He is so young that he can't go to school. 三句可互相转换，是中考同义句改写高频考点。"
+    },
+    {
+      "topic": "时间介词 in/on/at/for/since",
+      "aliases": [
+        "时间介词",
+        "for",
+        "since",
+        "by",
+        "until"
+      ],
+      "category": "初中·词法",
+      "detail": "in + 年/月/季节/泛指上下午（in 2024、in July、in summer、in the morning）；on + 具体某天及某天上下午（on Monday、on June 1st、on a cold morning）；at + 具体时刻与固定搭配（at 6:30、at noon、at night、at Christmas）。for + 时间段（for two years，表持续多久），since + 过去时间点或从句（since 2020、since I came here，表「自从」），常与现在完成时连用；by + 过去/将来时间点表「到……为止」；until 表「直到……为止」。"
+    },
+    {
+      "topic": "地点与方位介词",
+      "aliases": [
+        "in",
+        "on",
+        "at",
+        "方位介词",
+        "介词辨析"
+      ],
+      "category": "初中·词法",
+      "detail": "in 表大地点或在内部（in China、in the room），on 表表面接触或街道（on the desk、on Main Street），at 表具体小地点或门牌（at home、at the bus stop、at 6 King Street）。方位：in front of（外部前面）vs in the front of（内部前部）；behind（后面）；above/below（不接触的上下）vs on/under（接触或正下方）；between（两者之间）vs among（三者及以上之间）；across（从表面横过）vs through（从内部穿过）vs over（从上方越过）。"
+    },
+    {
+      "topic": "方式介词 by / with / in / on",
+      "aliases": [
+        "by",
+        "with",
+        "in",
+        "方式介词"
+      ],
+      "category": "初中·词法",
+      "detail": "by 表「通过某种手段或交通工具」：by bus、by email、by doing（通过做某事）；with 表「用具体工具或伴随」：write with a pen、cut with a knife、a girl with long hair；in 表「用某种语言、材料或方式」：in English、in ink、in a loud voice；on 表「通过某种媒介或乘坐较大型公共交通」：on TV、on the phone、on a bus、on foot（步行固定搭配）。易错：in English（用英语）不能说 with English。"
+    },
+    {
+      "topic": "并列连词与关联连词",
+      "aliases": [
+        "and",
+        "but",
+        "or",
+        "so",
+        "关联连词"
+      ],
+      "category": "初中·词法",
+      "detail": "并列连词：and（并列顺承）、but（转折）、or（选择；否定句中表「和」）、so（结果）、for（原因，较正式）。关联连词：both A and B（两者都，谓语复数）、either A or B（或者……或者）、neither A nor B（既不……也不）、not only A but also B（不但……而且）。后三者连接主语时谓语遵循就近原则：Neither you nor he knows it. / Not only the students but also the teacher is excited. 另外 because 与 so、although 与 but 不能同句连用。"
+    },
+    {
+      "topic": "一般现在时",
+      "aliases": [
+        "一般现在时",
+        "三单",
+        "时间状语"
+      ],
+      "category": "初中·词法",
+      "detail": "表示经常或习惯性动作、客观事实、格言，也可用于时间表或剧情介绍。标志词：always、usually、often、every day、on Sundays、once a week。结构：主语三单时谓语加 -s/-es，其余用原形；否定 don't/doesn't + 原形，疑问 Do/Does + 主语 + 原形。客观真理永远用一般现在时，即使主句是过去时：The teacher told us that the earth moves around the sun."
+    },
+    {
+      "topic": "一般过去时",
+      "aliases": [
+        "一般过去时",
+        "was",
+        "were",
+        "过去式"
+      ],
+      "category": "初中·词法",
+      "detail": "表示过去某时发生的动作或存在的状态，标志词：yesterday、last night/week/year、...ago、in 1999、just now、when I was young。be 动词用 was/were，实义动词用过去式；否定 didn't + 动词原形，疑问 Did + 主语 + 动词原形。规则变化加 -ed，不规则动词需逐一记忆。注意「过去常常」用 used to do：I used to live here."
+    },
+    {
+      "topic": "一般将来时",
+      "aliases": [
+        "will",
+        "be going to",
+        "将来时"
+      ],
+      "category": "初中·词法",
+      "detail": "表示将来发生的动作或状态，结构有 will + 动词原形、be going to + 动词原形、be about to do（马上就要）、be doing（按计划即将发生，常用于 come/go/leave/arrive）。标志词：tomorrow、next week、in two days、soon、in the future。will 多表临时决定、预测、意愿；be going to 多表事先计划或有明显迹象（Look at the clouds! It is going to rain.）。There be 的将来时为 There will be / There is going to be，不能说 There will have。"
+    },
+    {
+      "topic": "现在进行时",
+      "aliases": [
+        "现在进行时",
+        "be doing",
+        "此刻"
+      ],
+      "category": "初中·词法",
+      "detail": "表示此刻或现阶段正在进行的动作：am/is/are + 动词-ing，标志词 now、at the moment、look、listen、these days。与一般现在时区别在于是否强调「正在进行」：He plays football every day.（习惯）vs He is playing football now.（此刻）。部分动词（come、go、leave、arrive、start）可用现在进行时表近期安排：I'm leaving tomorrow. 状态动词（know、like、love、belong、seem）一般不用进行时。"
+    },
+    {
+      "topic": "过去进行时",
+      "aliases": [
+        "过去进行时",
+        "was/were doing",
+        "at that time"
+      ],
+      "category": "初中·词法",
+      "detail": "表示过去某一时刻或某一阶段正在进行的动作：was/were + 动词-ing，标志词 at eight last night、at that time、at this time yesterday、when/while 引导的过去时间从句。常与一般过去时配合：I was reading when he came in.（长动作进行中被短动作打断）；While I was reading, he was writing.（两个长动作同时进行）。注意 when 接短动作或长动作，while 只接延续性动作。"
+    },
+    {
+      "topic": "现在完成时",
+      "aliases": [
+        "现在完成时",
+        "have done",
+        "for",
+        "since",
+        "already"
+      ],
+      "category": "初中·词法",
+      "detail": "表示过去发生或已经完成的动作对现在造成的影响，或从过去持续到现在的动作/状态：have/has + 过去分词。标志词：already、yet、just、ever、never、before、since、for、so far、in the past few years、recently。肯定句用 already（I have already finished.），否定和疑问句用 yet（I haven't finished yet. / Have you finished yet?）。主语三单用 has，其余用 have；过去分词规则加 -ed，不规则须单独记。"
+    },
+    {
+      "topic": "现在完成时与一般过去时区别",
+      "aliases": [
+        "完成时vs过去时",
+        "ago",
+        "since"
+      ],
+      "category": "初中·词法",
+      "detail": "一般过去时只关心动作发生过去的「时间点」，与现在无联系，常配 yesterday、last week、...ago、in 2020、just now；现在完成时强调过去动作对「现在」的影响或持续到现在，不配具体过去时间点。比较：I saw this film yesterday.（只说昨天看过）vs I have seen this film.（所以现在不用再看）。have been to（去过，已回来）vs have gone to（去了，还没回来）vs have been in（待在某地多久），是中考必考 trio。"
+    },
+    {
+      "topic": "过去完成时",
+      "aliases": [
+        "过去完成时",
+        "had done",
+        "过去的过去"
+      ],
+      "category": "初中·词法",
+      "detail": "表示在过去某一时间或动作之前已经完成的动作，即「过去的过去」：had + 过去分词，常与 by the time、before、after、when、by the end of last year 连用：When I got to the station, the train had already left. 注意先发生的动作用过去完成时，后发生的用一般过去时；若两个动作按时间顺序用 and/but 连接，一般都用一般过去时。间接引语中主句过去时，从句常退为过去完成时。"
+    },
+    {
+      "topic": "过去将来时",
+      "aliases": [
+        "过去将来时",
+        "would",
+        "was/were going to"
+      ],
+      "category": "初中·词法",
+      "detail": "表示从过去某一时间点看将来要发生的动作，常用于宾语从句和间接引语：would + 动词原形，或 was/were going to + 动词原形。例：He said he would come tomorrow. / I was going to call you, but I forgot. 主句为过去时，从句表示「将来」时必须用过去将来时，不能用 will，这是时态呼应的核心规则。"
+    },
+    {
+      "topic": "八大时态总览",
+      "aliases": [
+        "八大时态",
+        "时态对照",
+        "时间状语"
+      ],
+      "category": "初中·词法",
+      "detail": "初中八大时态：一般现在（do/does）、一般过去（did）、一般将来（will do / be going to do）、现在进行（am/is/are doing）、过去进行（was/were doing）、现在完成（have/has done）、过去完成（had done）、过去将来（would do）。做题三步：①找时间状语或上下文语境；②判断动作发生时间与状态（习惯/进行/完成/将来）；③套用对应结构并检查主谓一致与时态呼应。"
+    },
+    {
+      "topic": "被动语态基本结构",
+      "aliases": [
+        "被动语态",
+        "be done",
+        "by"
+      ],
+      "category": "初中·词法",
+      "detail": "被动语态表示「主语是动作的承受者」，结构为 be + 过去分词（+ by + 动作执行者）。主动句「Tom broke the window.」变被动为「The window was broken by Tom.」：宾语提前作主语，谓语变 be + 过去分词，be 的时态与原句一致、数与新主语一致，原主语放 by 后（不知或不必说出时可省略 by）。只有及物动词才有被动语态，不及物动词（happen、arrive、sleep、belong）无被动。"
+    },
+    {
+      "topic": "各时态被动语态",
+      "aliases": [
+        "被动语态时态",
+        "is done",
+        "was done",
+        "will be done"
+      ],
+      "category": "初中·词法",
+      "detail": "一般现在时被动：am/is/are + 过去分词（English is spoken here.）；一般过去时：was/were + 过去分词（The bridge was built in 1990.）；一般将来时：will be + 过去分词（The work will be finished tomorrow.）；现在进行时：am/is/are being + 过去分词；过去进行时：was/were being + 过去分词；现在完成时：have/has been + 过去分词；含情态动词：can/must/should be + 过去分词（The homework must be finished today.）。核心是「be 变时态，过去分词不变」。"
+    },
+    {
+      "topic": "主动表被动的特殊情况",
+      "aliases": [
+        "主动表被动",
+        "sell well",
+        "need doing"
+      ],
+      "category": "初中·词法",
+      "detail": "少数情况下主动形式表达被动含义：①表事物固有属性的不及物化用法，如 The book sells well.（书畅销）、The pen writes smoothly.（笔好写）、The door won't open.（门打不开），常配 well、easily、smoothly；②need/want/require + doing = to be done：The room needs cleaning. = The room needs to be cleaned.；③be worth doing（值得被做）：The film is worth seeing. 这些结构不能误加 being。"
+    },
+    {
+      "topic": "系动词",
+      "aliases": [
+        "系动词",
+        "look",
+        "feel",
+        "sound",
+        "seem"
+      ],
+      "category": "初中·词法",
+      "detail": "系动词连接主语与表语，后接形容词而非副词：be；表变化（become、get、turn、grow、go）；表感官（look、feel、sound、smell、taste）；表保持（keep、stay、remain）；表似乎（seem、appear）。例：The soup tastes good. / He looks tired. / It gets cold. 注意 look 作实义动词「看」时由副词修饰（look carefully），作系动词「看起来」时由形容词修饰（look careful 错，应 look careful→look careful? 正确为 look careful 错 / look calm 对，即系动词后用形容词）。"
+    },
+    {
+      "topic": "助动词",
+      "aliases": [
+        "助动词",
+        "do",
+        "have",
+        "be"
+      ],
+      "category": "初中·词法",
+      "detail": "助动词本身无实义，辅助构成疑问、否定、时态和语态：be（进行时和被动）、do/does/did（一般现在/过去疑问否定，以及强调：I do like it.）、have/has/had（完成时）。助动词后接相应形式：be 后接 V-ing 或过去分词，do 后接动词原形，have 后接过去分词。注意主语为三单时疑问否定用 does，而完成时用 has。"
+    },
+    {
+      "topic": "情态动词",
+      "aliases": [
+        "can",
+        "may",
+        "must",
+        "should",
+        "need",
+        "have to"
+      ],
+      "category": "初中·词法",
+      "detail": "情态动词表能力、许可、义务、推测或建议，后接动词原形，无人称和数的变化：can/could（能力、请求）、may/might（许可、可能）、must（必须、肯定推测）、should（应该、建议）、need（需要）、have to（不得不，客观需要）、will/would（意愿、请求）。否定：mustn't 表「禁止」，don't have to / needn't 表「不必」，二者意义完全不同：You mustn't smoke here.（禁止吸烟）vs You don't have to come.（不必来）。"
+    },
+    {
+      "topic": "情态动词表推测",
+      "aliases": [
+        "must",
+        "can't",
+        "may",
+        "might",
+        "推测"
+      ],
+      "category": "初中·词法",
+      "detail": "对现在情况推测：must（一定，肯定把握大，只用于肯定句）、can't/couldn't（不可能，否定推测）、may/might/could（可能，把握较小）。对过去情况推测：must have done（一定做过）、can't/couldn't have done（不可能做过）、may/might have done（可能做过）。例：The lights are on. He must be at home. / He can't be at home — I saw him at school. 注意肯定推测不用 can，疑问推测常用 can/could。"
+    },
+    {
+      "topic": "must 与 have to",
+      "aliases": [
+        "must",
+        "have to",
+        "区别"
+      ],
+      "category": "初中·词法",
+      "detail": "must 表说话人主观认为「必须」，无人称时态变化，无过去式（过去用 had to），否定 mustn't 表「禁止」；have to 表客观条件迫使「不得不」，有人称和时态变化（has to、had to、will have to），否定 don't have to 表「不必」。例：It's raining, so I have to take an umbrella.（客观） / We must study hard.（主观）。回答 Must I...? 的否定用 No, you needn't. / No, you don't have to.，不能用 No, you mustn't."
+    },
+    {
+      "topic": "动词不定式 to do",
+      "aliases": [
+        "不定式",
+        "to do",
+        "句法功能"
+      ],
+      "category": "初中·词法",
+      "detail": "不定式由 to + 动词原形构成，具有名词、形容词、副词性质，可作主语（To learn English well is important. / It is important to learn English well.）、宾语（I want to go.）、宾语补足语（Ask him to come.）、定语（I have a lot of homework to do.）、状语（I got up early to catch the bus. 表目的）。注意 decide、hope、want、plan、refuse、promise、expect、would like 后接 to do；make/let/have 后接不带 to 的不定式（make him laugh）。"
+    },
+    {
+      "topic": "动名词 doing",
+      "aliases": [
+        "动名词",
+        "doing",
+        "介词后"
+      ],
+      "category": "初中·词法",
+      "detail": "动名词具名词性质，可作主语（Reading is useful.）、宾语（I enjoy reading.）、表语（My hobby is swimming.）、定语（a swimming pool）。介词后必须接动名词：be interested in reading、good at singing、thank you for helping、give up smoking、look forward to seeing（to 是介词！）。常接 doing 的动词：enjoy、finish、mind、practice、suggest、avoid、keep、spend...doing、have fun doing。"
+    },
+    {
+      "topic": "接不定式与动名词意义不同的动词",
+      "aliases": [
+        "remember",
+        "forget",
+        "stop",
+        "try",
+        "意义区别"
+      ],
+      "category": "初中·词法",
+      "detail": "几组高频易混：remember/forget + to do（记得/忘记要去做，未做）vs + doing（记得/忘记做过，已做）；stop + to do（停下来去做另一件事）vs + doing（停止正在做的事）；try + to do（努力去做）vs + doing（试试某种方法）；go on + to do（接着做另一件事）vs + doing（继续做同一件事）；regret + to do（遗憾地说）vs + doing（后悔做过）。例：He stopped to have a rest.（停下工作去休息）vs He stopped smoking.（戒烟）。"
+    },
+    {
+      "topic": "现在分词与过去分词",
+      "aliases": [
+        "现在分词",
+        "过去分词",
+        "doing",
+        "done"
+      ],
+      "category": "初中·词法",
+      "detail": "分词具形容词性质：现在分词 doing 表主动、进行（a crying baby、an interesting book、The story is exciting.）；过去分词 done 表被动、完成（a broken window、a boy called Tom、I am interested in music.）。区别：interesting 令人感兴趣的（修饰物），interested 感兴趣的（修饰人）；同理 exciting/excited、boring/bored、tiring/tired、surprising/surprised。分词作状语时与主语存在主动或被动关系：Seeing the dog, he ran away. / Seen from the hill, the city looks beautiful."
+    },
+    {
+      "topic": "主谓一致基本原则",
+      "aliases": [
+        "主谓一致",
+        "单数",
+        "复数"
+      ],
+      "category": "初中·词法",
+      "detail": "谓语单复数由主语决定：单数主语、不可数名词、不定式/动名词作主语用单数；复数主语用复数；and 连接两个并列主语一般用复数（Tom and Jerry are friends.），但表同一人/物/概念时用单数（The writer and teacher is coming. 一人兼两职）。each/every/no + 单数名词作主语用单数（Every student has a book.）。"
+    },
+    {
+      "topic": "主谓一致特殊情况",
+      "aliases": [
+        "就近原则",
+        "就远原则",
+        "集合名词"
+      ],
+      "category": "初中·词法",
+      "detail": "①就近原则：either...or、neither...nor、not only...but also、there be 与最近主语一致（Neither he nor his friends are here.）；②就远原则：as well as、together with、with、along with、except、besides 与最前面主语一致（Tom with his friends is playing.）；③集合名词：family、team、class、group 表整体用单数，表成员用复数（His family is big. / His family are watching TV.），people、police、cattle 永远用复数；④分数/百分数/all/some/most + of + 名词，由名词决定（Most of the water is gone. / Most of the students are here.）。"
+    },
+    {
+      "topic": "短语动词",
+      "aliases": [
+        "短语动词",
+        "动词+副词",
+        "动词+介词"
+      ],
+      "category": "初中·词法",
+      "detail": "短语动词由动词加副词或介词构成，整体表一个意思：look after（照顾）、look for（寻找）、look up（查阅）、look forward to（期待，to 为介词）、give up（放弃）、turn on/off（开/关）、put on（穿上）、take off（脱下/起飞）、get along with（与……相处）、catch up with（赶上）、be good at（擅长）、be afraid of（害怕）。宾语是代词时必须放在动词与副词之间：turn it on（不能说 turn on it）；介词短语则代词放介词后：look after him。"
+    },
+    {
+      "topic": "使役动词与宾补",
+      "aliases": [
+        "make",
+        "let",
+        "have",
+        "get",
+        "宾补"
+      ],
+      "category": "初中·词法",
+      "detail": "make/let/have + 宾语 + 动词原形（make me laugh、Let him go、Have him call me）；get + 宾语 + to do（get him to call me）；make/keep/find + 宾语 + 形容词（make the room clean、keep the door open、find the book interesting）；have + 宾语 + done 表「让别人做某事」（have my hair cut 理发）。被动语态中 make 后的不定式须带 to：He was made to laugh."
+    },
+    {
+      "topic": "延续性与非延续性动词",
+      "aliases": [
+        "延续性动词",
+        "完成时",
+        "for",
+        "since"
+      ],
+      "category": "初中·词法",
+      "detail": "现在完成时与 for/since 时间段连用时，谓语必须是延续性动词（live、work、study、stay、keep、be、have、wear）。非延续性（瞬间）动词如 buy、borrow、die、leave、arrive、begin、join、come、go 不能直接与 for/since 时间段连用，需转换：buy → have（I have had the car for 3 years.）、borrow → keep、die → be dead、leave → be away、join → be in / be a member of、begin → be on。这是中考同义句与改错的高频考点。"
+    },
+    {
+      "topic": "五大基本句型",
+      "aliases": [
+        "S+V",
+        "S+V+O",
+        "S+V+P",
+        "五大句型"
+      ],
+      "category": "初中·句法",
+      "detail": "英语所有句子都基于五大基本句型：①主谓 S+V（Birds fly.）；②主谓宾 S+V+O（I like music.）；③主系表 S+V+P（She is happy.）；④主谓双宾 S+V+IO+DO（He gave me a book. = He gave a book to me.）；⑤主谓宾补 S+V+O+OC（We call him Tom. / I found the book interesting.）。判断是否能接双宾或宾补，取决于动词本身的用法，不能按中文直译。"
+    },
+    {
+      "topic": "句子成分",
+      "aliases": [
+        "主语",
+        "谓语",
+        "宾语",
+        "定语",
+        "状语",
+        "补语"
+      ],
+      "category": "初中·句法",
+      "detail": "主语是动作发出者或陈述对象（名词/代词/动名词/从句）；谓语说明主语的动作或状态（实义动词或系动词）；宾语是动作承受者（动词宾语、介词宾语、双宾）；定语修饰名词（形容词、名词、介词短语、定语从句）；状语修饰动词、形容词或整句，表时间、地点、方式、原因、条件、目的、结果；补语补充主语或宾语（表语属主语补语，宾补补充宾语）。分析长句先找主干「主谓宾/主系表」，再看枝叶。"
+    },
+    {
+      "topic": "陈述句与否定句",
+      "aliases": [
+        "陈述句",
+        "否定句",
+        "not"
+      ],
+      "category": "初中·句法",
+      "detail": "陈述句分肯定与否定。变否定：①有 be/助动词/情态动词时，直接在后面加 not（isn't、won't、can't）；②只有实义动词时，按人称时态借助 do/does/did + not + 动词原形（He doesn't play football.）；③含 some 时否定句一般改 any（I don't have any money.），含 already 改 yet，含 both/all 改 neither/none（部分否定用 not...all/both 表「并非都」）。"
+    },
+    {
+      "topic": "一般疑问句",
+      "aliases": [
+        "一般疑问句",
+        "Do",
+        "Is",
+        "Can"
+      ],
+      "category": "初中·句法",
+      "detail": "一般疑问句用 Yes/No 回答。变法：把 be 动词、助动词或情态动词提到主语前；若无这三类词，则按人称时态在句首加 Do/Does/Did，主语后动词恢复原形。答语必须与问句首字母动词一致：Do you...? → Yes, I do. / No, I don't.；Can she...? → Yes, she can.；Is he...? → Yes, he is.（不能缩写为 Yes, he's.）。问句第二人称 I/we 在答语中通常转为 I，you 转为 I/we。"
+    },
+    {
+      "topic": "特殊疑问句",
+      "aliases": [
+        "特殊疑问句",
+        "what",
+        "where",
+        "how"
+      ],
+      "category": "初中·句法",
+      "detail": "特殊疑问句由「疑问词 + 一般疑问句语序」构成，不能用 Yes/No 回答。常见疑问词：What（事物/职业）、Who（人，主格）、Whom（人，宾格）、Whose（所属）、Which（选择）、When（时间）、Where（地点）、Why（原因，用 because 答）、How（方式/程度）、How old / many / much / often / long / far / soon。若疑问词作主语或修饰主语，语序仍为陈述句：Who broke the window? / Which book is yours?"
+    },
+    {
+      "topic": "选择疑问句",
+      "aliases": [
+        "选择疑问句",
+        "or",
+        "选择"
+      ],
+      "category": "初中·句法",
+      "detail": "选择疑问句提供两个或多个选项供选择，结构为「一般疑问句 + or + 选择部分」或「省略形式 + or + ...」，如 Would you like tea or coffee? / Is he a doctor or a teacher? 回答不能用 Yes/No，要直接说出选择项：Coffee, please. / He is a teacher. 注意 or 连接的并列成分要形式一致，朗读时 or 前升调、or 后降调。"
+    },
+    {
+      "topic": "反意疑问句",
+      "aliases": [
+        "反意疑问句",
+        "tag question",
+        "前肯后否"
+      ],
+      "category": "初中·句法",
+      "detail": "反意疑问句由「陈述句 + 简短问句」组成，遵循「前肯后否、前否后肯」，前后人称与动词保持一致：You are a student, aren't you? / He doesn't like it, does he? 特殊注意：前句含 never、few、little、hardly、nothing、nobody 等否定词时视为否定，后问用肯定；祈使句后一般用 will you（Let's... 后用 shall we）；主语是 everyone/someone 时附问句用 they；主语是 everything/this/that 时用 it；I am... 后附问句用 aren't I。回答依据事实：事实肯定用 Yes，事实否定用 No（与中文「对/不对」易混）。"
+    },
+    {
+      "topic": "祈使句",
+      "aliases": [
+        "祈使句",
+        "Don't",
+        "Let's"
+      ],
+      "category": "初中·句法",
+      "detail": "祈使句省略主语 you，用动词原形开头表命令、请求、建议、警告：Open the door. / Be quiet. / Don't be late.。肯定句加 please 更礼貌（可置句首或句末）；否定一律 Don't + 原形；Let's + 原形表「让我们（包括对方）」，否定 Let's not...；Let us + 原形表「请允许我们（不含对方）」，否定 Don't let us...。祈使句 + and + 陈述句表「……就会」（Hurry up, and you'll catch the bus.），祈使句 + or + 陈述句表「……否则」（Hurry up, or you'll be late.）。"
+    },
+    {
+      "topic": "感叹句 What 与 How",
+      "aliases": [
+        "感叹句",
+        "What",
+        "How"
+      ],
+      "category": "初中·句法",
+      "detail": "What 修饰名词（短语）：What + a/an + 形容词 + 可数单数 + 主语 + 谓语！（What a beautiful city it is!）；What + 形容词 + 可数复数/不可数 + 主语 + 谓语！（What beautiful flowers they are! / What bad weather it is!）。How 修饰形容词或副词：How + 形容词/副词 + 主语 + 谓语！（How beautiful the city is! / How fast he runs!）；也可 How + 形容词 + a/an + 可数单数 + 主语 + 谓语！口诀「What 提名词，How 提形副」，去掉主语谓语后看剩余部分中心词是名词还是形副即可判断。"
+    },
+    {
+      "topic": "There be 句型进阶",
+      "aliases": [
+        "There be",
+        "就近原则",
+        "将来与完成"
+      ],
+      "category": "初中·句法",
+      "detail": "There be 表「某地存在某物」，be 与后接第一个名词就近一致；否定加 not（There is no water. / There isn't any water.），疑问把 be 提前（Are there any books? 回答 Yes, there are. / No, there aren't.）。变时态：There was/were...（过去）、There will be / There is going to be...（将来，不能说 There will have）、There have/has been...（完成）。注意 There be 与 have 不能混用：There is a book on the desk. = The desk has a book? 后者不自然，应说 The desk has a book on it 或 There is...。"
+    },
+    {
+      "topic": "宾语从句三要素",
+      "aliases": [
+        "宾语从句",
+        "引导词",
+        "语序",
+        "时态呼应"
+      ],
+      "category": "初中·句法",
+      "detail": "宾语从句作动词、介词或形容词的宾语，必须掌握三要素：①引导词：陈述句用 that（可省），一般疑问句用 if/whether（是否，介词后或紧跟 or not 只能用 whether），特殊疑问句用原疑问词；②语序：一律用陈述句语序（主语在谓语前），不能倒装，如 I don't know where he lives.（不是 where does he live）；③时态呼应：主句现在时，从句按需用任意时态；主句过去时，从句须用过去某时态（一般过去/过去进行/过去完成/过去将来），但客观真理仍用一般现在时。"
+    },
+    {
+      "topic": "直接引语与间接引语",
+      "aliases": [
+        "直接引语",
+        "间接引语",
+        "转述"
+      ],
+      "category": "初中·句法",
+      "detail": "直接引语加引号原话转述，间接引语转述原意需作四类变化：①人称：一随主、二随宾、三不变；②时态：主句过去时，一般现在→一般过去，现在进行→过去进行，现在完成→过去完成，一般将来→过去将来，一般过去→过去完成；③时间地点状语：now→then、today→that day、yesterday→the day before、tomorrow→the next day、here→there；④语序：疑问句变陈述语序，祈使句变「tell/ask sb (not) to do」。例：He said, \"I am busy.\" → He said that he was busy."
+    },
+    {
+      "topic": "时间状语从句",
+      "aliases": [
+        "when",
+        "while",
+        "as",
+        "until",
+        "as soon as"
+      ],
+      "category": "初中·句法",
+      "detail": "引导词：when（当……时，可接短动作或长动作）、while（当……时，只接延续性动作，强调同时进行）、as（一边……一边，强调同步）、before/after（在……之前/之后）、until/till（直到……为止；not...until 表「直到……才」）、as soon as（一……就……）、since（自从）。关键规则：主句为一般将来时时，时间状语从句要用一般现在时表将来，即「主将从现」：I will call you when I arrive.（不是 when I will arrive）。"
+    },
+    {
+      "topic": "条件状语从句",
+      "aliases": [
+        "if",
+        "unless",
+        "主将从现"
+      ],
+      "category": "初中·句法",
+      "detail": "if（如果）与 unless（除非 = if...not）引导条件状语从句，同样遵循「主将从现」：If it rains tomorrow, we will stay at home. / You will fail unless you work hard.（= if you don't work hard）。注意 if 引导宾语从句「是否」时不受主将从现限制：I don't know if he will come. 区分方法：表「如果」是条件状语从句（主将从现），表「是否」是宾语从句（按需随时态）。"
+    },
+    {
+      "topic": "原因、目的、结果状语从句",
+      "aliases": [
+        "because",
+        "so that",
+        "so...that",
+        "such...that"
+      ],
+      "category": "初中·句法",
+      "detail": "原因：because（直接原因，回答 why，语气最强）、since（既然，双方已知）、as（由于，较口语）、for（补充说明，不置句首）；because 不能与 so 同句。目的：so that / in order that + 从句（以便，常含 can/could/may/might），也可 to do / in order to do 简化。结果：so + 形容词/副词 + that 从句，such + (a/an) + 形容词 + 名词 + that 从句；such 修饰名词，so 修饰形副，但 such a good idea = so good an idea；so many/much/few/little + 名词只能用 so。"
+    },
+    {
+      "topic": "让步与比较状语从句",
+      "aliases": [
+        "although",
+        "though",
+        "even if",
+        "as...as"
+      ],
+      "category": "初中·句法",
+      "detail": "让步：although/though（虽然，尽管）、even though/even if（即使）引导，主句不能再用 but，但可用 yet/still；although 较正式，though 可放句末作副词（It was hard, though.）。比较：as + 原级 + as（和……一样）、not as/so + 原级 + as（不如）、比较级 + than（比……更）、the + 比较级..., the + 比较级...（越……越……）。比较对象必须同类且逻辑合理：The population of China is larger than that of Japan.（用 that 代 population）。"
+    },
+    {
+      "topic": "定语从句关系代词",
+      "aliases": [
+        "定语从句",
+        "that",
+        "which",
+        "who",
+        "whose"
+      ],
+      "category": "初中·句法",
+      "detail": "定语从句修饰名词或代词（先行词），放在先行词后。关系代词：that（指人或物，作主/宾/表语）、which（指物，作主/宾）、who（指人，作主/宾）、whom（指人，只作宾）、whose（指人或物，表所属，作定语）：The boy who is speaking is Tom. / The book that/which I bought is interesting. / The girl whose father is a doctor studies hard. 关系代词作宾语时可省略（The book I bought...），作主语时不可省略且谓语单复数与先行词一致。"
+    },
+    {
+      "topic": "定语从句只用 that 的情况",
+      "aliases": [
+        "只用that",
+        "先行词",
+        "不定代词"
+      ],
+      "category": "初中·句法",
+      "detail": "以下情况关系代词习惯只用 that 而不用 which/who：①先行词为 all、everything、nothing、something、anything、little、much、none、few 等不定代词；②先行词被 the only、the very、the last、the first、序数词、最高级修饰（the only book that I have）；③先行词被 all、every、no、some、any、little、much 修饰；④先行词同时包含人和物（the people and things that I saw）；⑤主句以 Which/Who 开头避免重复（Which is the book that you want?）。"
+    },
+    {
+      "topic": "定语从句关系副词",
+      "aliases": [
+        "where",
+        "when",
+        "why",
+        "关系副词"
+      ],
+      "category": "初中·句法",
+      "detail": "关系副词在从句中作状语：where = 介词 + which（指地点，先行词是 place、city、school、house 等，且从句不缺主宾：This is the school where I studied. = ...in which I studied.）；when = 介词 + which（指时间，先行词是 day、year、time 等：I still remember the day when we first met.）；why = for which（指原因，先行词通常是 reason：That's the reason why he was late.）。判断用关系代词还是关系副词：看从句缺不缺主语或宾语，缺则用 that/which/who，不缺且先行词是时间地点原因则用 when/where/why。"
+    },
+    {
+      "topic": "三大从句辨析",
+      "aliases": [
+        "宾语从句",
+        "定语从句",
+        "状语从句",
+        "区别"
+      ],
+      "category": "初中·句法",
+      "detail": "三大从句看它在主句中充当什么成分：①宾语从句作宾语，位于动词/介词后，语序为陈述语序（I know that he is right.）；②定语从句作定语，紧跟名词（先行词）之后，修饰限定该名词（The man who called you is my uncle.）；③状语从句作状语，表时间、条件、原因、结果、目的、让步、比较，位置较灵活（If you need help, call me. / Call me if you need help.）。做题先找从句起点与功能，再套对应规则。"
+    },
+    {
+      "topic": "倒装句（So/Neither）",
+      "aliases": [
+        "So do I",
+        "Neither do I",
+        "倒装"
+      ],
+      "category": "初中·句法",
+      "detail": "表示「某人也一样」用 So + 助动词/情态动词/be + 主语（I like English. — So do he? 错，应为 So do I. / He is tall. — So am I.）；表示「某人也不」用 Neither/Nor + 助动词/be + 主语（I don't like coffee. — Neither do I.）。助动词与前句保持一致，主语换了就要倒装。注意 So he does. 表示「他确实如此」（不倒装，强调肯定前句），与 So does he.（他也一样）意义完全不同，是常考辨析点。"
+    },
+    {
+      "topic": "spend / cost / take / pay",
+      "aliases": [
+        "花费",
+        "spend",
+        "cost",
+        "take",
+        "pay"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "四词都表「花费」但主语与结构不同：①spend 主语是人，spend time/money on sth 或 (in) doing sth（I spent two hours on my homework. / She spent 50 yuan on the dress.）；②cost 主语是物，sth costs (sb) + 钱（The book cost me 20 yuan.），不用于时间；③take 常用 It takes sb + 时间 + to do sth（It took me an hour to get there.）；④pay 主语是人，pay + 钱 + for sth（I paid 20 yuan for the book.）。口诀「人 spend、物 cost、It take、人 pay for」。"
+    },
+    {
+      "topic": "borrow / lend / keep",
+      "aliases": [
+        "借",
+        "borrow",
+        "lend",
+        "keep"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "borrow 表「向别人借入」，搭配 borrow sth from sb（May I borrow your pen?）；lend 表「借给别人」，搭配 lend sb sth = lend sth to sb（Can you lend me your pen?）；keep 表「借并保持多久」，是延续性动词，可与时间段连用（How long can I keep the book? — For two weeks.）。borrow 与 lend 都是瞬间动作，不能说 borrow the book for two weeks，必须换成 keep。记忆：borrow...from（借进），lend...to（借出）。"
+    },
+    {
+      "topic": "look / see / watch / read",
+      "aliases": [
+        "看",
+        "look",
+        "see",
+        "watch",
+        "read"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "look 表「看」的动作，不及物，搭配 look at（Look at the blackboard.）；see 表「看见」的结果（I saw a bird.），也可表「会见、明白」；watch 表「观看动态画面」，如 watch TV、watch a game、watch a movie；read 表「阅读文字」，如 read a book、read a newspaper、read a map。四词对应「动作—结果—动态观看—文字阅读」，中文都译作「看」，但英语不可互换。"
+    },
+    {
+      "topic": "say / speak / tell / talk",
+      "aliases": [
+        "说",
+        "say",
+        "speak",
+        "tell",
+        "talk"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "say 强调「说的内容」，后接所说的话（He said \"Hello\". / say something in English）；speak 强调「说某种语言或正式发言」（speak English、speak at the meeting），后接语言时不用介词；tell 表「告诉、讲述」，常接双宾 tell sb sth / tell sb about sth，搭配 tell a story、tell the truth、tell a lie；talk 表「交谈」，不及物，talk to/with sb about sth。固定：What did he say? / Can you speak English? / Tell me the truth."
+    },
+    {
+      "topic": "arrive / reach / get to",
+      "aliases": [
+        "到达",
+        "arrive",
+        "reach",
+        "get to"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "arrive 不及物：arrive at + 小地点（arrive at the station）、arrive in + 大地点（arrive in Beijing）、arrive 后不接地点时单独用（The train arrived.）；reach 及物，直接接地点名词（reach Beijing / reach the station），不加介词；get to + 地点（get to school），但接 here、there、home 等副词时要省略 to（get home、get there）。同义句转换常考：arrive in = reach = get to。"
+    },
+    {
+      "topic": "listen / hear / sound",
+      "aliases": [
+        "听",
+        "listen",
+        "hear",
+        "sound"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "listen 表「听」的主动动作，不及物，搭配 listen to（Listen to me carefully.）；hear 表「听见」的结果（I heard a strange noise.），也可表「听说」hear of/about；sound 是系动词「听起来」，后接形容词（That sounds good. / It sounds like a good idea.）。三者对应「动作—结果—系动词」，与 look/see、smell 等感官动词体系平行。"
+    },
+    {
+      "topic": "wear / put on / dress / in",
+      "aliases": [
+        "穿",
+        "wear",
+        "put on",
+        "dress",
+        "in"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "wear 表「穿着」的状态，后接衣物（He wears a blue coat.）；put on 表「穿上」的动作（Put on your coat, it's cold.）；dress 的宾语是人不是衣服（dress the baby、get dressed、be dressed in red）；in + 颜色/衣物表「穿着……的」，作后置定语（the girl in red、the man in a black coat）。另 have on 也表状态，但不用进行时；wear 可用进行时（He is wearing a hat.）。"
+    },
+    {
+      "topic": "alone / lonely",
+      "aliases": [
+        "独自",
+        "alone",
+        "lonely",
+        "孤独"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "alone 作形容词或副词，客观表「独自、单独」，不含感情色彩，作表语或状语（I live alone. / He is alone at home.），一般不置于名词前；lonely 是形容词，主观表「孤独的、寂寞的」，带感情色彩，可作定语或表语（a lonely old man、I feel lonely.），还可修饰地点表「偏僻的」（a lonely village）。口诀「alone 独自一人，lonely 心里孤单」；I am alone, but I don't feel lonely. 是经典例句。"
+    },
+    {
+      "topic": "rise / raise",
+      "aliases": [
+        "上升",
+        "rise",
+        "raise",
+        "举起"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "rise 不及物，表「自己上升、升起、起身」，无宾语，过去式 rose、过去分词 risen（The sun rises in the east. / Prices rose. / He rose from his seat.）；raise 及物，表「把某物举起、提高、筹集、饲养」，必须有宾语（raise your hand、raise prices、raise money、raise cows）。口诀「rise 自己升，raise 举别人」。易错：He raised his head.（抬头）不能写 He rose his head."
+    },
+    {
+      "topic": "lie / lay",
+      "aliases": [
+        "躺",
+        "lie",
+        "lay",
+        "撒谎",
+        "放置"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "三个易混词：lie（躺，位于）不及物，原形 lie → lay → lain → lying（He lay on the bed. / The village lies in the valley.）；lie（说谎）不及物，规则变化 lie → lied → lied → lying（He lied to me.）；lay（放置、产卵）及物，lay → laid → laid → laying（She laid the book on the desk. / The hen laid an egg.）。注意「躺」的过去式 lay 恰好与「放置」原形同形，是中考高频陷阱。"
+    },
+    {
+      "topic": "used to do / be used to doing / be used to do",
+      "aliases": [
+        "used to",
+        "习惯于",
+        "被用于"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "①used to + 动词原形：过去常常……（现在不再），如 I used to play football.；②be/get used to + 名词/动名词：习惯于……，to 是介词，如 He is used to getting up early. / I'm used to the weather here.；③be used to + 动词原形：被用于做某事（被动语态），如 Wood is used to make paper.。三句结构相似但意义完全不同，判断关键是 to 后接原形还是 -ing、以及主语是人还是物。"
+    },
+    {
+      "topic": "too much / much too / too many",
+      "aliases": [
+        "too much",
+        "much too",
+        "too many"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "too much + 不可数名词（too much water、too much homework）或单独作副词短语表「太多」；too many + 可数名词复数（too many people、too many books）；much too + 形容词/副词，表「实在太……」（much too heavy、much too expensive）。口诀「much too 修饰形副，too much 修饰不可数，too many 修饰可数复数」。同族：so many/much、a lot of 既可修饰可数复数也可修饰不可数。"
+    },
+    {
+      "topic": "a few / few / a little / little",
+      "aliases": [
+        "few",
+        "a few",
+        "little",
+        "a little"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "a few 与 few 修饰可数名词复数，a little 与 little 修饰不可数名词；带 a 表肯定含义「有一些」，不带 a 表否定含义「几乎没有」：There are a few apples in the basket.（有几个）vs There are few apples.（几乎没了）；I have a little money.（有一点）vs I have little money.（几乎没钱）。另有 quite a few（相当多，修饰可数复数）和 only a little（只有一点点），需整体记忆。"
+    },
+    {
+      "topic": "other / others / the other / another / the others",
+      "aliases": [
+        "other",
+        "others",
+        "another",
+        "the other"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "other + 名词（别的……，泛指）；others = other + 复数名词（别的人/物，泛指，不特指范围）；the other 表「两者中的另一个」或「其余全部」（one...the other... / Some...the others...）；another 表「三者及以上中的另一个；又一个」，后接单数名词或数词 + 复数名词（another two days）；the others 表特定范围内「其余全部」。例：I have two pens. One is red, the other is blue. / Some students like math, others like English, the others like art."
+    },
+    {
+      "topic": "both / all / either / neither / none",
+      "aliases": [
+        "both",
+        "all",
+        "either",
+        "neither",
+        "none"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "both「两者都」（谓语复数），all「三者及以上都」（指人用 all，指物常用 all）；either「两者中任一」（谓语单数），neither「两者都不」（谓语单数），none「三者及以上都不」（可指人或物，常接 of）。否定辨析：both 的部分否定用 not...both（并非两者都）；全否定用 neither；all 的部分否定 not...all（并非都）；全否定用 none。例：Both answers are right. / Neither answer is right. / None of them came."
+    },
+    {
+      "topic": "in front of / in the front of / before",
+      "aliases": [
+        "在前",
+        "in front of",
+        "before"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "in front of 表「在……（外部）的前面」，如 There is a tree in front of the house.（树在房子外前面）；in the front of 表「在……（内部）的前部」，如 The teacher stands in the front of the classroom.（老师在教室内部前面）；before 多表时间「在……之前」，也可表顺序或空间「在……前面」（正式）。类似的成对介词还有 in the tree/on the tree、in the wall/on the wall（窗户嵌在墙里用 in，图画挂在墙表面用 on）。"
+    },
+    {
+      "topic": "across / through / over",
+      "aliases": [
+        "穿过",
+        "across",
+        "through",
+        "over"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "across 表「从物体表面横穿」，如 walk across the street、swim across the river；through 表「从立体空间内部穿过」，如 walk through the forest、go through the door、look through the window；over 表「从上方越过（不接触）」，如 jump over the fence、fly over the city、climb over the mountain。口诀「表面 across，内部 through，上方 over」。注意 cross 是动词（cross the street = walk across the street）。"
+    },
+    {
+      "topic": "between / among",
+      "aliases": [
+        "between",
+        "among",
+        "在……之间"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "between 一般指「两者之间」，常与 and 连用（between you and me、between A and B）；若涉及三个及以上但强调两两之间的独立关系或明确位置，也可用 between（The house is between the school, the park and the shop.）。among 指「三者及以上之中」，表示在群体中间（among the students、among the trees）。记忆：两者用 between，三者及以上群体用 among。"
+    },
+    {
+      "topic": "besides / except / except for",
+      "aliases": [
+        "besides",
+        "except",
+        "除……之外"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "besides 表「除……之外还有（包含在内）」，如 Besides English, I also speak French.（会英语，也会法语）；except 表「除……之外（不包括，从同类整体中排除）」，如 All the students are here except Tom.（Tom 没来）；except for 表「除某一点外，其余都好」，用于排除细节或不同类事物，如 The essay is good except for a few spelling mistakes.。辨析关键：besides 是「加上」，except 是「减去」。"
+    },
+    {
+      "topic": "前缀构词法",
+      "aliases": [
+        "前缀",
+        "un-",
+        "dis-",
+        "re-",
+        "前缀变义"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "前缀一般改变词义而不改变词性：un-/in-/im-/il-/ir- 表否定（unhappy、impossible、illegal、irregular）；dis- 表否定或去除（disagree、discover、disappear）；re- 表「再、重新」（return、review、rewrite）；pre- 表「之前」（preview、predict、prepare）；mis- 表「错误」（mistake、misunderstand）；over- 表「过度」（overwork、overcome）；under- 表「不足、在下」（underpay、underground）；tele- 表「远距离」（telephone、television）。掌握前缀能快速推断生词含义。"
+    },
+    {
+      "topic": "后缀构词法",
+      "aliases": [
+        "后缀",
+        "-er",
+        "-tion",
+        "-ful",
+        "-less",
+        "词性转换"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "后缀主要改变词性：名词后缀 -er/-or/-ist（teacher、actor、scientist）、-tion/-sion/-ment/-ness（education、decision、development、happiness）；形容词后缀 -ful/-less（useful、useless）、-able/-ible（comfortable、possible）、-ous（dangerous）、-y（rainy）、-ive（active）；副词后缀 -ly（quickly、happily，注意 true→truly、quick→quickly）；动词后缀 -ize/-ise（realize）、-en（widen、strengthen）、-fy（simplify）。词性转换题在语法填空中几乎必考。"
+    },
+    {
+      "topic": "合成词与转化词",
+      "aliases": [
+        "合成词",
+        "转化",
+        "复合词"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "合成词由两个或多个词组合而成：合成名词（classroom、schoolbag、football、sunshine、motherland）、合成形容词（good-looking、five-year-old、well-known、hard-working）、合成动词（overcome、understand）、合成副词（everywhere、downstairs）。转化词是不加词缀直接改变词性：work（工作 n./v.）、water（水 n./浇水 v.）、book（书 n./预订 v.）、clean（干净的 adj./打扫 v.）、light（灯 n./轻的 adj./点亮 v.）。阅读中遇到熟词新性要结合句法判断词性。"
+    },
+    {
+      "topic": "高频短语动词",
+      "aliases": [
+        "短语动词",
+        "look after",
+        "give up",
+        "固定搭配"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "中考高频短语：look after（照顾）、look for（寻找）、look up（查阅）、look forward to（期待，to 为介词后接 doing）、listen to（听）、get up（起床）、get on/off（上/下车）、get along with（与……相处）、give up（放弃）、put up（张贴/搭建）、put off（推迟）、turn on/off/up/down（开/关/调高/调低）、take off（脱下/起飞）、take part in（参加）、catch up with（赶上）、keep away from（远离）、be used to（习惯于）、pay attention to（注意，to 为介词）。"
+    },
+    {
+      "topic": "易混拼写与词性",
+      "aliases": [
+        "quite",
+        "quiet",
+        "advice",
+        "advise",
+        "易混词"
+      ],
+      "category": "初中·词汇辨析",
+      "detail": "常考易混拼写：quite（相当，副词）vs quiet（安静的，形容词）；advice（建议，不可数名词）vs advise（建议，动词，advise sb to do）；practice（练习，名词/英式动词）vs practise（英式动词）；affect（影响，动词）vs effect（效果，名词）；peace（和平 n.）vs piece（块/片 n.）；whether（是否）vs weather（天气）；alone（独自）vs lonely（孤独）；rise（上升）vs raise（举起）。拼写与词性一并记，写作才不出错。"
+    },
+    {
+      "topic": "单项选择解题策略",
+      "aliases": [
+        "单选",
+        "解题步骤"
+      ],
+      "category": "初中·题型方法",
+      "detail": "做单选先判断考点：①看题干结构缺什么成分（主谓宾、冠词、介词、连词）；②找时间状语、标志词与固定搭配确定时态或短语；③排除明显违背语法或语义的选项；④代入通读全句验证语义与逻辑。特别注意「看似通顺但语法错」和「语法对但语境不合」两类干扰项；遇到 there be、反意疑问、宾语从句语序等高频考点要逐项核对规则。"
+    },
+    {
+      "topic": "完形填空解题方法",
+      "aliases": [
+        "完形填空",
+        "上下文",
+        "逻辑",
+        "搭配"
+      ],
+      "category": "初中·题型方法",
+      "detail": "完形填空不能只看空格所在句，要「先通读全文抓大意，再逐空推敲，最后复读检查」。判断依据有四类：①上下文复现或同义提示（原词、近义词、反义词）；②固定搭配与惯用法（介词、动词短语）；③语法结构（时态、从句、词性、主谓一致）；④逻辑关系（转折 but/however、因果 because/so、递进 besides、顺承 and）。首句通常不设空，是把握人物、时间、地点的关键。"
+    },
+    {
+      "topic": "阅读理解细节题",
+      "aliases": [
+        "细节理解",
+        "定位",
+        "原文"
+      ],
+      "category": "初中·题型方法",
+      "detail": "细节题占阅读最大比重，核心方法是「题干定位法」：先读题干圈出专有名词、数字、时间、地点、动作等关键词，再回原文快速扫读找到对应句，逐项与原文比对。警惕三类干扰：①偷换概念（换主语、换时间、换数字）；②扩大或缩小范围（all、only、every、never 等绝对化词）；③无中生有（原文没提但看似合理）。答案必须能在原文找到依据，不能凭常识臆断。"
+    },
+    {
+      "topic": "阅读理解推理判断题",
+      "aliases": [
+        "推理判断",
+        "infer",
+        "推断"
+      ],
+      "category": "初中·题型方法",
+      "detail": "推理判断题问 infer、imply、suggest、probably、most likely、attitude、purpose 等，答案不在原文直接陈述，需基于原文事实合理推进一步。做题原则：①以原文为依据，不能脱离文本发挥；②选「最接近原文」「最合常理」的温和表述，慎选含 always、never、completely、only 等绝对词的选项；③关注作者语气词、转折词与举例目的。推断幅度只跨一步，过度引申就是错项。"
+    },
+    {
+      "topic": "阅读理解词义猜测题",
+      "aliases": [
+        "词义猜测",
+        "上下文",
+        "构词"
+      ],
+      "category": "初中·题型方法",
+      "detail": "猜词题常问 The underlined word \"...\" means ____. 方法：①看上下文定义或解释（is、means、that is、破折号、括号后的内容往往直接给义）；②看并列或转折关系（and 连近义、but/however 连反义）；③看构词法（前缀 un-/dis- 表否定，后缀 -less 表「无」）；④代入四个选项逐句复读，语义通顺且与全文主题一致者为真。切忌只凭单词的表层熟悉义作答，熟词生义很常见。"
+    },
+    {
+      "topic": "阅读理解主旨大意与标题",
+      "aliases": [
+        "主旨",
+        "标题",
+        "main idea"
+      ],
+      "category": "初中·题型方法",
+      "detail": "主旨题问 main idea、mainly about、best title、purpose。先看首尾段与每段首句，抓反复出现的高频词和作者观点句，归纳全文共同话题。标题选项要同时满足「覆盖全文」与「不片面」：只概括某一段的太窄，涵盖范围过大的太泛，含原文未提内容的排除。注意区分「文章主题（topic）」与「作者观点（main idea）」，正确答案通常是完整陈述句或精炼名词短语。"
+    },
+    {
+      "topic": "句型转换",
+      "aliases": [
+        "句型转换",
+        "同义句",
+        "改写"
+      ],
+      "category": "初中·题型方法",
+      "detail": "句型转换常考：①肯定句变否定/一般疑问句（be/助动词/情态动词提前或加 not，some→any，动词还原）；②对划线部分提问（先确定划线内容对应的疑问词，再把剩余部分变一般疑问句，划线是主语时不倒装）；③同义句转换（too...to ↔ so...that not ↔ not...enough to；spend ↔ cost/take/pay；borrow ↔ keep；be good at ↔ do well in；why not ↔ what about/how about；both...and ↔ not only...but also 等）；④直接引语变间接引语。改写后务必核对时态、人称、单复数与标点。"
+    },
+    {
+      "topic": "汉译英方法",
+      "aliases": [
+        "汉译英",
+        "翻译步骤"
+      ],
+      "category": "初中·题型方法",
+      "detail": "汉译英按四步：①定主干，先找英语句子的主语和谓语，确定时态语态；②补枝叶，把定语、状语按英语语序（地点在前、时间在后，形容词在名词前、介词短语在名词后）放好；③核固定搭配与冠词（a/an/the、play football vs play the piano、because 不与 so 连用）；④检查三单、复数、大小写与标点。不会直译的中文习惯表达要换英语惯用说法，如「我很忙」说 I'm busy 而不是 I have busy。"
+    },
+    {
+      "topic": "书面表达：书信与电子邮件",
+      "aliases": [
+        "书信",
+        "邮件",
+        "格式"
+      ],
+      "category": "初中·题型方法",
+      "detail": "英文书信/邮件格式：顶格写称呼 Dear Tom,（后逗号）；正文分段，开头说明写信目的，主体展开要点，结尾表达期待（I'm looking forward to your reply. / Best wishes!）；落款 Yours, / Sincerely, 另起一行写姓名。注意不要漏要点、不要逐字硬译中文，要点之间用 first、besides、what's more、finally 衔接；时态以一般现在时或一般过去时为主，全文保持一致。"
+    },
+    {
+      "topic": "书面表达：记叙文",
+      "aliases": [
+        "记叙文",
+        "叙事",
+        "时态"
+      ],
+      "category": "初中·题型方法",
+      "detail": "记叙文写清五要素：时间、地点、人物、事件、感受，常用一般过去时（若写经常发生的事则用一般现在时）。按时间顺序用 first、then、after that、finally、when、while 组织情节，并适当加入动作、心理与细节描写（I was so excited that...）。结尾点题抒情，呼应开头。避免通篇短句流水账，可适度使用 because、so、when、although 等连词增强连贯性。"
+    },
+    {
+      "topic": "书面表达：议论文与建议信",
+      "aliases": [
+        "议论文",
+        "建议信",
+        "观点"
+      ],
+      "category": "初中·题型方法",
+      "detail": "议论文常用三段式：第一段引出话题并亮明观点（In my opinion, ... / I think...）；第二段用 first、second、besides 列举理由与例证，可用 However 呈现对比；第三段总结或提建议（All in all, ... / We should...）。提建议句型：You'd better (not) do...、Why not do...?、What/How about doing...?、It's a good idea to do...、I suggest that you (should) do...。注意观点明确、理由与观点匹配、不出现中式英语。"
+    },
+    {
+      "topic": "书面表达：通知与便条",
+      "aliases": [
+        "通知",
+        "便条",
+        "应用文"
+      ],
+      "category": "初中·题型方法",
+      "detail": "通知（Notice）需交代时间、地点、事件、参与对象、注意事项，常用将来时或祈使句，标题 Notice 居中，正文简洁，落款为发出单位与日期；便条（Note）更简短，包含称呼、事由、时间、署名即可。写通知要避免遗漏 5W（When、Where、What、Who、Why/How），时间表达准确（at 3 p.m. on Friday / on the school playground），语言正式客观。"
+    },
+    {
+      "topic": "英语作文衔接词",
+      "aliases": [
+        "衔接词",
+        "连接词",
+        "逻辑"
+      ],
+      "category": "初中·题型方法",
+      "detail": "表并列递进：and、also、besides、what's more、moreover、in addition；表转折：but、however、although、instead；表因果：because、so、as a result、therefore、thanks to；表顺序：first、then、next、after that、finally、at last；表举例：for example、such as；表总结：in a word、all in all、in short、generally speaking。恰当使用衔接词能显著提升作文连贯度，但不可每句堆砌，也不要连用 because 与 so、although 与 but。"
+    },
+    {
+      "topic": "中考听力策略",
+      "aliases": [
+        "听力",
+        "预判",
+        "关键词"
+      ],
+      "category": "初中·题型方法",
+      "detail": "听力正式播放前利用间隙速读题目，圈出疑问词与关键词（who、when、where、how much、how many），预判对话场景（购物、问路、看病、打电话、校园）；听时抓首尾句、重复信息与转折词（but、actually、however），数字题注意区分 thirteen/thirty、fourteen/forty，并留意价格、时间、地点的纠正与变化（「先说 A 后改 B」常考）。听不清不纠结，先锁定确定项，留出时间检查下一题。"
+    },
+    {
+      "topic": "语法填空方法",
+      "aliases": [
+        "语法填空",
+        "有提示词",
+        "无提示词"
+      ],
+      "category": "初中·题型方法",
+      "detail": "语法填空分两类：①有提示词，需按括号词判断词性变化——动词考时态、语态、非谓语与主谓一致；名词考单复数或词性转换；形容词副词考比较级、最高级、反义词、词性转换；代词考主宾格、物主代词、反身代词。②无提示词，通常填冠词（a/an/the）、介词（in/on/at/with/by/for）、连词（and/but/because/that/which/when）、情态动词或助动词。先分析句子成分定词性，再套语法规则定形式。"
+    },
+    {
+      "topic": "作文常见中式英语纠错",
+      "aliases": [
+        "中式英语",
+        "易错表达"
+      ],
+      "category": "初中·题型方法",
+      "detail": "常见问题：①遗漏或误用冠词（He is a teacher 不能说 He is teacher；play the piano 不能漏 the）；②名词单复数（many person→many people、a information→a piece of information）；③双连词（because...so、although...but 只能用其一）；④语序（I very like English→I like English very much.）；⑤主谓一致（He like→He likes）；⑥汉语直译（「我很忙」I'm busy，「开灯」turn on the light，「看书」read a book）。写完按这六类逐项自查，能避免大部分失分。"
+    },
+    {
+      "topic": "词汇运用（适当形式填空）",
+      "aliases": [
+        "用所给词适当形式填空",
+        "词形"
+      ],
+      "category": "初中·题型方法",
+      "detail": "这类题不给语境提示词以外的选词，需同时判断「词性」与「形式」：先看空格在句中的成分（主语/宾语用名词或代词，谓语用动词，修饰名词用形容词，修饰动词用副词，介词后接名词或动名词）；再按语境确定时态、语态、单复数、比较级、物主代词等具体形式；最后通读检查。例：The boy writes ____ (careful) → carefully（修饰动词 writes 用副词）；There are many ____ (child) → children（many 后复数）。"
+    },
+    {
+      "topic": "现在完成进行时",
+      "aliases": [
+        "have been doing",
+        "完成进行时"
+      ],
+      "category": "高中·语法",
+      "detail": "结构为 have/has been + 动词-ing，表示动作从过去某时开始一直持续到现在，并可能继续下去，强调「持续性」或「近期一直在做」，常配 for、since、all day、these days、recently：I have been studying English for three years. / It has been raining all morning. 与现在完成时相比，现在完成时强调「完成的结果或影响」（I have finished the book.），现在完成进行时强调「过程本身」。状态动词（know、belong、love）通常不用于进行时。"
+    },
+    {
+      "topic": "过去完成时进阶",
+      "aliases": [
+        "had done",
+        "过去的过去",
+        "by the time"
+      ],
+      "category": "高中·语法",
+      "detail": "过去完成时表示在过去某一参照点之前已完成的动作（过去的过去），结构 had + 过去分词。除与 when、before、after 连用外，还常见于 by the time、by the end of、hardly/scarcely...when、no sooner...than（主句用过去完成时，从句用一般过去时，且否定副词置句首时要部分倒装）：Hardly had I arrived when it began to rain. / No sooner had he left than the phone rang.。若两动作按时间先后用 and 连接，则一般都用一般过去时。"
+    },
+    {
+      "topic": "将来完成时与过去将来完成",
+      "aliases": [
+        "will have done",
+        "would have done"
+      ],
+      "category": "高中·语法",
+      "detail": "将来完成时 will have + 过去分词，表示到将来某一时刻之前将已完成某事，常配 by the time、by the end of、before：By the end of this term, we will have learned 3,000 words.；过去将来完成 would have done 表示从过去看将来某时会已完成，或用于虚拟语气表「本来会」（But for your help, I would have failed.）。两者都突出「截止时间点之前的完成状态」。"
+    },
+    {
+      "topic": "时态呼应进阶",
+      "aliases": [
+        "sequence of tenses",
+        "从句时态"
+      ],
+      "category": "高中·语法",
+      "detail": "主句为过去时时，名词性从句与间接引语一般退为过去范畴（一般过去、过去进行、过去完成、过去将来）；但客观真理、格言、不随时间改变的事实仍用一般现在时。时间/条件状语从句遵循「主将从现」，主句过去将来时则从句用一般过去时（He said he would call me when he arrived.）。定语从句的时态按从句自身发生时间独立判断，不受主句限制。"
+    },
+    {
+      "topic": "被动语态进阶",
+      "aliases": [
+        "进行时被动",
+        "完成时被动",
+        "get done"
+      ],
+      "category": "高中·语法",
+      "detail": "进阶被动包括：现在进行被动 am/is/are being done（The house is being built.）、过去进行被动 was/were being done、现在完成被动 have/has been done（The work has been finished.）、过去完成被动 had been done、将来完成被动 will have been done。另有 get + 过去分词表被动，常含突发或口语色彩（get injured、get married、get promoted）。被动语态的完成时与进行时不可漏掉 been/being。"
+    },
+    {
+      "topic": "主动表被动进阶",
+      "aliases": [
+        "worth doing",
+        "need doing",
+        "主动形式被动意义"
+      ],
+      "category": "高中·语法",
+      "detail": "三类高频主动表被动：①need/want/require + doing = to be done（The car needs washing. = needs to be washed.）；②be worth doing（值得被做，不能说 worth being done）：The book is worth reading.；③描述主语固有属性的动词用主动：The door won't lock. / The cloth washes well. / The song sounds beautiful.。另外 of + 抽象名词 = 形容词（of great importance = very important），常用于表语。"
+    },
+    {
+      "topic": "非谓语动词总览",
+      "aliases": [
+        "非谓语",
+        "非谓语动词",
+        "判断三步"
+      ],
+      "category": "高中·语法",
+      "detail": "非谓语不充当谓语，不受人称和数限制，分不定式 to do、动名词 doing、现在分词 doing、过去分词 done。做题三步：①先判断句子是否已有谓语，若无则空格多为谓语（考虑时态语态），若已有谓语且无连词则空格多为非谓语；②判断逻辑主语与该动词的主动/被动关系；③判断动作先后（同时/进行用 doing，先于谓语用 having done，后于谓语/目的将来用 to do）。"
+    },
+    {
+      "topic": "不定式句法功能",
+      "aliases": [
+        "to do",
+        "主语",
+        "宾语",
+        "定语",
+        "状语"
+      ],
+      "category": "高中·语法",
+      "detail": "不定式可作主语（To forgive is divine. / 更常用 It is + adj + to do）、宾语（decide/want/hope/refuse/promise/manage/afford to do）、表语（My dream is to become a doctor.）、定语（the first to arrive、something to eat、a place to live in，注意不及物动词作定语不可漏介词）、状语（目的 to do / in order to do / so as to do；结果 so...as to do / enough to do；原因 be glad/sorry to do）。"
+    },
+    {
+      "topic": "不定式复合结构",
+      "aliases": [
+        "for sb to do",
+        "of sb to do"
+      ],
+      "category": "高中·语法",
+      "detail": "「It is + 形容词 + for/of sb + to do sth」：形容词描述「事情的性质」用 for（It is important for us to learn English. / difficult、easy、necessary、possible）；形容词描述「人的品质性格」用 of（It is kind of you to help me. / wise、clever、foolish、generous、careless），of 结构可改写为「Sb is kind to do sth.」，for 结构不能。这是高考语法填空与改错的高频考点。"
+    },
+    {
+      "topic": "不定式时态与语态",
+      "aliases": [
+        "to have done",
+        "to be done",
+        "to have been done"
+      ],
+      "category": "高中·语法",
+      "detail": "不定式有体和态的变化：一般式 to do（与谓语同时或之后）、进行式 to be doing（与谓语同时进行）、完成式 to have done（先于谓语发生）、被动式 to be done（被动）、完成被动式 to have been done（先于谓语且被动）。例：He seems to know the truth.（同时）/ He seems to have known the truth.（更早）/ The meeting is to be held tomorrow.（被动）/ The book is said to have been translated into English.。"
+    },
+    {
+      "topic": "动名词句法功能",
+      "aliases": [
+        "gerund",
+        "动名词",
+        "主语宾语表语"
+      ],
+      "category": "高中·语法",
+      "detail": "动名词兼具名词与动词性质，可作主语（Reading widely is essential. / It is no use crying over spilt milk.）、宾语（avoid/finish/mind/suggest/consider/practice/admit/deny/risk/keep doing；介词后一律 doing）、表语（His hobby is collecting stamps.）、定语（a reading room、a swimming pool，表用途而非正在进行的动作）。注意有些动词后接 doing 表已发生、接 to do 表将发生：remember、forget、regret、stop、try、mean、go on。"
+    },
+    {
+      "topic": "动名词复合结构",
+      "aliases": [
+        "one's doing",
+        "动名词逻辑主语"
+      ],
+      "category": "高中·语法",
+      "detail": "动名词自带逻辑主语时用「形容词性物主代词/名词所有格 + doing」：I object to his/him smoking here. / Tom's coming late made the teacher angry.。作主语时通常用名词所有格或物主代词（His coming late surprised us.），不常用宾格；作宾语时口语中可用宾格（I don't mind him/his going.）；无生命名词用普通格（The door being open surprised me.）。否定形式在 doing 前加 not：not telling a lie。"
+    },
+    {
+      "topic": "分词作定语",
+      "aliases": [
+        "现在分词定语",
+        "过去分词定语",
+        "being done",
+        "to be done"
+      ],
+      "category": "高中·语法",
+      "detail": "分词作定语相当于定语从句的压缩：现在分词 doing 表主动、进行（a boy standing there = a boy who is standing there；a burning building）；过去分词 done 表被动、完成（a book written by Lu Xun = a book which was written by Lu Xun；a broken cup）；being done 表「正在被」（the house being built）；to be done 表「将要被」（the meeting to be held tomorrow）。单个分词多前置，分词短语多后置。"
+    },
+    {
+      "topic": "分词作状语",
+      "aliases": [
+        "分词状语",
+        "原因",
+        "条件",
+        "结果",
+        "伴随"
+      ],
+      "category": "高中·语法",
+      "detail": "分词作状语时，其逻辑主语必须与主句主语一致：主动用 doing（Seeing the dog, the child cried.）、被动用 done（Seen from the top of the hill, the city looks small.）、先于谓语用 having done（Having finished his homework, he went out.）、先于谓语被动用 having been done（Having been invited, she attended the party.）。可表时间、原因、条件、结果、伴随、让步，必要时可加 when/while/if/although 等连词明确逻辑：While walking in the park, I met him. 现在分词表自然结果常置句末：It rained heavily, causing floods."
+    },
+    {
+      "topic": "独立主格结构",
+      "aliases": [
+        "独立主格",
+        "nominative absolute"
+      ],
+      "category": "高中·语法",
+      "detail": "当分词或形容词、副词、介词短语的逻辑主语与主句主语不一致时，须保留自己的逻辑主语，构成「名词/代词 + 分词/形容词/介词短语」，与主句用逗号隔开：Weather permitting, we will go hiking.（如果天气允许）/ The work finished, he went home. / He sat there, his head lowered. / She stood there, tears in her eyes.。独立主格不是句子（无谓语），常作时间、条件、原因或伴随状语，可转换为相应从句。"
+    },
+    {
+      "topic": "with 复合结构",
+      "aliases": [
+        "with复合结构",
+        "with+宾+宾补"
+      ],
+      "category": "高中·语法",
+      "detail": "结构为 with + 宾语 + 宾语补足语，宾补可由形容词、副词、介词短语、现在分词、过去分词、不定式充当：with the door open（形容词）、with the lights on（副词）、with a book in his hand（介词短语）、with the boy leading the way（主动进行）、with the work finished（被动完成）、with a lot of work to do（将来待做）。在句中作伴随、原因、条件或方式状语，写作中能简洁地补充细节。"
+    },
+    {
+      "topic": "非谓语固定句型",
+      "aliases": [
+        "It is no use doing",
+        "There is no doing",
+        "make it"
+      ],
+      "category": "高中·语法",
+      "detail": "高频固定句型：It is no use/no good/a waste of time doing sth（做……没用/浪费时间）；There is no doing sth（无法……，如 There is no telling what will happen.）；have difficulty/trouble/a hard time (in) doing sth；spend/waste time (in) doing sth；make it + adj + to do / that 从句（it 形式宾语，如 I make it a rule to get up early.）；It is worth doing sth；be busy doing sth。填空时注意 it 与 there 的搭配不可混用。"
+    },
+    {
+      "topic": "名词性从句总览",
+      "aliases": [
+        "名词性从句",
+        "主语从句",
+        "宾语从句",
+        "表语从句",
+        "同位语从句"
+      ],
+      "category": "高中·语法",
+      "detail": "名词性从句在句中充当名词成分，分主语从句、宾语从句、表语从句、同位语从句四类，共同规则是「语序为陈述语序」，引导词按从句缺什么选：缺主/宾/表且指「物/事」用 what，指人用 who/whom，表所属用 whose；不缺成分且语义完整用 that（宾语/表语从句中常可省，主语从句与同位语从句一般不省）；表「是否」用 whether（主语从句、介词后、紧跟 or not 只能用 whether，宾语从句可用 if）；缺状语用 when/where/why/how。"
+    },
+    {
+      "topic": "主语从句与 it 形式主语",
+      "aliases": [
+        "主语从句",
+        "it形式主语",
+        "whether"
+      ],
+      "category": "高中·语法",
+      "detail": "主语从句直接置句首较正式（What he said is true. / Whether she will come is uncertain.），更常用 it 作形式主语，把真正主语后置：It is obvious that he was right. / It is uncertain whether he will come. / It doesn't matter what you say.。常见 it 形式主语句型：It is said/reported/believed that...（据说/据报道/人们认为）、It is important/necessary/strange that...（后接虚拟语气 should do 时表「竟然/应当」）。注意 that 引导主语从句置于句首时不能省略。"
+    },
+    {
+      "topic": "宾语从句进阶",
+      "aliases": [
+        "形式宾语it",
+        "否定转移",
+        "whether or not"
+      ],
+      "category": "高中·语法",
+      "detail": "①it 形式宾语：think/make/find/consider + it + adj/n + to do / that 从句（I find it hard to finish it in time.）；②否定转移：主句主语为 I/we，谓语为 think/believe/suppose/expect/imagine 时，否定常转移到主句（I don't think he is right. = 我认为他不对），反意疑问句附问句与从句主语一致（I don't think he is right, is he?）；③介词后、or not 紧邻、句首引导主语从句时只能用 whether 不用 if；④doubt 后：肯定句用 whether/if，否定或疑问句用 that（I don't doubt that he is honest.）。"
+    },
+    {
+      "topic": "表语从句",
+      "aliases": [
+        "表语从句",
+        "what",
+        "that",
+        "because",
+        "as if"
+      ],
+      "category": "高中·语法",
+      "detail": "表语从句位于系动词后，说明主语内容或原因：The problem is that we lack money. / This is what I want to say. / He was late because it rained heavily. / It looks as if it is going to rain.。引导词同样按「缺成分用 what/who/which，不缺用 that，表原因用 because，表『仿佛』用 as if/as though」判断。注意 reason 作主语时表语从句用 that 而不用 because：The reason is that he was ill.（不能说 The reason is because...）。"
+    },
+    {
+      "topic": "同位语从句",
+      "aliases": [
+        "同位语从句",
+        "fact",
+        "news",
+        "belief",
+        "that"
+      ],
+      "category": "高中·语法",
+      "detail": "同位语从句跟在抽象名词（fact、news、idea、belief、hope、suggestion、order、information、question、doubt、possibility）后，具体说明该名词的内容，从句本身结构完整、不缺成分，用 that 引导（that 不可省）：The news that we won the game excited us.。区别于定语从句：定语从句修饰名词、that 在从句中作主语或宾语且有指代作用（The news that he told me was exciting.，that 作 told 的宾语）；同位语从句的 that 只起连接作用不作成分。"
+    },
+    {
+      "topic": "what 与 that 辨析",
+      "aliases": [
+        "what与that",
+        "名词性从句"
+      ],
+      "category": "高中·语法",
+      "detail": "判断口诀：「缺成分用 what，不缺用 that」。what = the thing(s) that / what 在从句中必须充当主语、宾语或表语，且前面不能再有先行名词（What surprised me was his silence. / I don't know what he wants.）；that 只起连接作用，不充当成分、无实义，不译出（That he passed the exam surprised us. / I know that he passed.）。易错：All that he said is true.（先行词 all 后用 that，不能用 what）；What he said is true.（无先行词用 what）。"
+    },
+    {
+      "topic": "限制性定语从句与非限制性定语从句",
+      "aliases": [
+        "非限制性定语从句",
+        "逗号",
+        "which",
+        "as"
+      ],
+      "category": "高中·语法",
+      "detail": "限制性定语从句无逗号，限定先行词范围，不可省略，可用 that；非限制性定语从句有逗号，对先行词作补充说明，可删去不影响主句表意，不能用 that，指物用 which、指人用 who/whom、表所属用 whose、表整个主句内容也用 which：He failed the exam, which surprised us.。非限制性定语从句中关系代词不能省略，先行词可以是整个主句；that 绝不引导非限制性定语从句。"
+    },
+    {
+      "topic": "介词 + 关系代词",
+      "aliases": [
+        "介词+which",
+        "介词+whom",
+        "定语从句"
+      ],
+      "category": "高中·语法",
+      "detail": "当定语从句中的介词提前时，只能用 which（指物）或 whom（指人），不能用 that 或 who，且不可省略：This is the house in which I was born. = This is the house (that/which) I was born in. / The man with whom I talked is my teacher.。介词选择依据：从句中动词或形容词的固定搭配（depend on → on which、be interested in → in which）、或先行词与介词的意义关系（the day on which、the reason for which）。注意介词 + whose + 名词结构（the boy in whose room...）。"
+    },
+    {
+      "topic": "as 与 which 引导非限制性定语从句",
+      "aliases": [
+        "as",
+        "which",
+        "指代整句"
+      ],
+      "category": "高中·语法",
+      "detail": "as 和 which 都可指代整个主句内容，位置有别：as 可置句首、句中、句末，常含「正如、正如所料」的肯定或预期意味，搭配 as we all know、as is known to all、as we expected、as is often the case；which 只能置主句之后，表「这一点、这件事」，可含意外或结果意味，如 He was late again, which made the teacher angry.。固定：as is mentioned above（正如上文所述），不能说 which is known to all。"
+    },
+    {
+      "topic": "定语从句易错点",
+      "aliases": [
+        "先行词",
+        "主谓一致",
+        "定语从句"
+      ],
+      "category": "高中·语法",
+      "detail": "①one of + 复数名词 + 定语从句，从句谓语用复数（He is one of the students who were late.）；但 the only one of + 复数名词 + 定语从句，从句谓语用单数（He is the only one of the students who was late.）；②关系代词作主语时谓语与先行词一致（I, who am your friend, will help you.）；③先行词为 the way 且从句不缺主宾时，用 in which / that 或省略（the way (in which/that) he spoke）；④注意区分定语从句与强调句：去掉 It is/was...that 后句子仍完整的是强调句，缺成分的是定语从句。"
+    },
+    {
+      "topic": "状语从句进阶与省略",
+      "aliases": [
+        "状语从句省略",
+        "no matter",
+        "however",
+        "as if"
+      ],
+      "category": "高中·语法",
+      "detail": "①当状语从句主语与主句主语一致（或为 it）且谓语含 be 动词时，可省略主语和 be：When (he was) asked about his plan, he smiled. / If (it is) possible, come early. / Though (she was) young, she knew a lot.；②no matter what/how/when/where/who = whatever/however/whenever/wherever/whoever 引导让步状语从句；③however + 形容词/副词 + 主谓（However difficult it is, I won't give up.）；④as if/as though 表「仿佛」，与事实不符时用虚拟语气（He talks as if he knew everything.）；⑤unless = if...not，主句肯定时多用 unless。"
+    },
+    {
+      "topic": "虚拟语气：if 条件句三种时间",
+      "aliases": [
+        "虚拟语气",
+        "if条件句",
+        "were"
+      ],
+      "category": "高中·语法",
+      "detail": "if 条件句表与事实相反的假设：①与现在相反：If + 主语 + 过去式（be 动词一律用 were），主句 would/could/might/should + 动词原形（If I were you, I would take the chance.）；②与过去相反：If + had done，主句 would/could/might/should + have done（If you had told me, I would have helped you.）；③与将来相反（可能性极小）：If + 过去式 / were to do / should do，主句 would/could/might + 动词原形（If it should rain tomorrow, we would cancel the trip.）。核心是「时间往后退一格」。"
+    },
+    {
+      "topic": "混合虚拟与省略 if 倒装",
+      "aliases": [
+        "混合虚拟",
+        "省略if",
+        "Had I known"
+      ],
+      "category": "高中·语法",
+      "detail": "①混合虚拟：条件从句与主句所指时间不一致时，各自按对应时间选用形式（If you had studied hard, you would be at a good university now. 过去条件 + 现在结果）；②省略 if 的倒装：从句含 were、had、should 时，可省去 if，把这些词提到主语前构成部分倒装：Were I you, I would go. / Had I known, I would have told you. / Should it rain, we would stay inside.。注意否定词 not 不能提前，仍放主语后（Had he not been ill, ...）。"
+    },
+    {
+      "topic": "虚拟语气：wish / if only / as if",
+      "aliases": [
+        "wish",
+        "if only",
+        "as if",
+        "但愿"
+      ],
+      "category": "高中·语法",
+      "detail": "wish 与 if only（要是……就好了）后接宾语从句/感叹句，用虚拟语气：与现在相反用过去式（I wish I knew him. / If only I were rich!）；与过去相反用 had done（I wish I had studied harder.）；与将来相反、表「但愿能」用 would/could + 动词原形（I wish it would stop raining.）。as if/as though 表与事实不符的假设时同样用过去式或 had done（He looks as if he had seen a ghost. / She treats me as if I were a stranger.）；若表真实情况则用陈述语气。"
+    },
+    {
+      "topic": "虚拟语气：建议要求命令类从句",
+      "aliases": [
+        "suggest",
+        "insist",
+        "should do",
+        "虚拟"
+      ],
+      "category": "高中·语法",
+      "detail": "表示「建议、要求、命令、主张」的动词（suggest、advise、recommend、insist、demand、require、request、order、command）后的宾语从句，以及对应名词（suggestion、advice、requirement、order、demand）后的同位语/表语从句，谓语用 (should) + 动词原形，should 可省：He suggested that we (should) start early. / His suggestion was that we (should) go.。注意一词多义：insist 表「坚持认为（事实）」用陈述语气（He insisted that he was right.），表「坚决要求」才用虚拟；suggest 表「表明、暗示」也用陈述语气（His pale face suggests that he is ill.）。"
+    },
+    {
+      "topic": "虚拟语气：It's high time / would rather",
+      "aliases": [
+        "It is high time",
+        "would rather",
+        "虚拟"
+      ],
+      "category": "高中·语法",
+      "detail": "①It is (high/about) time + 主语 + 过去式，表「该是做某事的时候了」，含「早该做却还没做」的催促意味：It is high time we took action.；②would rather + 主语 + 过去式（与现在/将来相反）或 had done（与过去相反）：I'd rather you didn't smoke here. / I'd rather you hadn't told him.；③It is/was + 形容词（important、necessary、strange、essential）+ that + 主语 + (should) do，表「应当/竟然」，其中表「竟然」的惊讶语气在英美也常用陈述语气，但考试多按 (should) do 处理。"
+    },
+    {
+      "topic": "完全倒装",
+      "aliases": [
+        "完全倒装",
+        "地点状语",
+        "here",
+        "there"
+      ],
+      "category": "高中·语法",
+      "detail": "完全倒装是把整个谓语提到主语前，常见两类：①here、there、out、in、up、down、away、off 等方位副词置句首，且主语为名词时：Here comes the bus. / Out rushed the children. / Away flew the bird.；若主语是代词则不倒装：Here it comes. / Out they rushed.；②表示地点的介词短语置句首：On the wall hangs a picture. / In the room sat a group of students.。完全倒装多用于描写，使画面感更强，谓语常为不及物动词（come、go、lie、stand、hang、sit）。"
+    },
+    {
+      "topic": "部分倒装",
+      "aliases": [
+        "部分倒装",
+        "Only",
+        "Never",
+        "Not only",
+        "So...that"
+      ],
+      "category": "高中·语法",
+      "detail": "部分倒装是把助动词、情态动词或 be 提到主语前，触发条件：①否定词或半否定词置句首（never、seldom、little、hardly、rarely、nowhere、not only...but also、neither...nor、no sooner...than、hardly...when）：Never have I seen such a sight. / Little does he care about others. / Not only did he come, but he also brought gifts.（but also 后不倒装）；②only + 状语（副词/介词短语/状语从句）置句首：Only then did I realize the truth. / Only when he told me did I know.（only 修饰主语时不倒装：Only you can help me.）；③so/such...that 中 so/such 部分置句首：So busy is he that he has no time.；④表「也一样」的 So/Neither + 助动词 + 主语。"
+    },
+    {
+      "topic": "强调句",
+      "aliases": [
+        "强调句",
+        "It is...that",
+        "强调句型"
+      ],
+      "category": "高中·语法",
+      "detail": "强调句结构为 It is/was + 被强调部分 + that/who + 其余部分，可强调主语、宾语、状语（不能强调谓语）：It was Tom that/who broke the window. / It was yesterday that I met him. / It was in the park that we played.。判断方法：去掉 It is/was 和 that/who 后，剩余部分仍能组成完整句子（必要时调整语序），即为强调句；若缺成分则是定语从句或主语从句。被强调部分指人可用 who/that，指物或状语只能用 that；原句谓语过去时用 was，现在或将来用 is。"
+    },
+    {
+      "topic": "强调句辨析与变体",
+      "aliases": [
+        "It is...that与It is...when"
+      ],
+      "category": "高中·语法",
+      "detail": "①强调句 vs 时间状语从句：It was 8 o'clock when I arrived.（when 引导定语从句修饰 8 o'clock，去掉 It was 后 8 o'clock when I arrived 不完整，非强调句）；It was at 8 o'clock that I arrived.（强调时间状语，去掉后 I arrived at 8 o'clock 完整，是强调句）；②强调句 vs since/before：It is three years since he left.（自从他离开已三年，非强调）；③强调句疑问句：Was it you that broke it? / Who was it that broke it?；④强调 not...until：It was not until he came that I left.（不用 didn't...that）。"
+    },
+    {
+      "topic": "省略句",
+      "aliases": [
+        "省略",
+        "ellipsis",
+        "to省略"
+      ],
+      "category": "高中·语法",
+      "detail": "英语为避免重复常省略：①并列句中省略相同的主语或谓语（He came and (he) sat down. / I like tea and she (likes) coffee.）；②不定式并列时第二个 to 可省（I want to go and (to) see him.），但表对比时不可省（I want to go, not to stay.）；③动词不定式作宾语补足语，感官动词 see/hear/watch 与使役动词 make/let/have 后省略 to（I saw him cross the street.），但被动语态须还原 to（He was seen to cross the street.）；④if/when/while/although + 主语 + be 的省略（If (it is) necessary, ...）。"
+    },
+    {
+      "topic": "插入语与同位语",
+      "aliases": [
+        "插入语",
+        "同位语",
+        "插入成分"
+      ],
+      "category": "高中·语法",
+      "detail": "插入语是对整句作补充说明、不影响句子主干的成分，常用逗号隔开：as we all know、in my opinion、to be honest、what's more、generally speaking、I think/believe、for example。识别长难句时可先括起插入语再找主干。同位语则是对句中某个名词作进一步解释的名词或名词短语，如 Beijing, the capital of China, is a big city. / We students should work hard.（we 与 students 互为同位），与同位语从句（that 引导）呼应。"
+    },
+    {
+      "topic": "情态动词表推测进阶",
+      "aliases": [
+        "must have done",
+        "can't have done",
+        "should have done"
+      ],
+      "category": "高中·语法",
+      "detail": "对过去的推测：must have done（一定做过，肯定）、can't/couldn't have done（不可能做过，否定）、may/might have done（可能做过，不确定）、could have done（本来可能做却没做）、should have done（本应该做却没做，含责备或遗憾）、needn't have done（本不必做却做了）。例：He must have forgotten the meeting. / You shouldn't have told her the secret.。注意 should have done 与 must have done 的意义完全不同，前者表「本应而未」，后者表「肯定做过」。"
+    },
+    {
+      "topic": "情态动词特殊用法",
+      "aliases": [
+        "shall",
+        "will",
+        "would",
+        "may",
+        "must"
+      ],
+      "category": "高中·语法",
+      "detail": "①shall 用于第一、三人称疑问句表征求意见（Shall we go?），用于二、三人称陈述句表说话人承诺、命令或法律义务（You shall not pass.）；②will/would 表意愿、习惯（would 表过去习惯：He would sit there for hours.）；③may 表许可或可能，May you succeed! 表祝愿；④must 表「必须、一定」，回答 Must I...? 否定用 needn't / don't have to；⑤can't 表「不可能」而非「不能」，He can't be at home 是推测「不可能在家」。"
+    },
+    {
+      "topic": "主谓一致进阶",
+      "aliases": [
+        "a number of",
+        "the number of",
+        "many a",
+        "more than one"
+      ],
+      "category": "高中·语法",
+      "detail": "①a number of + 复数名词（许多）谓语用复数；the number of + 复数名词（……的数量）谓语用单数：A number of students are absent. / The number of students is 50.；②many a + 单数名词、more than one + 单数名词，谓语用单数（Many a student has read it.）；③a great deal of / a lot of / plenty of 由 of 后名词决定；④each...and each...、every...and every... 连接主语谓语用单数；⑤none of + 不可数用单数，+ 复数可用单或复；⑥「分数/百分数 + of + 名词」与「the rest/part/most + of + 名词」均由 of 后名词决定。"
+    },
+    {
+      "topic": "否定与双重否定",
+      "aliases": [
+        "双重否定",
+        "no more than",
+        "not...until"
+      ],
+      "category": "高中·语法",
+      "detail": "①部分否定：not...all/both/every/each/always/often 表「并非全部/并非总是」（All that glitters is not gold. 闪光的未必都是金子）；全部否定用 none/neither/nobody/never；②双重否定表肯定：can't help but do、not...without、no...no（There is no smoke without fire. 无风不起浪）；③not...until 表「直到……才」，强调句为 It is not until...that...；④no more than = only（仅仅），not more than = at most（至多）；no less than = as much as（不少于），not less than = at least（至少）。"
+    },
+    {
+      "topic": "比较结构进阶",
+      "aliases": [
+        "no more than",
+        "the last",
+        "比较级辨析"
+      ],
+      "category": "高中·语法",
+      "detail": "①no + 比较级 + than 表「两者都不……」（This book is no more interesting than that one. 两本都没趣），not + 比较级 + than 表「不如……」（这本不如那本有趣）；②the last + 名词 + to do / 定语从句，表「最不可能……的」（He is the last person to lie. 他最不可能撒谎）；③「the + 比较级 + of the two」表两者中较……的；④比较级前可用 much、a great deal、even、still、far、a bit、slightly 修饰，不可用 very 修饰；⑤as...as 中副词位置：as hard-working as、twice as big as、half as much as。"
+    },
+    {
+      "topic": "there be 的非谓语形式",
+      "aliases": [
+        "There being",
+        "There to be",
+        "独立主格"
+      ],
+      "category": "高中·语法",
+      "detail": "there be 结构在句中作非宾语或状语时有两种形式：①There being（动名词/现在分词/独立主格），如 There being no bus, we had to walk.（独立主格表原因，= Because there was no bus）、I don't mind there being a noise.；②There to be（不定式），如 I expect there to be a meeting. / It is important for there to be enough time. / Would you like there to be a party?。判断：介词后、作状语用 There being；expect/want/like/for 后用 There to be。"
+    },
+    {
+      "topic": "平行结构与句法平衡",
+      "aliases": [
+        "parallelism",
+        "平行结构"
+      ],
+      "category": "高中·语法",
+      "detail": "平行结构要求并列成分词性、形式、结构一致（and、or、but、not only...but also、either...or 连接）：Reading, writing and speaking are all important.（三个动名词）；错误示例：He likes reading, writing and to sing.（应改为 singing）。写作与语法填空常考：not only...but also 后接相同结构；prefer to do rather than do（rather than 后接原形，与 to do 平衡）；would rather do than do；平行结构能显著提升句子节奏与正式度。"
+    },
+    {
+      "topic": "长难句分析方法",
+      "aliases": [
+        "长难句",
+        "句子主干",
+        "拆解"
+      ],
+      "category": "高中·语法",
+      "detail": "拆解长难句五步：①找谓语动词（含时态语态标记），确定主句有几个谓语就有几个分句；②找连词与关系词（that、which、who、when、because、although、and 等），划分主从句边界；③括起插入语、同位语、介词短语等非主干成分；④提取主干「主语 + 谓语 + 宾语/表语」；⑤还原各修饰成分（定语、状语、非谓语短语）并判断逻辑。先主干后枝叶，再结合上下文翻译，比逐词硬译准确得多。"
+    },
+    {
+      "topic": "课标3500词与高频核心动词",
+      "aliases": [
+        "3500词",
+        "核心动词",
+        "高考词汇"
+      ],
+      "category": "高中·词汇",
+      "detail": "高中课标要求掌握约 3500 个词汇，其中高频核心动词是造句与阅读的骨架：achieve、acquire、adapt、adopt、advocate、affect、allocate、anticipate、apply、appreciate、approach、arise、assess、assume、attempt、attend、boost、commit、compensate、comprehend、conclude、conduct、confirm、confront、confuse、contribute、convert、convince、cope、decline、dedicate、defend、define、demonstrate、derive、deserve、determine、distinguish、distribute、enhance、ensure、establish、evaluate、examine、exceed、exclude、fade、facilitate、fail、flourish、forecast、foster、guarantee、identify、ignore、illustrate、imply、impose、impress、improve、indicate、influence、inherit、initiate、innovate、inspire、integrate、interpret、investigate、involve、justify、launch、maintain、manipulate、motivate、neglect、obtain、occupy、occur、offer、outline、overcome、participate、perceive、persuade、predict、preserve、prevail、prevent、promote、propose、prospect、pursue、realize、recognize、recommend、reduce、refine、reflect、reform、regard、reinforce、reject、relieve、rely、remain、remark、remind、remove、render、represent、resemble、resist、resolve、respect、respond、restore、restrict、retain、reveal、reverse、review、revise、satisfy、secure、seek、seem、select、sense、separate、settle、shape、share、shelter、shift、shorten、signify、simplify、stimulate、strengthen、strive、strike、submit、subscribe、substitute、succeed、suffer、suggest、summarize、supply、support、suppose、survive、suspect、sustain、tackle、transform、translate、transmit、transport、treat、trigger、undergo、undertake、upgrade、upset、utilize、validate、vary、verify、violate、witness。建议按词根与话题分组记忆，并配搭配例句。"
+    },
+    {
+      "topic": "熟词生义",
+      "aliases": [
+        "熟词生义",
+        "一词多义",
+        "book",
+        "charge"
+      ],
+      "category": "高中·词汇",
+      "detail": "高考阅读常考「认识的词不认识的意思」：book（n. 书 → v. 预订）、charge（收费 → 充电/指控/负责，in charge of 负责）、address（地址 → v. 演讲/处理）、strike（敲打 → 罢工/使想起/给……印象，It strikes me that...）、long（长的 → v. 渴望，long for）、appreciate（欣赏 → 感激/理解/升值）、offer（提供 → 出价/主动提出）、state（状态 → v. 陈述）、position（位置 → 立场/职位）、world（世界 → 大量，a world of difference）、sound（声音 → 听起来/健全的，safe and sound）、fine（好的 → 罚款）、last（最后的 → v. 持续）、miss（想念 → 错过/缺失）、shape（形状 → v. 塑造）、standing（站立 → 地位/资历）、compound（复合 → 化合物/使恶化）。遇到熟词句意不通时，务必考虑生义。"
+    },
+    {
+      "topic": "近义动词辨析",
+      "aliases": [
+        "adopt",
+        "adapt",
+        "affect",
+        "effect",
+        "assure"
+      ],
+      "category": "高中·词汇",
+      "detail": "①adopt（采纳、收养）vs adapt（适应、改编）：adopt an idea / adapt to the climate（adapt 常接 to）；②affect（v. 影响）vs effect（n. 效果，v. 实现）：affect sb's health / have an effect on / effect a change；③assure（向某人保证，使放心，assure sb that...）vs ensure（确保某事发生，ensure that.../sth）vs insure（投保）；④rise（vi. 上升）vs arise（vi. 出现、产生，问题 arise）vs raise（vt. 举起、提高、养育）vs rouse（vt. 唤醒、激起）；⑤adapt to / adjust to / get used to 均表「适应」，但 be used to doing 强调「习惯于」；⑥contain（包含成分）vs include（包含成员）vs hold（容纳容量）。"
+    },
+    {
+      "topic": "近义形容词辨析",
+      "aliases": [
+        "alive",
+        "living",
+        "lively",
+        "sensible",
+        "sensitive"
+      ],
+      "category": "高中·词汇",
+      "detail": "①alive（活着的，只作表语或后置定语，the greatest writer alive）、living（活着的，可作定语，living things）、lively（活泼的、生动的，a lively discussion）；②sensible（明智的、合理的）vs sensitive（敏感的，be sensitive to）；③economic（经济的、与经济有关的，economic growth）vs economical（节约的、实惠的，an economical car）；④historic（有历史意义的，a historic event）vs historical（与历史有关的、历史上的，historical records）；⑤respectable（受人尊敬的）vs respectful（表示尊敬的，be respectful to）vs respective（各自的）；⑥continuous（连续不断）vs continual（频繁重复）；⑦alone / lonely、asleep / sleepy 同理。"
+    },
+    {
+      "topic": "近义名词辨析",
+      "aliases": [
+        "scene",
+        "scenery",
+        "view",
+        "sight",
+        "effort"
+      ],
+      "category": "高中·词汇",
+      "detail": "①scene（场景、现场、一幕，强调发生的场面）、scenery（不可数，某地自然风景总称）、view（从某处眺望的视野、景色，a good view of...）、sight（景象、名胜，复数 sights 指名胜古迹）；②effort（努力，make efforts to do）vs effect（效果，have an effect on）vs affect（动词）；③value（价值、价值观，values）vs worth（价值，be worth doing）vs worthwhile（值得的，It is worthwhile to do）；④argument（论点、争论）vs quarrel（争吵）vs debate（辩论）；⑤advantage（优势，take advantage of）vs benefit（益处，benefit from）vs profit（利润）；⑥energy（精力/能源）、strength（力量/优势）、power（权力/电力）、force（武力/作用力）。"
+    },
+    {
+      "topic": "介词固定搭配进阶",
+      "aliases": [
+        "in terms of",
+        "by means of",
+        "in charge of"
+      ],
+      "category": "高中·词汇",
+      "detail": "高频介词短语：in terms of（就……而言）、in respect of / with respect to（关于）、by means of（凭借、通过）、in charge of（负责，主语是人）/ in the charge of（由……负责，主语是物）、in favor of（支持）、in honor of（为纪念）、in memory of（为纪念）、in search of（寻找）、in face of（面对）、in spite of / despite（尽管，注意 in spite of 后接名词，不能接从句，although 接从句）、in addition to（除……之外还有，后接名词/动名词）、apart from（除……之外，兼有 besides 与 except 之意）、regardless of（不管）、on behalf of（代表）、with regard to（关于）、for fear of（唯恐）、at the cost of（以……为代价）、by virtue of（借助、由于）。"
+    },
+    {
+      "topic": "动词短语进阶",
+      "aliases": [
+        "account for",
+        "come up with",
+        "put up with"
+      ],
+      "category": "高中·词汇",
+      "detail": "高考阅读与完形高频短语：account for（解释、占比例）、come up with（想出、提出）、put up with（忍受）、look down upon/on（轻视）、look up to（敬重）、break away from（脱离、摆脱）、break down（出故障/崩溃/分解）、break out（爆发，不及物无被动）、break through（突破）、bring about（导致）、bring up（抚养/提出）、carry out（执行）、catch on（流行/理解）、come across（偶遇/被理解）、cut down（削减/砍倒）、figure out（弄明白）、get across（使被理解）、get rid of（摆脱）、give way to（让位于）、go through（经历/浏览/穿过）、keep track of（记录）、live up to（不辜负）、make sense（有道理）、make up for（弥补）、run out of（用完，主语是人）、run out（耗尽，主语是物）、set out（出发/着手）、set off（出发/引发）、take on（呈现/承担/雇用）、turn down（拒绝/调低）、turn out（结果是）、work out（计算出/解决）。"
+    },
+    {
+      "topic": "词根 spect / vis / aud",
+      "aliases": [
+        "spect",
+        "vis",
+        "aud",
+        "词根"
+      ],
+      "category": "高中·词汇",
+      "detail": "spect / spic = look（看）：inspect（检查）、respect（尊重）、suspect（怀疑）、prospect（前景）、retrospect（回顾）、perspective（视角）、spectacle（景象）、conspicuous（显眼的）；vis / vid = see（看）：vision（视力/愿景）、visible（可见的）、invisible（不可见的）、revise（修订）、supervise（监督）、evidence（证据）、provide（提供）、video；aud / audit = hear（听）：audience（听众）、audible（听得见的）、inaudible（听不见的）、audit（审计）、auditorium（礼堂）、audition（试听/试演）。用词根串记能一次记住一串词。"
+    },
+    {
+      "topic": "词根 port / duct / ject / mit",
+      "aliases": [
+        "port",
+        "duct",
+        "ject",
+        "mit",
+        "词根"
+      ],
+      "category": "高中·词汇",
+      "detail": "port = carry（搬运）：import（进口）、export（出口）、transport（运输）、report（报告）、support（支持）、portable（便携的）、passport；duct = lead（引导）：conduct（conduct 引导/实施）、educate（教育）、produce（生产）、introduce（介绍）、reduce（减少）、induce（诱导）、conductor；ject = throw（投掷）：reject（拒绝）、inject（注射）、project（投射/项目）、object（反对/物体）、subject（主题/使服从）、eject（弹出）；mit / miss = send（送）：submit（提交）、transmit（传送）、permit（允许）、admit（承认/准许进入）、emit（发出）、commit（承诺/犯下）、mission（使命）、dismiss（解雇/驳回）。"
+    },
+    {
+      "topic": "词根 struct / fer / pos / pon",
+      "aliases": [
+        "struct",
+        "fer",
+        "pos",
+        "pon",
+        "词根"
+      ],
+      "category": "高中·词汇",
+      "detail": "struct = build（建造）：structure（结构）、construct（建造）、destroy（破坏，struct 变体）、instruct（指导）、obstruct（阻塞）、reconstruct（重建）；fer = carry（携带）：transfer（转移）、refer（提及/参考）、prefer（偏爱）、offer（提供）、suffer（遭受）、confer（商议/授予）、infer（推断）、fertilizer（肥料）；pos / pon = put（放置）：position（位置）、compose（组成/创作）、expose（暴露）、impose（强加）、propose（提议）、deposit（存放/押金）、postpone（推迟）、component（组成部分）。"
+    },
+    {
+      "topic": "词根 cred / cap / cept / tain",
+      "aliases": [
+        "cred",
+        "cap",
+        "cept",
+        "tain",
+        "词根"
+      ],
+      "category": "高中·词汇",
+      "detail": "cred = believe（相信）：credit（学分/信用/信任）、incredible（难以置信的）、credible（可信的）、credential（资历证明）；cap / capt / cept /ceive = take/hold（拿、抓）：capture（捕获）、capacity（容量/能力）、capable（有能力的）、accept（接受）、except（除外）、concept（概念）、receive（收到）、deceive（欺骗）、perceive（察觉）、conceive（构想）；tain = hold（保持）：contain（包含）、maintain（维持）、obtain（获得）、retain（保留）、sustain（支撑/维持）、detain（拘留）、attain（达到）。"
+    },
+    {
+      "topic": "词根 form / gen / log / graph",
+      "aliases": [
+        "form",
+        "gen",
+        "log",
+        "graph",
+        "词根"
+      ],
+      "category": "高中·词汇",
+      "detail": "form = shape（形状）：inform（告知）、reform（改革）、transform（转变）、perform（表演/执行）、uniform（统一的/制服）、platform（平台）、conform（遵守）；gen = produce/race（产生、种族）：generate（产生）、generation（一代）、genetic（基因的）、generous（慷慨的）、genuine（真正的）、indigenous（本土的）；log / logue = word/study（言、学）：logic（逻辑）、dialogue（对话）、monologue（独白）、biology（生物学）、technology（技术）、apology（道歉）；graph = write（写）：photograph（照片）、autograph（亲笔签名）、paragraph（段落）、telegraph（电报）、biography（传记）、geography（地理）。"
+    },
+    {
+      "topic": "前缀进阶",
+      "aliases": [
+        "co-",
+        "inter-",
+        "trans-",
+        "multi-",
+        "anti-",
+        "sub-"
+      ],
+      "category": "高中·词汇",
+      "detail": "co-/com-/con-/col- 表「共同」：cooperate、combine、connect、collaborate；inter- 表「在……之间、互相」：international、interact、interview、interrupt；trans- 表「跨越、转变」：transport、transform、translate、transmit、transfer；multi- 表「多」：multicultural、multimedia、multiply；semi- 表「半」：semiconductor、semifinal；anti- 表「反对」：anti-war、antibody、antisocial；auto- 表「自动、自身」：automatic、autonomy、autobiography；sub- 表「在下面、次、副」：subway、subtitle、subconscious、substitute；super-/sur- 表「在上、超」：supermarket、superb、surpass、surface；over-/under- 表「过度/不足」：overestimate、underestimate。"
+    },
+    {
+      "topic": "后缀进阶",
+      "aliases": [
+        "-ize",
+        "-ify",
+        "-en",
+        "-ship",
+        "-dom",
+        "-hood",
+        "-ism"
+      ],
+      "category": "高中·词汇",
+      "detail": "动词后缀：-ize/-ise（modernize、realize、organize、summarize）、-ify（simplify、identify、classify、satisfy）、-en（widen、strengthen、sharpen、frighten，也可构成形容词 wooden、golden）；名词后缀：-ship（friendship、leadership、scholarship、relationship）、-dom（freedom、kingdom、wisdom）、-hood（childhood、neighborhood、brotherhood）、-ism（tourism、capitalism、optimism、racism）、-ist（tourist、scientist、optimist）、-ity/-ty（ability、security、reality、quality）、-ance/-ence（importance、difference、performance）；形容词后缀：-ive（active、creative、sensitive）、-ory（contradictory、preparatory）、-al（national、natural、cultural）、-less（careless、homeless）。"
+    },
+    {
+      "topic": "写作词汇升级",
+      "aliases": [
+        "高级词汇",
+        "替换",
+        "good",
+        "important"
+      ],
+      "category": "高中·词汇",
+      "detail": "写作中避免通篇初级词，可按语境升级：make/produce → create/generate/render；show → demonstrate/illustrate/reveal；help → assist/facilitate/promote；get → obtain/acquire/gain；use → utilize/employ/adopt；think → consider/contend/maintain；say → state/remark/claim；important → crucial/vital/significant/essential；good → beneficial/favorable/desirable；bad → detrimental/adverse/undesirable；big → substantial/enormous；small → minor/negligible；many → numerous/a multitude of；more and more → increasingly；because → due to/owing to/in that；so → therefore/consequently/thus；but → however/nevertheless/conversely。注意「准确」优先于「炫技」，用错的难词不如用对的常用词。"
+    },
+    {
+      "topic": "逻辑连接词进阶",
+      "aliases": [
+        "nevertheless",
+        "consequently",
+        "moreover"
+      ],
+      "category": "高中·词汇",
+      "detail": "议论文逻辑连接：递进 moreover、furthermore、in addition、what's more、not only...but also；转折 however、nevertheless、nonetheless、conversely、by contrast、whereas、despite this；因果 consequently、therefore、thus、as a result、hence、owing to、in that；举例 for instance、to illustrate、such as、namely；总结 in conclusion、to sum up、all in all、in short、overall；强调 indeed、above all、especially、in particular；让步 admittedly、granted that、even so。写作中每段用 1–2 个即可，过度堆砌反而生硬。"
+    },
+    {
+      "topic": "高考高频固定句型",
+      "aliases": [
+        "There is no doubt",
+        "It is worth noting"
+      ],
+      "category": "高中·词汇",
+      "detail": "写作与阅读高频句型：There is no doubt that...（毫无疑问）、There is no denying that...（不可否认）、It is widely acknowledged that...（人们普遍认为）、It is worth noting that...（值得注意的是）、What matters most is that...（最重要的是）、It is not until...that...（直到……才）、Not only...but also...（不仅……而且，倒装）、Only by doing...can we...（只有……才能）、No matter how...（无论多么）、The more..., the more...（越……越……）、So...that...（如此……以至于）、With the development of...（随着……的发展）、Take...for example（以……为例）、If I were you, I would...（如果我是你）。"
+    },
+    {
+      "topic": "易混拼写辨析",
+      "aliases": [
+        "adapt",
+        "adopt",
+        "principle",
+        "principal"
+      ],
+      "category": "高中·词汇",
+      "detail": "常考易混拼写：adapt（适应/改编）vs adopt（采纳/收养）；principle（原则）vs principal（主要的/校长）；stationary（静止的）vs stationery（文具）；complement（补充物）vs compliment（赞美）；affect（v. 影响）vs effect（n. 效果）；advice（n. 建议）vs advise（v. 建议）；practice（n./美动）vs practise（英动）；delicious（美味的）vs delicious 无 -ous 误拼；necessary（必要的，一个 c 两个 s）vs necessarily；occurrence（发生）vs occur；independent（独立的）vs depend；rhythm（节奏）、schedule（日程）、questionnaire（问卷）为高频拼错词。"
+    },
+    {
+      "topic": "抽象名词具体化",
+      "aliases": [
+        "a success",
+        "a pleasure",
+        "抽象名词"
+      ],
+      "category": "高中·词汇",
+      "detail": "通常不可数的抽象名词，在特定语境下表示「一件具体的事/一个具体的人」时可加 a/an：a success（一件成功的事/一个成功的人）、a failure（一次失败）、a pleasure（一件乐事）、a surprise（一件意外的事）、a disappointment（一件令人失望的事）、a shock（一个震惊）、a relief（一件宽慰的事）、a pity（一件憾事）、a beauty（一个美人/美的东西）、a talent（一个人才）。例：The party was a great success.。这类词仍保留抽象用法：Success requires hard work."
+    },
+    {
+      "topic": "冠词进阶",
+      "aliases": [
+        "the+形容词",
+        "零冠词",
+        "a/an抽象名词"
+      ],
+      "category": "高中·词汇",
+      "detail": "①the + 形容词表示一类人（the rich、the poor、the young、the elderly）或抽象概念（the unknown），谓语用复数：The old are respected.；②a/an 可用于抽象名词具体化或表「某一位」（A Mr. Smith called you.）；③零冠词：三餐、球类、学科、月份星期、称呼语、by + 交通工具、turn + 职务（He turned doctor. 表「成为医生」，不加冠词）；④the 用于姓氏复数表一家人（the Browns）、形容词最高级与序数词前、西洋乐器前、专有名词含普通名词时（the Great Wall、the United Nations）；⑤a university / a European / a one-eyed dog 用 a，an hour / an honest man / an X-ray 用 an，看读音。"
+    },
+    {
+      "topic": "代词进阶",
+      "aliases": [
+        "it",
+        "that",
+        "one",
+        "such",
+        "any other"
+      ],
+      "category": "高中·词汇",
+      "detail": "①it 指同一物、作形式主语/宾语、强调句；that 特指同类可数单数或不可数，可带后置定语；one 泛指同类可数单数，ones 复数，若带定语常加 the（the one on the desk）；②such 表「这样的」，such as 列举，so 修饰形副：such a good idea = so good an idea；③比较级中表「比同一范围内其他任何一个」用 any other + 单数（China is larger than any other country in Asia.），若不在同一范围则不用 other（China is larger than any country in Africa.）；④both/all/either/neither/none 与部分否定（not both / not all）。"
+    },
+    {
+      "topic": "数量表达进阶",
+      "aliases": [
+        "a number of",
+        "a great deal of",
+        "dozens of"
+      ],
+      "category": "高中·词汇",
+      "detail": "修饰可数复数：a number of、a great/good many、many a（+ 单数）、dozens of、scores of、hundreds/thousands/millions of（泛指「成百上千」，前面有具体数词时不加 of 且不加 s：two million people）；修饰不可数：a great deal of、a large amount of、much、a bit of（a great deal of 也可作副词修饰动词：He changed a great deal.）；两者皆可：a lot of、lots of、plenty of、a quantity of（quantities of 作主语谓语用复数）、most of、some of。注意「the number of + 复数」谓语用单数。"
+    },
+    {
+      "topic": "语法填空：有提示词策略",
+      "aliases": [
+        "语法填空",
+        "有提示词"
+      ],
+      "category": "高中·题型写作",
+      "detail": "有提示词题需「定词性 + 定形式」：①动词：先判断是谓语还是非谓语——谓语考虑时态、语态、主谓一致；非谓语考虑 to do / doing / done / having done 及主动被动；②名词：判断单复数（看限定词与谓语）或词性转换（变形容词/动词）；③形容词、副词：比较级最高级、反义词（前缀 un-/im-）、形容词与副词互换（修饰名词用形容词，修饰动词/形容词/整句用副词）；④代词：主格、宾格、物主代词、反身代词、不定代词。答题后通读全句核对语法与语义。"
+    },
+    {
+      "topic": "语法填空：无提示词策略",
+      "aliases": [
+        "语法填空",
+        "无提示词"
+      ],
+      "category": "高中·题型写作",
+      "detail": "无提示词通常只填虚词或功能词：①冠词 a/an/the（可数单数名词前必有冠词，特指用 the，元音音素前用 an）；②介词（in/on/at/for/with/by/of/to/from/into/under/over，结合固定搭配与句法功能）；③连词（并列 and/but/or/so，从属 that/which/who/when/where/why/because/although/if/whether）；④情态动词或助动词（do/does/did、be、have）。判断口诀：缺主宾表填名词或代词，缺谓语填动词，不缺主要成分则考虑冠词、介词、连词。"
+    },
+    {
+      "topic": "七选五解题方法",
+      "aliases": [
+        "七选五",
+        "主题句",
+        "指代",
+        "词汇复现"
+      ],
+      "category": "高中·题型写作",
+      "detail": "七选五五个空多为主题句、过渡句或细节句，四类线索：①主题一致：段首空多为该段小标题或总起句，看段内高频词与共同话题；②指代与衔接：选项中的 it、they、this、these、such 要能在前文找到明确指代对象；③逻辑标志：however、therefore、also、instead、for example、in addition 与前后句逻辑吻合；④词汇复现：同词、近义词、反义词或同一话题词在上下文重复出现。先做最有把握的空，再代入复读全文；两个多余选项常话题相近但细节不符。"
+    },
+    {
+      "topic": "完形填空进阶",
+      "aliases": [
+        "完形填空",
+        "情感线",
+        "主旨"
+      ],
+      "category": "高中·题型写作",
+      "detail": "高考完形多为记叙文，常有一条「情感变化线」或「情节转折线」。做题策略：①先通读首尾段把握人物、背景与结局，首句通常不设空；②按情节发展顺序填空，注意动作链的前后因果与时序；③优先确定固定搭配与语义复现（原词、近义、反义）；④留意情感词（happy、nervous、relieved、grateful）随情节推进的变化，正确答案往往与全文主旨一致而非只顾单句通顺；⑤填完后通读全文，确认故事连贯、情感合理。"
+    },
+    {
+      "topic": "阅读理解推理判断进阶",
+      "aliases": [
+        "推理判断",
+        "深层推断",
+        "作者态度"
+      ],
+      "category": "高中·题型写作",
+      "detail": "高考推理题要求「基于文本、合理推一步」：①定位相关句与段落，结合上下文与作者措辞；②作者态度题看形容词、副词、转折词与举例倾向，区分 positive / negative / neutral / objective / skeptical / indifferent；③写作目的题看首尾段与体裁（广告为吸引顾客、科普为介绍知识、议论文为说服）；④数字计算题注意原文数字关系与「多/少/倍数/折扣」；⑤排除过度推断、无中生有、以偏概全和绝对化选项，正确答案通常表述克制（may、probably、likely、some）。"
+    },
+    {
+      "topic": "阅读理解主旨与篇章结构",
+      "aliases": [
+        "主旨大意",
+        "篇章结构",
+        "段落作用"
+      ],
+      "category": "高中·题型写作",
+      "detail": "主旨题抓首尾段、各段主题句与高频词，答案须覆盖全文而非局部；篇章结构题常问文章如何组织（by comparison、by time order、by cause and effect、by examples、problem-solution），需给各段标功能（引入、举例、对比、论证、结论）；段落作用题从「内容上写了什么 + 结构上承上启下/引出下文/总结全文/呼应开头」两方面作答。标题题同时检查「概括性」与「吸引力」，避免范围过大或过窄。"
+    },
+    {
+      "topic": "读后续写：情节构思",
+      "aliases": [
+        "读后续写",
+        "情节",
+        "衔接"
+      ],
+      "category": "高中·题型写作",
+      "detail": "读后续写要求依据给定短文与两段首句续写，做到「情节合理、与原文衔接、两段连贯」。步骤：①读原文，圈出人物、性格、物品、冲突、伏笔（如某人的特长、某个承诺、某件物品）；②读两段续写首句，确定第一段结局方向与第二段收束方向，两首句之间的动作要自然承接；③用「问题—行动—结果—情感」设计情节，优先呼应原文伏笔而非凭空制造新角色；④结尾点明成长、感悟或温情，升华主题。人称、时态（多为一般过去时）与原文保持一致。"
+    },
+    {
+      "topic": "读后续写：语言描写",
+      "aliases": [
+        "动作描写",
+        "心理描写",
+        "环境烘托"
+      ],
+      "category": "高中·题型写作",
+      "detail": "续写评分看重语言表现力：①动作分解，把一个动作拆成 2–3 个连续细节（He froze, his hands trembling, and took a deep breath.）；②心理描写用内心独白与感受（A wave of relief washed over him. / His heart pounded with fear.）；③环境烘托情绪（The wind howled, making the darkness even more frightening.）；④善用 with 复合结构、分词状语、倒装、强调句与对话；⑤避免重复原文词句，也避免堆砌华丽辞藻导致逻辑断裂。细节服务情节，不喧宾夺主。"
+    },
+    {
+      "topic": "应用文写作：常见体裁",
+      "aliases": [
+        "应用文",
+        "邀请信",
+        "申请信",
+        "建议信",
+        "演讲稿"
+      ],
+      "category": "高中·题型写作",
+      "detail": "高考应用文常考体裁与要点：①邀请信（活动名称、时间地点、内容、期待回复）；②申请信/推荐信（申请岗位或推荐理由、个人优势、期待）；③建议信（表明目的、分点建议、理由、祝愿）；④演讲稿/发言稿（称呼、观点、论据、呼吁，结尾 Thank you）；⑤新闻报道/活动报道（时间地点人物事件、过程、意义）；⑥通知（5W 要素、语言简洁正式）；⑦感谢信/道歉信。一律按「三段式」写：开头点明写作目的，主体覆盖全部要点并适当拓展，结尾礼貌收束。"
+    },
+    {
+      "topic": "作文高级句式",
+      "aliases": [
+        "高级句式",
+        "定语从句",
+        "非谓语",
+        "倒装"
+      ],
+      "category": "高中·题型写作",
+      "detail": "在不牺牲准确性的前提下穿插 2–3 个高级句式：①非谓语作状语（Faced with challenges, we should stay optimistic.）；②定语从句（The activity, which aims to raise awareness of..., attracted many students.）；③名词性从句（What impressed me most is that...）；④强调句（It is persistence that makes the difference.）；⑤倒装（Not only does it broaden our horizons, but it also builds confidence.）；⑥with 复合结构（With the deadline approaching, I worked late.）；⑦It is high time we took action.。每段一两个即可，全篇堆砌反而显刻意。"
+    },
+    {
+      "topic": "短文改错常见考点",
+      "aliases": [
+        "短文改错",
+        "十处错误",
+        "改错"
+      ],
+      "category": "高中·题型写作",
+      "detail": "短文改错通常 10 处错误，高频分布：①冠词（a/an/the 误用或遗漏，如 play the football）；②名词单复数（many student、a informations）；③动词时态（全文时态不一致）；④主谓一致（He like、There are a book）；⑤非谓语（to do / doing / done 混用）；⑥代词（主宾格、物主代词、指代前后不一致）；⑦介词（固定搭配错误、多余或缺失）；⑧连词（because 与 so、although 与 but 同句，and/but 逻辑颠倒）；⑨形容词与副词混用（taste well、careful enough 修饰动词）；⑩词性错误或比较级错误（more better）。按这十类逐句扫描，命中率最高。"
+    },
+    {
+      "topic": "长难句拆解五步法",
+      "aliases": [
+        "长难句",
+        "拆解",
+        "主干"
+      ],
+      "category": "高中·题型写作",
+      "detail": "实战拆解顺序：①圈出句中全部谓语动词，判断主句与从句数量；②标出从属连词（that/which/who/when/if/because/although）与并列连词（and/but/or），切分结构层次；③用括号括起插入语、同位语、介词短语、非谓语短语；④提取句子主干，先译主干（谁做什么/是什么）；⑤把修饰成分按汉语习惯前置或拆成短句补译。例：The evidence that animals can anticipate future events, which was published last week, has challenged the old view. 主干为 The evidence has challenged the old view.，两层从句分别说明 evidence 内容与补充出处。"
+    },
+    {
+      "topic": "高考英语题型结构概览",
+      "aliases": [
+        "高考题型",
+        "试卷结构"
+      ],
+      "category": "高中·题型写作",
+      "detail": "新高考英语常见结构：听力（短对话、长对话、独白）、阅读理解（三篇常规阅读 + 七选五）、语言运用（完形填空 + 语法填空/短文改错，因省份而异）、写作（应用文 + 读后续写或概要写作）。备考要按题型分配训练：听力重预判与数字场景，阅读重限时与定位，完形重语篇逻辑，语法填空重词性与形式，写作重要点覆盖与语篇连贯。各题型共同底层是词汇量、长难句解析能力与逻辑衔接意识。"
+    },
+    {
+      "topic": "英国概况",
+      "aliases": [
+        "英国",
+        "UK",
+        "大不列颠"
+      ],
+      "category": "高中·文化阅读",
+      "detail": "英国全称大不列颠及北爱尔兰联合王国（the United Kingdom of Great Britain and Northern Ireland），由英格兰、苏格兰、威尔士和北爱尔兰组成，首都伦敦，货币英镑（pound）。君主立宪制，国家元首为君主（现为国王），政府首脑为首相（Prime Minister）；议会分上议院（House of Lords）与下议院（House of Commons）。地理上隔英吉利海峡与法国相望，气候属温带海洋性，多雨多雾。代表文化符号：莎士比亚、牛顿、BBC、牛津与剑桥、下午茶、足球。"
+    },
+    {
+      "topic": "美国概况",
+      "aliases": [
+        "美国",
+        "USA",
+        "美利坚"
+      ],
+      "category": "高中·文化阅读",
+      "detail": "美国全称美利坚合众国（the United States of America），由 50 个州和华盛顿哥伦比亚特区组成，首都华盛顿，最大城市纽约，货币美元（dollar）。联邦共和制，三权分立：国会（Congress）立法、总统（President）行政、最高法院（Supreme Court）司法。地理横跨北美大陆，东临大西洋、西濒太平洋，气候多样。文化熔炉（melting pot）特征显著，移民来源广泛；代表符号：自由女神像、好莱坞、硅谷、爵士乐、 basketball 与超级碗。"
+    },
+    {
+      "topic": "英美主要节日",
+      "aliases": [
+        "Christmas",
+        "Thanksgiving",
+        "Halloween",
+        "Easter"
+      ],
+      "category": "高中·文化阅读",
+      "detail": "Christmas（12 月 25 日，圣诞节，纪念耶稣诞生，装饰圣诞树、互送礼物、家庭聚餐）；Thanksgiving（美国 11 月第四个星期四，感恩节，吃火鸡，源自早期移民与印第安人的丰收感恩）；Halloween（10 月 31 日，万圣节前夜，children dress up and go trick-or-treating，南瓜灯 jack-o'-lantern）；Easter（春分后首个满月后的周日，复活节，彩蛋与兔子象征新生）；此外还有 Valentine's Day（情人节）、April Fool's Day（愚人节）、Boxing Day（节礼日，英联邦 12 月 26 日）、Memorial Day（美国阵亡将士纪念日）。"
+    },
+    {
+      "topic": "英式英语与美式英语",
+      "aliases": [
+        "British English",
+        "American English",
+        "英美差异"
+      ],
+      "category": "高中·文化阅读",
+      "detail": "主要差异：①词汇：autumn/fall、lift/elevator、flat/apartment、football/soccer、colour/color、centre/center、traveller/traveler、rubber/eraser、biscuit/cookie、holiday/vacation、postcode/zip code；②发音：英式多为非卷舌音（car /kɑː/），美式常卷舌（/kɑːr/）；some、hot、better 等元音不同；③拼写：英式保留 -our、-re、-ise（organise），美式多为 -or、-er、-ize（organize）；④语法：英式可用 Have you got...?、shall，美式多用 Do you have...?、will。两种都正确，但在同一篇写作中应保持统一。"
+    },
+    {
+      "topic": "英美文学常识",
+      "aliases": [
+        "Shakespeare",
+        "Dickens",
+        "Austen",
+        "英美文学"
+      ],
+      "category": "高中·文化阅读",
+      "detail": "英国文学：William Shakespeare（莎士比亚，四大悲剧 Hamlet、Othello、King Lear、Macbeth，喜剧 The Merchant of Venice）、Charles Dickens（狄更斯，Oliver Twist、Great Expectations、A Tale of Two Cities，批判现实主义）、Jane Austen（奥斯汀，Pride and Prejudice、Sense and Sensibility）、Virginia Woolf（伍尔夫，意识流，Mrs Dalloway）、George Orwell（奥威尔，1984、Animal Farm）。美国文学：Mark Twain（马克·吐温，The Adventures of Tom Sawyer）、Ernest Hemingway（海明威，The Old Man and the Sea，冰山理论）、F. Scott Fitzgerald（菲茨杰拉德，The Great Gatsby）、William Faulkner（福克纳）、Emily Dickinson（狄金森）。文学常识常出现在阅读背景与文化题。"
+    },
+    {
+      "topic": "科普说明文阅读方法",
+      "aliases": [
+        "科普",
+        "说明文",
+        "阅读"
+      ],
+      "category": "高中·文化阅读",
+      "detail": "科普说明文常围绕「新发现—研究过程—机制解释—意义或争议」展开。阅读时抓：①首段的研究背景或核心结论；②研究主体（谁做的、样本与方法、数据来源）；③因果与对比（however、by contrast、unlike 引导的转折往往是命题点）；④数字与专有名词（不必深究专业术语，看其与结论的关系）；⑤末段的局限、应用前景或作者态度。判断题常偷换「研究对象」「结论范围」「因果方向」，要回原文逐项核对。"
+    },
+    {
+      "topic": "跨文化交流话题",
+      "aliases": [
+        "跨文化",
+        "文化差异",
+        "语用"
+      ],
+      "category": "高中·文化阅读",
+      "detail": "高频话题：餐桌礼仪、问候与称呼、礼物赠送、时间观念（punctuality）、空间距离、赞美与拒绝的礼貌方式、高语境与低语境文化。英语中委婉拒绝常用 I'm afraid I can't... / I'd love to, but...，直接说 No 常显生硬；接受赞美通常说 Thank you 而非否认；称呼长辈或上级在正式场合用 Mr/Ms + 姓氏而非直呼其名。阅读理解涉及文化比较时，通常倡导 respect diversity、avoid stereotypes、when in Rome, do as the Romans do。"
+    },
+    {
+      "topic": "长难句与层级句法",
+      "aliases": [
+        "长难句",
+        "层级结构",
+        "递归",
+        "句子主干",
+        "嵌套从句"
+      ],
+      "category": "大学·语法句法",
+      "detail": "英语句法具有递归性，一个从句可嵌套在另一个从句内部，形成多层从属结构。解析时以「谓语节点」为单位建立层级树：先定位主句主干，再逐层标出名词性从句、关系从句、状语从句与同位语，注意连词与被修饰成分的距离可能很远（分隔结构）。大学与考研阅读中的长句常同时包含分词插入、介词短语串与多重从句，只有先分清层级再译，才能避免把修饰语错挂到相邻名词上。"
+    },
+    {
+      "topic": "非限定性分句与悬垂修饰语",
+      "aliases": [
+        "非限定分句",
+        "悬垂修饰语",
+        "dangling modifier"
+      ],
+      "category": "大学·语法句法",
+      "detail": "非限定性分句（non-finite clause）包括不定式分句、-ing 分句与 -ed 分句，省略了主语与屈折标记，其隐含主语须与主句主语一致，否则构成悬垂修饰语（dangling modifier）：Walking down the street, the old building caught my eye.（错，建筑不会走路）应改为 Walking down the street, I noticed the old building.。正式写作中须核查每个分词短语、不定式短语与省略状语从句的逻辑主语，必要时改用独立主格或完整从句。"
+    },
+    {
+      "topic": "含蓄条件与虚拟倒装",
+      "aliases": [
+        "含蓄条件",
+        "虚拟倒装",
+        "without",
+        "but for"
+      ],
+      "category": "大学·语法句法",
+      "detail": "虚拟条件不一定由 if 明示，可由介词短语、连词或上下文含蓄表达：Without your assistance, I would have failed.（= If it hadn't been for your assistance）、But for the rain, we would have gone.（要不是下雨）、Given more time, she could have done better.、I would have helped you, but I was busy.（but 后为真实陈述）。正式文体中还可省略 if 倒装：Were the proposal adopted, ... / Had the data been verified, ... / Should there be any doubt, ...。注意倒装句里否定词 not 留在主语之后。"
+    },
+    {
+      "topic": "强调与焦点结构",
+      "aliases": [
+        "it-cleft",
+        "wh-cleft",
+        "焦点",
+        "强调",
+        "强调句",
+        "焦点结构",
+        "分裂句"
+      ],
+      "category": "大学·语法句法",
+      "detail": "英语焦点结构不只 it is...that：①it 分裂句（it-cleft）：It was the director who approved the plan.；②wh 分裂句（wh-cleft / pseudo-cleft）：What we need is more funding. / What the report suggests is that the policy be revised.；③前置与倒装焦点：Never before had the issue been so urgent.；④对比焦点用 do 强调谓语：The results do indicate a correlation.。学术写作中恰当使用焦点结构可突出论证重心，但须保证被强调信息与上下文信息结构（旧信息→新信息）匹配。"
+    },
+    {
+      "topic": "让步倒装与比较倒装",
+      "aliases": [
+        "as/though倒装",
+        "让步倒装",
+        "比较倒装",
+        "部分倒装"
+      ],
+      "category": "大学·语法句法",
+      "detail": "正式文体中，although/though 引导的让步从句可把表语、状语或动词原形提到主语前构成倒装：Young as he is, he has published several papers. / Much as I admire her work, I disagree with her conclusion. / Fail though he did, he never gave up.（注意 though 可这样倒装，although 通常不可）。比较结构中若主语较长或含修饰语，也可倒装：More important is the question of funding. / Just as important are the ethical implications.。"
+    },
+    {
+      "topic": "省略与替代",
+      "aliases": [
+        "do so",
+        "do it",
+        "so",
+        "not",
+        "ellipsis",
+        "省略",
+        "替代"
+      ],
+      "category": "大学·语法句法",
+      "detail": "语篇中避免重复的手段包括省略（ellipsis）与替代（substitution）：①do so 替代「动词 + 宾语」且须与前文动作完全一致（She asked me to submit the form, and I did so.）；do it 替代更具体的同一动作；do 替代动词（I didn't attend, but he did.）；②so/not 替代整个从句，常见于 I think so / I hope not / if so / if not；③one/ones/that/those 替代名词；④省略从句主语与 be（When asked about the results, the author declined.）。大学写作中准确的替代能提升语篇衔接。"
+    },
+    {
+      "topic": "名词化与正式文体",
+      "aliases": [
+        "nominalization",
+        "名词化",
+        "学术文体"
+      ],
+      "category": "大学·语法句法",
+      "detail": "名词化（nominalization）是把动词或形容词转化为名词短语，使句子信息密度更高、更客观：The committee decided that the project should be postponed. → The committee's decision to postpone the project... / Because the temperature increased rapidly, the reaction accelerated. → The rapid increase in temperature accelerated the reaction.。学术文体高频使用名词化、被动语态与抽象名词作主语（This phenomenon suggests...），但过度名词化会使句子晦涩臃肿，应与实际表达需要平衡。"
+    },
+    {
+      "topic": "并列与从属的逻辑层次",
+      "aliases": [
+        "coordination",
+        "subordination",
+        "逻辑层次"
+      ],
+      "category": "大学·语法句法",
+      "detail": "并列（coordination）把地位平等的信息用 and/but/or 连接，从属（subordination）用 because/although/while/after 等标明主次关系。学术论证中，重要命题宜置主句，背景、条件、让步与例证置从句；并列过多会显平铺直叙（run-on 感），从属过多则句子冗长。通过「主句表达核心主张 + 从句交代理据/限定条件」建立信息层级，是提升写作逻辑性的关键。"
+    },
+    {
+      "topic": "分隔结构与插入语",
+      "aliases": [
+        "分隔",
+        "插入语",
+        "discontinuous"
+      ],
+      "category": "大学·语法句法",
+      "detail": "为使修饰语靠近其所修饰的先行词，或补充背景信息，英语常把本应相邻的成分隔开：The evidence is now available that links diet to longevity.（evidence 与 that 从句被 is now available 分隔）；The proposal, despite strong objections from the faculty, was finally approved.。识别分隔结构要依靠语义匹配和语法格位，不能简单按「就近原则」把从句挂到最近的名词上。阅读时先找从句所缺成分与逻辑主语，再确定其真正先行词。"
+    },
+    {
+      "topic": "自由关系从句与 as 关系从句",
+      "aliases": [
+        "whatever",
+        "whichever",
+        "自由关系从句",
+        "as"
+      ],
+      "category": "大学·语法句法",
+      "detail": "「自由关系从句」不含先行名词，由 what/whatever/whoever/whichever/wherever 等兼具先行词与关系词功能的词引导：Whatever the outcome may be, we must abide by it. / Whoever submitted the report deserves credit.。注意 whatever/however 等引导让步状语从句时意为「无论……」，与引导名词性从句时意为「……的任何事物」不同。as 也可引导关系从句指代整句或前面内容：As was expected, the results were inconclusive. / Such issues as privacy and security remain unresolved."
+    },
+    {
+      "topic": "独立主格与绝对结构",
+      "aliases": [
+        "absolute construction",
+        "独立主格",
+        "with"
+      ],
+      "category": "大学·语法句法",
+      "detail": "绝对结构（absolute construction）自带主语、与主句在语法上独立，常以逗号隔开，作时间、条件、原因、方式或伴随状语：The deadline having passed, no further applications were accepted. / All things considered, the plan is feasible. / Weather permitting, the conference will proceed. / There being little evidence, the hypothesis was rejected.。与 with 复合结构相比，绝对结构更正式、书面语色彩更浓；两者的逻辑主语都不能与主句主语混淆。"
+    },
+    {
+      "topic": "情态动词的认识与义务模态",
+      "aliases": [
+        "epistemic modality",
+        "deontic modality",
+        "情态",
+        "认识情态",
+        "义务情态",
+        "情态动词推测"
+      ],
+      "category": "大学·语法句法",
+      "detail": "情态动词分「认识情态」（对命题真实性的判断，epistemic：must/may/might/can't + be/do/have done）与「义务情态」（对行为的规范与要求，deontic：must/should/may/have to）。同一形式可跨类：He must be exhausted.（认识：一定很累）vs You must finish it today.（义务：必须完成）。学术写作常用 may/might/could 表达谨慎推断（hedging），用 must 时须有充分证据，避免把可能性写成绝对结论。"
+    },
+    {
+      "topic": "体貌与将来表达进阶",
+      "aliases": [
+        "aspect",
+        "完成体",
+        "进行体",
+        "将来"
+      ],
+      "category": "大学·语法句法",
+      "detail": "时态（tense）指时间定位，体貌（aspect）指动作的内部时间结构：进行体表持续/未完成（is examining），完成体表先前事件与参照点的关联（has examined），完成进行体兼有持续与关联（has been examining）。将来表达除 will/be going to 外，正式文体中用一般现在时表按日程确定的安排（The conference opens on Monday.）、be to do 表官方计划（The minister is to visit...）、be about to do 表即刻发生。理解「体」比死记「时态表」更有助于读懂学术文本。"
+    },
+    {
+      "topic": "主谓一致进阶（复杂主语）",
+      "aliases": [
+        "就远原则",
+        "集合名词",
+        "主谓一致"
+      ],
+      "category": "大学·语法句法",
+      "detail": "复杂主语的一致规则：①with/as well as/together with/along with/rather than/except/besides 等介词短语不影响谓语，与最前主语一致（The director, rather than the assistants, is responsible.）；②集合名词 committee、team、family、audience 表整体用单数，表成员用复数（英式更常用复数）；③分数、百分数、a portion of、the majority of 由 of 后名词决定；④each...and each...、every...and every... 用单数；⑤「more than one + 单数名词」谓语单数，但「more than two + 复数名词」谓语复数；⑥either/neither 单独作主语用单数。"
+    },
+    {
+      "topic": "否定范围与歧义",
+      "aliases": [
+        "否定范围",
+        "scope of negation",
+        "歧义"
+      ],
+      "category": "大学·语法句法",
+      "detail": "否定词 not 的作用范围不同会造成歧义：I didn't leave because I was angry. 可理解为「我没走，因为生气」或「我走了，但并非因为生气」。类似 All students didn't pass. 在正式写作中应避免（表「并非全都通过」用 Not all students passed.；表「全都没通过」用 None of the students passed.）。书面表达应把否定词尽量靠近被否定的成分，或用 only、not...because、rather than 等明确范围，避免歧义句。"
+    },
+    {
+      "topic": "比较、比例与倍数表达",
+      "aliases": [
+        "倍数",
+        "proportional",
+        "by a factor of"
+      ],
+      "category": "大学·语法句法",
+      "detail": "倍数与比例表达：①「倍数 + as + 原级 + as」（twice as large as）、「倍数 + 比较级 + than」（three times larger than，语义常与前者有争议，宜用 as...as 更清晰）、「倍数 + the + 名词 + of」（twice the size of）；②「越……越……」The + 比较级..., the + 比较级...；③表按比例变化：The output increased proportionally to demand. / by a factor of ten（增加了九倍/变为十倍）；④no more than（仅仅）vs not more than（至多），no less than（不少于）vs not less than（至少）。图表写作（雅思 Task 1）高频使用。"
+    },
+    {
+      "topic": "英语修辞格",
+      "aliases": [
+        "simile",
+        "metaphor",
+        "metonymy",
+        "irony",
+        "修辞"
+      ],
+      "category": "大学·语法句法",
+      "detail": "常见修辞：simile 明喻（用 as/like：as brave as a lion）、metaphor 暗喻（Time is a thief.）、metonymy 转喻（The pen is mightier than the sword.，以「笔」代文字、「剑」代武力）、synecdoche 提喻（以部分代整体，如 all hands on deck 指全体船员）、personification 拟人、hyperbole 夸张、irony 反语、paradox 悖论、pun 双关、alliteration 头韵、onomatopoeia 拟声。阅读与文学分析中要区分「字面义」与「修辞义」，避免把反语当陈述。"
+    },
+    {
+      "topic": "语篇衔接与连贯",
+      "aliases": [
+        "cohesion",
+        "coherence",
+        "衔接",
+        "连贯"
+      ],
+      "category": "大学·语法句法",
+      "detail": "衔接（cohesion）是语篇表层的显性连接手段：指代（it/they/this/these）、省略与替代（do so/one/so）、连接词（however/therefore/moreover/furthermore）、词汇衔接（原词复现、同义词、上下义词、搭配链）；连贯（coherence）是深层语义与逻辑上的通顺，依赖主题一致、信息顺序（旧信息→新信息）和背景知识。有衔接未必连贯（连接词堆砌但逻辑混乱），无显式连接也可能连贯（语义自然承接）。写作须二者兼顾。"
+    },
+    {
+      "topic": "常见病句与文体修订",
+      "aliases": [
+        "run-on",
+        "comma splice",
+        "dangling",
+        "病句",
+        "逗号拼接",
+        "悬垂修饰"
+      ],
+      "category": "大学·语法句法",
+      "detail": "正式写作高频病句：①run-on sentence（两个完整句无标点或连词硬拼）、comma splice（仅用逗号连接两个独立分句，应改句号、分号或用连词）；②dangling/misplaced modifier（垂悬或错位修饰语）；③faulty parallelism（并列结构不平行）；④subject-verb disagreement（主谓不一致）；⑤ambiguous reference（代词指代不明）；⑥wordiness（冗词赘语，如 in order to 可简化为 to、due to the fact that 可简化为 because）；⑦shift in tense/person（时态人称无端切换）。修订原则：先保语义准确，再求简洁与流畅。"
+    },
+    {
+      "topic": "四级、六级与考研词汇体系",
+      "aliases": [
+        "CET-4",
+        "CET-6",
+        "考研词汇",
+        "词汇量"
+      ],
+      "category": "大学·词汇构词",
+      "detail": "大学英语四级要求约 4500 词，六级约 6000 词，考研英语大纲约 5500 词（含约 1100 个超纲派生词可推），英语专业四级约 8000、专八约 13000。四六级与考研核心重合度高，差异在于考研更重熟词生义、熟词僻义与学术语境搭配。词汇学习应从「认得拼写—听得出读音—辨得清搭配—用得准语域」四层推进，结合真题语料与间隔重复，而不是孤立背中文释义表。"
+    },
+    {
+      "topic": "学术高频动词",
+      "aliases": [
+        "academic verbs",
+        "indicate",
+        "derive",
+        "implement"
+      ],
+      "category": "大学·词汇构词",
+      "detail": "学术阅读与写作高频动词：analyze（分析）、indicate/suggest/demonstrate/reveal（表明、显示）、derive（推导、源于，derive from）、implement（实施，政策/方案）、undermine（削弱， undermine the argument）、advocate（提倡）、allocate（分配资源）、yield（产生结果/让步，yield to）、reconcile（调和，reconcile A with B）、attribute（归因，attribute A to B）、constrain（制约）、facilitate（促进）、exacerbate（使恶化）、mitigate（缓解）、substantiate（证实）、contend（主张/竞争）、forestall（预先阻止）、corroborate（佐证）、envision（设想）、scrutinize（细察）。准确掌握其主语与搭配比记中文义更重要。"
+    },
+    {
+      "topic": "学术高频名词与抽象概念",
+      "aliases": [
+        "hypothesis",
+        "framework",
+        "paradigm",
+        "implication"
+      ],
+      "category": "大学·词汇构词",
+      "detail": "学术名词：hypothesis（假设）、theory（理论）、framework（框架）、paradigm（范式）、model（模型）、correlation（相关性，不等于因果 causation）、implication（含义/推论）、ramification（衍生影响）、premise（前提）、corollary（推论）、constraint（约束）、variable（变量）、criterion（标准，复数 criteria）、phenomenon（现象，复数 phenomena）、discrepancy（差异/不一致）、anomaly（异常）、trajectory（轨迹/走势）、marginality（边缘性）、plausibility（合理性）、robustness（稳健性）。写作中注意可数性与搭配：provide evidence for、pose a challenge to、shed light on。"
+    },
+    {
+      "topic": "学术形容词与程度修饰",
+      "aliases": [
+        "empirical",
+        "theoretical",
+        "significant",
+        "hedging"
+      ],
+      "category": "大学·词汇构词",
+      "detail": "学术形容词：empirical（实证的，基于观察或实验）vs theoretical（理论的）、significant（显著的，统计或意义上）vs substantial（大量的/实质的）vs marginal（微小的）、relevant/irrelevant（相关的）、inherent（固有的）、implicit/explicit（隐含/明示）、plausible（看似合理的）、tenuous（站不住脚的）、pervasive（普遍的）、preliminary（初步的）、conclusive（决定性的）、ambiguous（模糊的）、rigorous（严谨的）、comprehensive（全面的）。程度副词significantly、substantially、marginally、slightly 与动词搭配表达变化幅度（雅思 Task 1 / 考研图表作文必备）。"
+    },
+    {
+      "topic": "拉丁词根进阶",
+      "aliases": [
+        "拉丁词根",
+        "scrib",
+        "dict",
+        "duc",
+        "tract",
+        "vert"
+      ],
+      "category": "大学·词汇构词",
+      "detail": "拉丁词根是学术词汇主干：scrib/script = write（describe、manuscript、prescribe、subscribe、transcript）；dict = say（dictate、predict、contradict、verdict、dictionary）；duc/duct = lead（educate、conduct、induce、deduce、produce、abduct）；tract = draw（attract、extract、contract、distract、abstract、protract）；vert/vers = turn（convert、reverse、divert、introvert、versatile、adverse）；ced/cess = go/yield（proceed、recede、access、concede、precede）；grad/gress = step（graduate、progress、regress、aggressive）；sequ/sec = follow（sequence、consequence、subsequent、persecute）；loqu/loc = speak（eloquent、soliloquy、colloquial、allocate）。"
+    },
+    {
+      "topic": "希腊词根进阶",
+      "aliases": [
+        "希腊词根",
+        "phil",
+        "log",
+        "morph",
+        "chron",
+        "path",
+        "demo"
+      ],
+      "category": "大学·词汇构词",
+      "detail": "希腊词根多见于学科与抽象词：phil = love（philosophy、bibliophile、philanthropy）；log/logue = word/study（logic、dialogue、biology、ecology、genealogy）；graph = write（biography、autograph、geography、photograph）；morph = form（morphology、metamorphosis、polymorphism）；chron = time（chronology、chronic、synchronize）；gen = birth/race（genesis、genetics、indigenous、progeny）；path = feeling/suffering（empathy、sympathy、pathology、apathy）；therm = heat（thermodynamics、thermal）；hydro = water、bio = life、geo = earth、astro = star、demo = people（democracy）、crat = rule（aristocracy、bureaucracy）、poly = many、mono = one、iso = equal。"
+    },
+    {
+      "topic": "语块与搭配",
+      "aliases": [
+        "collocation",
+        "语块",
+        "搭配"
+      ],
+      "category": "大学·词汇构词",
+      "detail": "搭配（collocation）指词与词习惯性共现，如 play a pivotal/crucial role in、pose a threat to、shed light on、draw a conclusion、reach a consensus、bridge the gap、take into account、lay the foundation for、at the expense of、in the wake of、on the verge of、by virtue of、with regard to、in light of。母语者靠语块而非逐词造句，因此记单词要连同其常见搭配一起记；写作中一个地道语块胜过三个生硬拼凑的难词。搭配可通过语料库或词典例句核查。"
+    },
+    {
+      "topic": "同义替换与阅读定位",
+      "aliases": [
+        "paraphrase",
+        "同义替换",
+        "定位"
+      ],
+      "category": "大学·词汇构词",
+      "detail": "雅思、考研与四六级阅读的答案很少照抄原文，而是用同义替换（paraphrase）：词性替换（important → significance）、近义词替换（show → demonstrate/indicate）、上下义词替换（dog → animal）、反义否定替换（not uncommon = common）、句式替换（主动变被动、从句变分词）、概括替换（具体列举 → 抽象总称）。做题时先定位题干关键词，再在原文附近寻找语义等价表达，而非机械比对原词；积累「题干词—原文词」替换对是提分捷径。"
+    },
+    {
+      "topic": "语域与词义色彩",
+      "aliases": [
+        "register",
+        "语域",
+        "正式",
+        "口语"
+      ],
+      "category": "大学·词汇构词",
+      "detail": "语域（register）指语言随场合、对象、媒介变化的变体：正式书面（academic/formal：commence、utilize、subsequently、moreover、consequently）、中性通用（begin、use、later、also、so）、口语非正式（kick off、stuff、a bit、get）。同义词常带褒贬或语域差异：slim 褒义「苗条」vs skinny 贬义「瘦骨嶙峋」；childlike 褒「天真」vs childish 贬「幼稚」；famous 中性 vs notorious 贬「臭名昭著」；assert 表坚定主张 vs claim 常含未证实意味。写作与翻译须依据语境选词，避免语域错位。"
+    },
+    {
+      "topic": "易混学术词辨析",
+      "aliases": [
+        "imply",
+        "infer",
+        "comprise",
+        "substitute"
+      ],
+      "category": "大学·词汇构词",
+      "detail": "高频易混：①imply（说话人/文本「暗示」）vs infer（读者「推断」）：The data imply X. / We infer X from the data.；②comprise（整体「包含」各部分，不用 comprised of）vs compose（be composed of 由……组成）vs consist of；③substitute A for B（用 A 替代 B）vs replace A with B（用 B 替换 A）；④adapt to（适应）vs adopt（采纳）；⑤affect（v.）vs effect（n.）vs effective（有效的）vs effectual；⑥criterion（单数）vs criteria（复数）、phenomenon vs phenomena、datum vs data（data 现代常作单数或复数）；⑦disinterested（无私的、客观的）vs uninterested（不感兴趣的）。"
+    },
+    {
+      "topic": "词源与借词",
+      "aliases": [
+        "词源",
+        "借词",
+        "拉丁",
+        "法语",
+        "日耳曼"
+      ],
+      "category": "大学·词汇构词",
+      "detail": "英语词汇是多层借词叠加的结果：古英语（日耳曼语底层的短常用词：the、and、house、bread、strong）、古诺尔斯语（sky、egg、they）、拉丁语（学术法律：status、formula、algebra、radius、data）、法语（诺曼征服后的宫廷与法律词：court、judge、parliament、beef、pork、demand）、希腊语（科学：biology、democracy、telephone）、以及近现代借词（café、kindergarten、pizza、karaoke）。了解词源有助于理解同义词的语域差别：日耳曼词多朴素直接，罗曼词多正式抽象，如 ask / interrogate、begin / commence。"
+    },
+    {
+      "topic": "学术阅读策略",
+      "aliases": [
+        "skimming",
+        "scanning",
+        "精读",
+        "学术阅读",
+        "略读",
+        "查读"
+      ],
+      "category": "大学·学术技能",
+      "detail": "学术阅读按目的分层：skimming（略读，抓标题、摘要、首尾段、小标题，判断文章主题与结构）、scanning（查读，带特定关键词快速定位数据、人名、定义、年份）、intensive reading（精读，逐句分析论证、证据与术语，用于核心文献）。读文献建议先读摘要与结论判断是否相关，再看图表与段落主题句，最后按需精读方法部分；边读边标注「论点—证据—局限」，而不是从第一词逐字啃到尾。"
+    },
+    {
+      "topic": "批判性阅读",
+      "aliases": [
+        "critical reading",
+        "论证",
+        "假设",
+        "证据",
+        "相关不等于因果",
+        "隐含假设",
+        "论证评估"
+      ],
+      "category": "大学·学术技能",
+      "detail": "批判性阅读不满足于「作者说了什么」，而要问「怎么说的、凭什么说、有没有漏洞」：①识别主张（claim）、理由（reason）、证据（evidence：数据、实验、引用、例证）与限定条件；②检查证据是否充分、样本是否有代表性、相关性能否推出因果（correlation ≠ causation）；③找出未明说的隐含假设（assumption）；④辨别作者立场、措辞倾向（hedging vs boosting）与反方观点是否得到公平对待；⑤思考替代解释与结论的适用边界。这是文献综述与考研阅读深层题的核心能力。"
+    },
+    {
+      "topic": "学术写作结构与 IM RaD",
+      "aliases": [
+        "IMRaD",
+        "论文结构",
+        "引言",
+        "方法",
+        "结果",
+        "讨论",
+        "引言方法结果讨论"
+      ],
+      "category": "大学·学术技能",
+      "detail": "实证研究论文常用 IM RaD 结构：Introduction（研究背景、文献缺口、研究问题与假设）、Methods（对象/数据、设计与分析工具，使研究可复现）、Results（客观呈现数据与统计结果，不掺解释）、Discussion（解释结果、与既有研究比较、指出局限与未来方向），另加 Abstract 与 References。引言常遵循 CARS 模型（建立领域 → 指出缺口 → 用本研究填补）。非实证论文也有「问题—文献—分析—结论」的对应框架。"
+    },
+    {
+      "topic": "论点陈述与主题句",
+      "aliases": [
+        "thesis statement",
+        "topic sentence",
+        "论点"
+      ],
+      "category": "大学·学术技能",
+      "detail": "thesis statement（论点陈述）通常在引言末段，用一句清晰、具体、可论证的话点明全文核心主张与展开路径，避免「本文将讨论……」式的空泛描述，也避免纯事实或无法争辩的陈述。主题句（topic sentence）位于每段开头或结尾，概括该段中心并回扣全文论点；段落其余句子提供例证、解释、对比或反驳来支撑它。检查标准：删掉所有论据后，只看论点与主题句，仍能看出完整论证骨架。"
+    },
+    {
+      "topic": "段落统一性与连贯性",
+      "aliases": [
+        "unity",
+        "coherence",
+        "段落",
+        "衔接"
+      ],
+      "category": "大学·学术技能",
+      "detail": "段落统一性（unity）要求全段只服务一个中心，不插入无关内容；连贯性（coherence）要求句子按清晰逻辑推进（一般→具体、时间顺序、因果、对比、递进）。实现手段包括：已知信息在前、新信息在后；代词与指示词回指前文；关键词与同义链贯穿全段；必要连接词标明逻辑（however、consequently、in contrast）。段落长度服务内容，避免把多个不同论点塞进一段，也避免连续多个一两句的碎段。"
+    },
+    {
+      "topic": "引文、转述与避免抄袭",
+      "aliases": [
+        "citation",
+        "paraphrase",
+        "plagiarism",
+        "APA",
+        "MLA",
+        "转述",
+        "抄袭"
+      ],
+      "category": "大学·学术技能",
+      "detail": "引用他人成果必须注明来源并区分三种方式：直接引语（quotation，加引号、页码，用于原话极具分量或需精确分析）、转述（paraphrase，用自己的句式与措辞完整重述原意，仍需标注出处）、概括（summary，提炼要点）。抄袭包括照抄不注、改几个词仍保留原句式结构（patchwriting）、拼接多篇不注、以及自我抄袭。常见格式：APA（作者-年份，文科社科与理工常用，如 (Smith, 2020)）、MLA（作者-页码，人文学科常用）、GB/T 7714（中文国标）。"
+    },
+    {
+      "topic": "学术语体与谨慎表达",
+      "aliases": [
+        "hedging",
+        "boosting",
+        "客观",
+        "学术语体",
+        "缓和表达",
+        "谨慎表达"
+      ],
+      "category": "大学·学术技能",
+      "detail": "学术语体强调客观、精确、审慎：多用第三人称或「This study/The data suggest...」而非 I think；大量使用名词化、被动语态与正式词汇；用 hedging（缓和/限制语气）避免过度断言：may、might、could、tend to、appears to、suggests、is likely to、in most cases、to some extent；在证据确凿时才用 boosting：clearly、demonstrates、undoubtedly。恰当的 hedging 不是不自信，而是科学严谨性——把结论限定在证据支持的范围内。"
+    },
+    {
+      "topic": "摘要写作",
+      "aliases": [
+        "abstract",
+        "摘要",
+        "目的方法结果结论"
+      ],
+      "category": "大学·学术技能",
+      "detail": "学术摘要通常 150–300 词，涵盖四要素：研究目的/背景（Aim/Objective）、方法（Methods）、主要结果（Results）、结论与意义（Conclusion/Implication）；结构式摘要更分条列出。写作要点：用过去时描述已完成的研究动作，用现在时陈述普遍结论；不引文献、不写图表编号与未出现的缩写；信息密度高、无评价性空话；关键词 3–5 个，尽量覆盖核心概念与研究对象。写摘要最好在正文完成后进行，以免与正文不符。"
+    },
+    {
+      "topic": "学术口头陈述",
+      "aliases": [
+        "presentation",
+        "Q&A",
+        "口头报告"
+      ],
+      "category": "大学·学术技能",
+      "detail": "学术 presentation 结构：开场自我介绍与选题（1 分钟）→ 背景与研究问题 → 方法 → 主要发现（每点配清晰图表，一图一义）→ 局限与意义 → 总结与致谢 → Q&A。要点：幻灯片是视觉辅助而非讲稿，文字精炼、字号足够；口头讲述按「旧信息→新信息」推进，用 First、Turning to、This leads us to 等路标词引导听众；控制时间并提前演练；回答提问时先确认问题、简明作答，不确定时坦诚说明而非编造。"
+    },
+    {
+      "topic": "英汉翻译：直译与意译",
+      "aliases": [
+        "直译",
+        "意译",
+        "translation"
+      ],
+      "category": "大学·学术技能",
+      "detail": "直译（literal translation）保留原文形式与意象，适用于专有名词、术语、结构清晰且文化共通的句子；意译（free/idiomatic translation）在形式与意义冲突时以传达真实语义和语用效果为先，适用于成语、典故、文化负载表达与长句。例：as poor as a church mouse 直译「像教堂老鼠一样穷」不如意译「一贫如洗」；He is the last person to lie. 直译「最后一个撒谎的人」会完全曲解，应译「他最不可能撒谎」。原则是「能直则直，不能直则意，不增不减原意」。"
+    },
+    {
+      "topic": "英汉翻译：增译与减译",
+      "aliases": [
+        "增译",
+        "减译",
+        "词类转换"
+      ],
+      "category": "大学·学术技能",
+      "detail": "英汉差异带来词量与词性调整：①增译（amplification）：补出英语省略或隐含的范畴词、逻辑连接、背景信息，如 The phenomenon remains unexplained. → 这一现象仍未得到解释（补「得到」使动宾搭配自然）；②减译（omission）：删去英语中语法必需但汉语冗余的冠词、介词、系动词、形式主语或重复代词，如 It is important that... → 重要的是……；③词类转换（conversion）：英语名词→汉语动词（the application of this method → 应用这一方法）、英语形容词→汉语副词、英语介词短语→汉语分句。"
+    },
+    {
+      "topic": "英汉翻译：长句拆分与语序",
+      "aliases": [
+        "长句拆分",
+        "语序调整",
+        "被动语态",
+        "被动语态转换"
+      ],
+      "category": "大学·学术技能",
+      "detail": "英语重形合（hypotaxis），靠连词与从句层层嵌套成「树状」长句；汉语重意合（parataxis），按时间与逻辑顺序铺排成「竹状」短句。翻译长句常用「拆分法」：先提取主干，再按语义把定语从句、分词短语、插入语拆成独立分句，并调整到符合汉语习惯的前置或顺承位置（定语短可前置、长宜后置或拆句）。被动语态若强调动作承受者可保留「被/受/由」，若英语仅因文体客观而用被动，常转为汉语主动或无主句：The experiment was conducted in 2020. → 2020 年进行了该实验。"
+    },
+    {
+      "topic": "文化缺省与翻译补偿",
+      "aliases": [
+        "文化缺省",
+        "补偿",
+        "注释",
+        "音译"
+      ],
+      "category": "大学·学术技能",
+      "detail": "文化缺省指原文读者共享而译文读者缺失的背景知识（典故、宗教、历史、习俗、双关）。补偿策略：①音译 + 注释（Taoism 道家、dumpling 饺子）；②意译（a Pandora's box → 潘多拉魔盒/灾祸之源，依语境选择保留意象或直取喻义）；③替代与改写（用目标语功能相近的表达，适合广告与儿童文学）；④增译背景信息（在句中自然嵌入「即……」）。策略选择取决于文本类型、读者对象与翻译目的（Skopos），过度注释会破坏阅读流畅。"
+    },
+    {
+      "topic": "语言学分支总览",
+      "aliases": [
+        "linguistics",
+        "语言学分支"
+      ],
+      "category": "大学·语言学",
+      "detail": "语言学按研究层面分为：语音学（phonetics，语音的物理与生理属性）、音系学（phonology，语音的系统与规则）、形态学（morphology，词的内部结构与构词）、句法学（syntax，词的组合与句子结构）、语义学（semantics，字面意义与真值）、语用学（pragmatics，语境中的意义与言语行为）；跨层面分支有社会语言学（sociolinguistics）、心理语言学（psycholinguistics）、二语习得（SLA）、历史语言学、计算语言学、语料库语言学、对比语言学。micro-linguistics 聚焦语言本体，macro-linguistics 聚焦语言与社会、认知的关系。"
+    },
+    {
+      "topic": "语音学 phonetics",
+      "aliases": [
+        "phonetics",
+        "发音部位",
+        "发音方式",
+        "元音",
+        "元音分类"
+      ],
+      "category": "大学·语言学",
+      "detail": "语音学研究语音的产生、传输与感知，分发音语音学（articulatory）、声学语音学（acoustic）与听觉语音学（auditory）。辅音按「发音部位（bilabial 双唇、alveolar 齿龈、palatal 硬腭、velar 软腭、glottal 声门等）+ 发音方式（plosive 爆破、fricative 摩擦、affricate 破擦、nasal 鼻音、approximant 近似音等）+ 清浊（voicing）」三维描述，如 /p/ 是清双唇爆破音。元音按舌位高低（high/mid/low）、前后（front/central/back）与圆唇度（rounded/unrounded）及长短分类。"
+    },
+    {
+      "topic": "音系学 phonology",
+      "aliases": [
+        "phonology",
+        "phoneme",
+        "minimal pair",
+        "allophone",
+        "音位",
+        "最小对立对",
+        "音位变体",
+        "音系规则"
+      ],
+      "category": "大学·语言学",
+      "detail": "音系学研究语言如何组织语音系统。音位（phoneme）是能区别意义的最小语音单位，用最小对立对（minimal pair）确立，如 pin/bin 证明 /p/ 与 /b/ 是英语不同音位；音位变体（allophone）是同一音位在不同语境中的具体实现，如 pin 中送气的 [pʰ] 与 spin 中不送气的 [p] 属同一音位 /p/，不区别词义。音系规则描述同化（assimilation）、弱化（reduction）、省略（deletion）等过程，如 ambiguous 中 /n/ 受后音影响同化为 /ŋ/。"
+    },
+    {
+      "topic": "形态学 morphology",
+      "aliases": [
+        "morphology",
+        "morpheme",
+        "词素",
+        "派生",
+        "屈折",
+        "自由词素",
+        "黏着词素",
+        "词根词缀"
+      ],
+      "category": "大学·语言学",
+      "detail": "形态学研究词的内部结构。词素（morpheme）是携带意义或语法功能的最小单位：自由词素（free morpheme，可独立成词，如 book、run）与黏着词素（bound morpheme，须依附词根，如 -s、-ed、un-、-tion）。词根（root）承载核心词义，词干（stem）是加屈折词缀前的部分，词缀分前缀、后缀、中缀。屈折形态（inflection）只表语法关系不改变词类或核心义（cats、walked、bigger）；派生形态（derivation）改变词类或词义（teach → teacher、happy → unhappy）。"
+    },
+    {
+      "topic": "句法学 syntax",
+      "aliases": [
+        "syntax",
+        "短语结构",
+        "X-bar",
+        "依存语法",
+        "中心词"
+      ],
+      "category": "大学·语言学",
+      "detail": "句法学研究词如何组成短语与句子。传统语法分析句子成分与主谓宾；短语结构语法用重写规则（S → NP VP、NP → Det N）生成合法句子；X-bar 理论用统一的三层投射（X' 与 XP）描述短语结构，中心词（head）决定短语性质；依存语法（dependency grammar）以动词为中心建立词与词之间的依存关系。生成语法区分深层结构（底层语义关系）与表层结构（实际说出的线性顺序），如被动句与主动态共享深层论元角色但表层语序不同。"
+    },
+    {
+      "topic": "语义学 semantics",
+      "aliases": [
+        "semantics",
+        "sense",
+        "reference",
+        "上下义",
+        "涵义",
+        "指称",
+        "上下义关系",
+        "语义场"
+      ],
+      "category": "大学·语言学",
+      "detail": "语义学研究语言表达式的意义。弗雷格区分 sense（涵义，概念内容）与 reference（指称，所指对象）：「晨星」与「暮星」指称同一颗金星但涵义不同。义素分析（componential analysis）把词义拆成语义特征（man = [+HUMAN, +MALE, +ADULT]）；语义场（semantic field）与语义关系包括同义、反义（互补/极性/反向）、上下义（hyponymy：rose 是 flower 的下义词）、部分整体关系（meronymy）与一词多义（polysemy）。语义学关注脱离具体语境的字面意义，与语用学互补。"
+    },
+    {
+      "topic": "语用学 pragmatics",
+      "aliases": [
+        "pragmatics",
+        "合作原则",
+        "礼貌原则",
+        "言语行为",
+        "会话含义",
+        "语境"
+      ],
+      "category": "大学·语言学",
+      "detail": "语用学研究语境中的意义与语言使用。核心理论：①Grice 合作原则（Cooperative Principle）含质的准则（不说假话）、量的准则（信息适度）、关系准则（切题）、方式准则（清晰简洁），故意违反准则产生会话含义（conversational implicature）：「有人要咖啡吗？」答「我带了茶」隐含「没有咖啡」；②Leech 礼貌原则（得体、慷慨、赞誉、谦逊、一致、同情）解释间接言语；③Austin 与 Searle 言语行为理论（言语行为三分：locution 言内、illocution 言外、perlocution 言后；言外行为分陈述、指令、承诺、表达、宣告）；④指示语（deixis：人称/时间/空间）与预设（presupposition）。"
+    },
+    {
+      "topic": "社会语言学",
+      "aliases": [
+        "sociolinguistics",
+        "register",
+        "dialect",
+        "code-switching",
+        "语域",
+        "方言",
+        "语码转换"
+      ],
+      "category": "大学·语言学",
+      "detail": "社会语言学研究语言与社会变量（阶层、年龄、性别、地域、族群、场合）的共变。方言（dialect）是地域或社会变体，语言（language）与方言的界线常含政治因素（「一种语言有军队和海军，方言没有」）；语域（register）依场景、对象、媒介变化（正式/非正式、学术/口语）；语码转换（code-switching）是多语者在同段话语中切换语言或变体，常承担身份认同、话题转换或礼貌功能；语言态度与语言政策（双语教育、濒危语言保护）也是重要议题。"
+    },
+    {
+      "topic": "二语习得 SLA",
+      "aliases": [
+        "SLA",
+        "interlanguage",
+        "fossilization",
+        "输入假说",
+        "中介语",
+        "石化",
+        "二语习得"
+      ],
+      "category": "大学·语言学",
+      "detail": "二语习得（Second Language Acquisition）研究人如何获得母语之外的语言。核心概念：中介语（interlanguage，学习者构建的介于母语与目标语之间的动态系统）、石化（fossilization，某些错误长期固定不再改进）、母语迁移（transfer，正迁移与负迁移）、偏误分析（error analysis，区分失误 mistake 与系统偏误 error）。主要理论：Krashen 输入假说（可理解输入 i+1、情感过滤假说）、Swain 输出假说（输出促使注意到自身漏洞）、Schmidt 注意假说（noticing 是习得必要条件）、互动假说（Long，意义协商促进习得）。"
+    },
+    {
+      "topic": "历史语言学与语言演变",
+      "aliases": [
+        "historical linguistics",
+        "Great Vowel Shift",
+        "古英语",
+        "元音大推移",
+        "语法化"
+      ],
+      "category": "大学·语言学",
+      "detail": "英语史分古英语（Old English，约 450–1100，屈折语，如 Beowulf）、中古英语（Middle English，1100–1500，诺曼征服后大量法语借词、屈折简化，Chaucer）、早期现代英语（1500–1700，元音大推移 Great Vowel Shift、印刷术规范拼写，Shakespeare 与 KJV 圣经）、现代英语（1700 至今，词典编纂、全球变体）。语言演变机制包括语音演变（如格里姆定律）、类比、借词、语法化（grammaticalization，实词虚化为语法标记，如 will 从「意愿」变为将来助动词）与语义演变（扩大、缩小、转移）。"
+    },
+    {
+      "topic": "语言类型学",
+      "aliases": [
+        "linguistic typology",
+        "SVO",
+        "孤立语",
+        "黏着语",
+        "屈折语",
+        "基本语序"
+      ],
+      "category": "大学·语言学",
+      "detail": "语言类型学按结构特征对语言分类：①形态类型：孤立语/分析语（isolating，词无屈折，靠语序与虚词，如汉语、越南语）、黏着语（agglutinative，词素线性黏连且边界清晰，如日语、土耳其语）、屈折语（fusional，词缀融合多重语法意义，如拉丁语、俄语、英语残余）、多式综合语（polysynthetic）；②基本语序：SVO（英语、汉语）、SOV（日语、韩语、印地语）、VSO（爱尔兰语、阿拉伯语）等；③格、性、数、一致关系的有无。类型学揭示人类语言的共性与变异范围。"
+    },
+    {
+      "topic": "普遍语法与乔姆斯基",
+      "aliases": [
+        "Universal Grammar",
+        "LAD",
+        "Chomsky",
+        "普遍语法",
+        "语言习得机制",
+        "乔姆斯基"
+      ],
+      "category": "大学·语言学",
+      "detail": "乔姆斯基（Noam Chomsky）提出人类具备先天的语言习得机制（Language Acquisition Device, LAD）与普遍语法（Universal Grammar, UG）：一套所有人类语言共享的抽象原则与有限参数，儿童仅需少量输入即可设定参数习得母语（「刺激贫乏」argument from poverty of stimulus）。生成语法从标准理论、管约论（GB）发展到最简方案（Minimalist Program），强调语言能力（competence）与语言运用（performance）之别、递归性为语言核心。该理论影响深远，也持续受到功能主义与 usage-based 学派的批评。"
+    },
+    {
+      "topic": "语料库语言学",
+      "aliases": [
+        "corpus",
+        "语料库",
+        "搭配",
+        "索引",
+        "语义韵",
+        "索引行"
+      ],
+      "category": "大学·语言学",
+      "detail": "语料库语言学以大规模机器可读真实文本（corpus，如 COCA、BNC、Sketch Engine 语料）为研究对象，结合定量统计与定性分析。常用方法：词频与分布、搭配（collocation，用 MI 值、t 值等衡量共现强度）、类联接（colligation，词与语法范畴的共现）、语义韵（semantic prosody，如 cause 常与负面结果词共现）、索引行（concordance/KWIC）观察真实用法。语料库能验证「教材说法」是否合乎真实使用，是词汇搭配、语体差异与翻译研究的重要工具。"
+    },
+    {
+      "topic": "英国文学分期",
+      "aliases": [
+        "Old English",
+        "Middle English",
+        "Renaissance",
+        "Victorian",
+        "Modernist",
+        "英国文学史",
+        "古英语文学",
+        "中古英语"
+      ],
+      "category": "大学·英美文学",
+      "detail": "英国文学通常分七期：古英语（450–1100，Beowulf）、中古英语（1100–1500，Chaucer《坎特伯雷故事集》、Sir Gawain）、文艺复兴（1500–1660，Shakespeare、Spenser、Donne、Marlowe，人文主义）、新古典主义/启蒙（1660–1798，Pope、Swift、Johnson、Defoe、Richardson，理性与讽刺）、浪漫主义（1798–1832，Wordsworth、Coleridge、Byron、Shelley、Keats，重情感与自然）、维多利亚（1832–1900，Dickens、Thackeray、Brontë 姐妹、Hardy、Tennyson，现实主义与社会批判）、现代主义与后现代（1900 至今，Joyce、Woolf、Eliot、Lawrence、Orwell、Lessing）。"
+    },
+    {
+      "topic": "文艺复兴与莎士比亚",
+      "aliases": [
+        "Shakespeare",
+        "Renaissance",
+        "人文主义",
+        "十四行诗",
+        "莎士比亚",
+        "哈姆雷特"
+      ],
+      "category": "大学·语言学",
+      "detail": "文艺复兴以人文主义为核心，重新发现古典文化、肯定人的价值与世俗生活。莎士比亚（William Shakespeare，1564–1616）是集大成者：四大悲剧 Hamlet、Othello、King Lear、Macbeth；传奇剧 The Tempest；喜剧 The Merchant of Venice、A Midsummer Night's Dream、Twelfth Night；历史剧 Henry IV、Richard III；154 首十四行诗（Shakespearean sonnet：ABAB CDCD EFEF GG，三节展开 + 对句收束）。其语言融汇书面与口语，创造大量常用词与习语（break the ice、all that glitters is not gold）。"
+    },
+    {
+      "topic": "英国浪漫主义",
+      "aliases": [
+        "Romanticism",
+        "Wordsworth",
+        "Coleridge",
+        "Keats",
+        "浪漫主义",
+        "华兹华斯",
+        "济慈",
+        "雪莱"
+      ],
+      "category": "大学·英美文学",
+      "detail": "英国浪漫主义兴起于工业革命与法国大革命之后，反对新古典主义的理性束缚，强调情感、想象、个体自由与回归自然。代表：华兹华斯（William Wordsworth，与 Coleridge 合著《抒情歌谣集》，主张「强烈情感的自然流露」，名作 I Wandered Lonely as a Cloud、Tintern Abbey）、柯勒律治（The Rime of the Ancient Mariner、Kubla Khan）、拜伦（Byron，拜伦式英雄）、雪莱（Shelley，Ode to the West Wind、Prometheus Unbound）、济慈（Keats，Ode to a Nightingale、To Autumn，「美即真，真即美」）。"
+    },
+    {
+      "topic": "维多利亚文学与现代主义",
+      "aliases": [
+        "Dickens",
+        "Hardy",
+        "Joyce",
+        "Woolf",
+        "意识流",
+        "现代主义",
+        "狄更斯",
+        "伍尔夫"
+      ],
+      "category": "大学·英美文学",
+      "detail": "维多利亚文学以现实主义小说为主，直面工业化、阶级矛盾与道德议题：狄更斯（Oliver Twist、Great Expectations、David Copperfield）、萨克雷（Vanity Fair）、勃朗特姐妹（Jane Eyre、Wuthering Heights）、哈代（Tess of the d'Urbervilles、The Mayor of Casterbridge，宿命论色彩）、乔治·艾略特（Middlemarch）。现代主义回应一战后的价值崩塌，转向内心与形式实验：乔伊斯（Ulysses、Dubliners）、伍尔夫（Mrs Dalloway、To the Lighthouse，意识流）、艾略特（The Waste Land）、劳伦斯（Sons and Lovers、Lady Chatterley's Lover）。"
+    },
+    {
+      "topic": "美国文学：超验主义到现代主义",
+      "aliases": [
+        "Emerson",
+        "Whitman",
+        "Dickinson",
+        "Hemingway",
+        "Fitzgerald",
+        "超验主义",
+        "爱默生",
+        "惠特曼",
+        "海明威"
+      ],
+      "category": "大学·英美文学",
+      "detail": "美国文学脉络：清教文学（Anne Bradstreet、Jonathan Edwards）→ 超验主义（Emerson「自助」、Thoreau《瓦尔登湖》，强调直觉与自然）→ 浪漫主义（Whitman《草叶集》自由诗、Dickinson 精确凝练的短诗）→ 现实主义与自然主义（Mark Twain、Henry James、Jack London、Dreiser）→ 现代主义与「迷惘的一代」（Hemingway 冰山理论、Fitzgerald《了不起的盖茨比》、Faulkner 约克纳帕塔法世系、Pound 意象派）。主题常围绕「美国梦」、个体自由、边疆与身份。"
+    },
+    {
+      "topic": "战后美国文学与少数族裔",
+      "aliases": [
+        "Toni Morrison",
+        "Beat Generation",
+        "后现代",
+        "托妮·莫里森",
+        "垮掉的一代",
+        "后现代主义"
+      ],
+      "category": "大学·英美文学",
+      "detail": "二战后美国文学更趋多元：垮掉的一代（Beat Generation，Kerouac《在路上》、Ginsberg《嚎叫》，反叛 mainstream 与消费文化）、黑色幽默（Heller《第二十二条军规》、Vonnegut）、后现代主义（Pynchon、Barthelme，元小说、拼贴、不确定性）、非裔美国文学（Toni Morrison《宠儿》《所罗门之歌》、Alice Walker《紫色》、Ralph Ellison《看不见的人》）、女性文学与亚裔/拉美裔文学（Amy Tan、Sandra Cisneros）。关注种族、性别、移民与文化身份，是当代文学研究重点。"
+    },
+    {
+      "topic": "文学术语与批评视角",
+      "aliases": [
+        "plot",
+        "theme",
+        "irony",
+        "foreshadowing",
+        "stream of consciousness",
+        "伏笔",
+        "象征",
+        "反讽",
+        "意识流"
+      ],
+      "category": "大学·英美文学",
+      "detail": "核心术语：plot（情节，起承转合与冲突）、character（人物，round/flat、dynamic/static）、setting（背景）、theme（主题）、point of view（视角：第一人称、第三人称全知/有限、不可靠叙述者）、tone（语调）、mood（氛围）、symbolism（象征）、irony（反语/戏剧反讽/ situational irony）、foreshadowing（伏笔）、flashback（倒叙）、allegory（寓言）、stream of consciousness（意识流）、motif（母题）。批评视角包括形式主义/新批评、马克思主义批评、女性主义批评、后殖民批评、精神分析批评与读者反应理论。"
+    },
+    {
+      "topic": "诗歌要素与格律",
+      "aliases": [
+        "meter",
+        "rhyme",
+        "sonnet",
+        "free verse",
+        "imagism",
+        "十四行诗",
+        "格律",
+        "自由诗",
+        "意象派"
+      ],
+      "category": "大学·英美文学",
+      "detail": "诗歌要素：meter（格律，以音步 foot 为单位，如 iamb 抑扬格、trochee 扬抑格、anapest 抑抑扬格；五步抑扬格 iambic pentameter 是英诗主干）、rhyme（韵式，如 ABAB、AABB、一段体）、stanza（诗节）、enjambment（跨行连续）、caesura（句中停顿）、line break（断行）。诗体：sonnet（十四行诗，莎士比亚体与彼特拉克体）、blank verse（无韵五步抑扬格，Milton、Wordsworth）、free verse（自由诗，Walt Whitman 开创）、haiku、ode（颂歌）、elegy（挽歌）。意象派（Imagism，Pound、H.D.）主张凝练意象、去掉冗余修饰。"
+    },
+    {
+      "topic": "中国翻译传统",
+      "aliases": [
+        "严复",
+        "信达雅",
+        "傅雷",
+        "钱钟书",
+        "化境"
+      ],
+      "category": "大学·翻译与文化",
+      "detail": "中国译论脉络：佛经翻译（东汉至唐，玄奘「五不翻」、支谦「不加文饰」）→ 严复《天演论·译例言》提出「译事三难：信、达、雅」，影响逾百年 → 鲁迅主张「硬译」与「异化」，保留句法与异质以催生新白话 → 林语堂「忠实、通顺、美」→ 傅雷提出「神似」，重精神气韵而非字比句次 → 钱钟书「化境」，理想译作如原作脱胎换骨而不露翻译痕迹 → 许渊冲「三美论」（意美、音美、形美，尤重诗词英译）。当代译学兼顾传统译论与西方理论，强调目的语读者与翻译目的。"
+    },
+    {
+      "topic": "西方翻译理论",
+      "aliases": [
+        "Nida",
+        "Skopos",
+        "Venuti",
+        "功能对等",
+        "目的论",
+        "归化异化",
+        "奈达"
+      ],
+      "category": "大学·翻译与文化",
+      "detail": "西方译论要脉：Cicero 区分「逐字译」与「意译」；Jerome 提出「不是词对词，而是意义对意义」；Nida 提出形式对等（formal equivalence）与动态/功能对等（dynamic/functional equivalence），追求读者反应相近；Catford 翻译转换理论（层次转换与范畴转换）；House 用功能与语域参数评估译本；Reiss 文本类型学（信息型、表达型、呼唤型）；Vermeer 目的论（Skopos theory，翻译目的决定策略，忠实于原文从属于功能适当）；Venuti 归化（domestication）与异化（foreignization）并指出归化掩盖文化差异的意识形态问题；Bassnett 与 Lefevere 的文化转向与「改写」论。"
+    },
+    {
+      "topic": "英汉语言差异",
+      "aliases": [
+        "形合",
+        "意合",
+        "话题突出",
+        "主语突出",
+        "形合与意合"
+      ],
+      "category": "大学·翻译与文化",
+      "detail": "英汉核心差异：①形合（hypotaxis）vs 意合（parataxis）：英语依赖连词、关系词、介词与形态标记显性连接，汉语句子靠语义与语序意会，连接词常隐含；②树状 vs 竹状：英语以主句为核心层层嵌套从句，汉语按时间/逻辑顺序铺排流水句；③主语突出（subject-prominent）vs 话题突出（topic-prominent）：英语几乎每句须有主语且主谓一致，汉语可无主句并以话题起句（「这本书我看过」）；④静态 vs 动态：英语多用名词、介词、形容词，汉语多用动词；⑤物称 vs 人称：英语常用抽象名词与被动，汉语倾向人称主语与主动。这些差异是翻译转换与中式英语的根源。"
+    },
+    {
+      "topic": "Hall 高低语境文化",
+      "aliases": [
+        "Hall",
+        "high-context",
+        "low-context",
+        "跨文化",
+        "高低语境",
+        "高语境",
+        "低语境",
+        "霍尔"
+      ],
+      "category": "大学·翻译与文化",
+      "detail": "爱德华·霍尔（Edward T. Hall）按信息对语境的依赖程度划分文化：高语境文化（high-context，如中国、日本、韩国、中东、拉美）中，大量信息存于物理语境、社会关系与内隐共享知识，沟通含蓄、重「言外之意」与面子，关系先于任务；低语境文化（low-context，如美国、德国、北欧）中，信息主要靠明确编码的语言文字传达，沟通直接、重清晰与契约，任务先于关系。跨文化冲突常源于「直说」被高语境视为失礼、「委婉」被低语境视为含糊。Hall 还提出时间观（单时制/多时制）与空间观（领地性、 proxemics）。"
+    },
+    {
+      "topic": "Hofstede 文化维度",
+      "aliases": [
+        "Hofstede",
+        "权力距离",
+        "个人主义",
+        "文化维度"
+      ],
+      "category": "大学·翻译与文化",
+      "detail": "吉尔特·霍夫斯泰德（Geert Hofstede）基于 IBM 跨文化调查提出文化维度（初为四维，后扩至六维）：①权力距离（Power Distance，对等级不平等的接受度）；②个人主义 vs 集体主义（Individualism vs Collectivism）；③不确定性规避（Uncertainty Avoidance，对模糊与风险的容忍度）；④男性化 vs 女性化（Masculinity vs Femininity，竞争成就 vs 关系关怀）；⑤长期取向 vs 短期取向（Long- vs Short-Term Orientation）；⑥放纵 vs 克制（Indulgence vs Restraint）。该模型是跨文化交际、国际商务与翻译研究常用框架，但须注意其国家平均化与时代变迁的局限，避免刻板印象。"
+    },
+    {
+      "topic": "面子理论与礼貌策略",
+      "aliases": [
+        "Brown and Levinson",
+        "FTA",
+        "面子",
+        "礼貌策略",
+        "面子理论",
+        "面子威胁行为"
+      ],
+      "category": "大学·翻译与文化",
+      "detail": "Brown 与 Levinson 的礼貌理论以「面子」（face，公众自我形象）为核心，分积极面子（希望被认可、接纳）与消极面子（希望不受打扰、自由不受限）。许多言语行为本质上是面子威胁行为（Face-Threatening Act, FTA），如请求、命令、批评、拒绝。礼貌策略包括：直接不礼貌、积极礼貌（套近乎、赞美、使用内群体称呼）、消极礼貌（ hedging、间接、道歉、给对方选择权）、间接委婉、避免提及。文化对面子权重与策略偏好影响显著，是语用学与跨文化研究的核心理论。"
+    },
+    {
+      "topic": "后殖民与东方主义",
+      "aliases": [
+        "Orientalism",
+        "Said",
+        "后殖民",
+        "文化身份",
+        "东方主义",
+        "萨义德"
+      ],
+      "category": "大学·翻译与文化",
+      "detail": "爱德华·萨义德（Edward Said）在《东方主义》（Orientalism, 1978）中借福柯的话语理论指出：西方近代通过学术、文学与殖民权力建构了一个被凝视、被本质化、被表征为「落后/神秘/感性」的「东方」，以此服务于殖民话语，而非客观描述。后殖民研究进一步讨论文化身份的混合性（hybridity，Homi Bhabha）、模拟（mimicry）、他者（the Other）与话语权力（Spivak「贱民能否说话？」）。在翻译研究中，该视角关注翻译与殖民权力、文化再现及弱势文化声音的关系。"
+    },
+    {
+      "topic": "应用翻译类型",
+      "aliases": [
+        "公示语",
+        "商务翻译",
+        "科技翻译",
+        "法律翻译",
+        "公示语翻译"
+      ],
+      "category": "大学·翻译与文化",
+      "detail": "应用翻译按文本功能与规范分型：①公示语（public signs）：简洁、醒目、惯用，如「严禁吸烟 No Smoking」「请勿触摸 Do Not Touch」，不能逐字硬译；②商务翻译（ contract、广告、报告）：术语准确、格式规范、语气正式，注意免责与法律措辞；③科技翻译：术语标准化（ISO/国标）、客观精确、被动与名词化常见，避免歧义；④法律翻译：定义严密、模态动词区分 shall（义务）/may（许可）/must（强制）、避免一词多义；⑤影视字幕翻译：受时长与空间约束，采用缩略、意译与文化调适。Skopos 目的论对应用翻译指导性最强。"
+    },
+    {
+      "topic": "CET-4 与 CET-6",
+      "aliases": [
+        "四级",
+        "六级",
+        "题型",
+        "备考"
+      ],
+      "category": "大学·考试专项",
+      "detail": "大学英语四级（CET-4）与六级（CET-6）均含写作、听力、阅读、翻译四部分，总分 710，425 分通常视为通过线。四级词汇约 4500、六级约 6000，听力语速与题材复杂度递增，阅读篇幅更长、同义替换更隐蔽，翻译为汉译英段落（中国文化、经济、社会话题常见）。备考重点：听力坚持精听与听写、阅读限时训练并积累同义替换、翻译准备高频文化词汇与句式（定语从句、被动、with 结构）、写作打磨三段式与高级句式的准确使用。"
+    },
+    {
+      "topic": "考研英语（一/二）",
+      "aliases": [
+        "考研英语",
+        "英语一",
+        "英语二",
+        "区别"
+      ],
+      "category": "大学·考试专项",
+      "detail": "考研英语一与英语二均为 100 分：英一含完形（10）、阅读四篇（40）、新题型（10）、英译汉长句（10）、大小作文（30）；英二含完形（10）、阅读四篇（40）、新题型（10）、英译汉段落（15）、大小作文（25）。差异：英一文章多取自外刊人文社科、长难句更复杂、翻译为 5 个划线长句；英二题材偏经管科普、难度略低、翻译为一段约 150 词。两者核心都是「词汇 + 长难句 + 逻辑阅读 + 输出」，真题优先于模拟题，需反复精读并总结命题逻辑。"
+    },
+    {
+      "topic": "考研新题型",
+      "aliases": [
+        "七选五",
+        "排序",
+        "小标题",
+        "新题型"
+      ],
+      "category": "大学·考试专项",
+      "detail": "考研新题型（10 分）三种：①七选五（补全 5 空，考段落与句间衔接：主题一致、指代、逻辑词、词汇复现）；②排序（给 5 段排序，抓首尾句、代词与连接词、时间线与逻辑顺序，先定首段与尾段）；③小标题（为段落选标题，抓段落主题句与高频词，标题须覆盖全段而非局部）。共同解题原则：先找确定性最强的锚点（专有名词、指代链、强逻辑词），再从选项特征（如 it/this/therefore/also）反推前后位置，最后通读验证连贯。"
+    },
+    {
+      "topic": "考研翻译评分要点",
+      "aliases": [
+        "英译汉",
+        "考研翻译",
+        "评分"
+      ],
+      "category": "大学·考试专项",
+      "detail": "考研英一翻译把 5 个划线长句（每句约 30 词）译成汉语，每句 2 分，按「踩点给分」：先拆出 2–4 个语义单元，每个单元准确译出得分，整体通顺再加分。要点：①先找主干再译修饰成分，按汉语语序重组；②一词多义按语境定（如 subject 主题/学科/臣民/使服从）；③代词须还原所指，不能照搬 it/they；④被动语态按汉语习惯转主动或无主句；⑤专有名词、术语与固定搭配要准确；⑥切忌漏译或自添内容，实在难译也把能识别的语义单元译出，不要空题。"
+    },
+    {
+      "topic": "雅思写作 Task 1 与 Task 2",
+      "aliases": [
+        "IELTS",
+        "Task 1",
+        "Task 2",
+        "雅思写作"
+      ],
+      "category": "大学·考试专项",
+      "detail": "雅思学术类写作 60 分钟：Task 1（20 分钟，至少 150 词）描述图表（柱状、折线、饼图、表格、流程图、地图），要求概述主要趋势与关键数据（overview），不必逐一罗列，善用比较、倍数与趋势动词（rise、plateau、fluctuate、outweigh）；Task 2（40 分钟，至少 250 词）就观点/讨论/利弊/双问题写议论文，须明确立场、分点论证、举例支持并回应反方。评分四维：任务回应（TR）、连贯衔接（CC）、词汇资源（LR）、语法多样准确（GRA）。"
+    },
+    {
+      "topic": "托福与专四专八",
+      "aliases": [
+        "TOEFL",
+        "TEM-4",
+        "TEM-8",
+        "专四专八"
+      ],
+      "category": "大学·考试专项",
+      "detail": "托福（TOEFL iBT）四科：Reading、Listening、Speaking、Writing（含综合写作：先读短文、听讲座再写两者关系，考信息整合与转述）；口语与写作重「准确复述 + 逻辑组织」。英语专业四级（TEM-4）考听写、听力、阅读、语言知识（语法词汇）、完形、写作与便条；专八（TEM-8）增考翻译（英汉互译）、人文知识与改错，难度与词汇量（约 13000）显著更高，并强调语言学、文学与跨文化素养。备考应依目标考试分别训练题型，而非泛泛学英语。"
+    },
+    {
+      "topic": "字母顺序与查词典",
+      "aliases": [
+        "字母表顺序",
+        "词典检索",
+        "abc顺序"
+      ],
+      "category": "小学·字母语音",
+      "detail": "英语词典按字母 A→Z 顺序编排，查词时先找首字母所在的大区，再逐位比较第二个、第三个字母。例如 apple 在 bed 之前，因为 a 排在 b 前；cat 与 cap 比较前两位相同，再看第三位 t 与 p，p 在 t 前，所以 cap 在前。熟记 26 字母顺序是自查单词拼写、按字母表排序和快速查词的基础，建议能正向、反向流利背出。"
+    },
+    {
+      "topic": "常见不规则动词过去式归类",
+      "aliases": [
+        "不规则过去式",
+        "go-went",
+        "不规则变化"
+      ],
+      "category": "小学·词汇",
+      "detail": "小学阶段高频不规则动词可按规律分组记忆：①元音变化型：come→came、run→ran、sing→sang、sit→sat、drink→drank、swim→swam、begin→began；②词尾变化型：go→went、do→did、have→had、see→saw、eat→ate、give→gave、take→took、make→made、buy→bought、bring→brought、think→thought、teach→taught、catch→caught、say→said、tell→told；③不变型：read→read（读音变 /red/）、put→put、cut→cut、let→let、hit→hit。分组比死背整表高效。"
+    },
+    {
+      "topic": "英语跟读与晨读习惯",
+      "aliases": [
+        "晨读",
+        "跟读",
+        "语感培养"
+      ],
+      "category": "小学·题型方法",
+      "detail": "每天 10–15 分钟跟读标准音频，比一次性长时间突击更有效：先听一句并标出停顿与重音，再暂停模仿语音语调，最后连读两遍并对照录音找差异。晨读适合朗读已学课文与单词表，把「看—听—读—说」结合起来，既巩固拼写又培养语感。朗读时声音响亮、不吞音、不拖腔，逐步做到见词能读、脱口而出。"
+    },
+    {
+      "topic": "不规则动词过去式与过去分词分类",
+      "aliases": [
+        "不规则动词表",
+        "三态",
+        "过去分词"
+      ],
+      "category": "初中·词法",
+      "detail": "初中需掌握约 100 个不规则动词的「原形—过去式—过去分词」三态，按变化类型记更牢：①三态同形：put/put/put、cut/cut/cut、read/read/read、let/let/let、cost/cost/cost；②过去式与过去分词同形：have/had/had、buy/bought/bought、bring/brought/brought、think/thought/thought、teach/taught/taught、catch/caught/caught、say/said/said、make/made/made、sit/sat/sat、get/got/got；③三者不同：go/went/gone、do/did/done、see/saw/seen、eat/ate/eaten、take/took/taken、give/gave/given、write/wrote/written、run/ran/run、swim/swam/swum、sing/sang/sung、begin/began/begun、drink/drank/drunk、know/knew/known、grow/grew/grown、wear/wore/worn、speak/spoke/spoken、break/broke/broken、choose/chose/chosen、forget/forgot/forgotten、wake/woke/woken。现在完成时与被动语态都依赖过去分词，务必准确。"
+    },
+    {
+      "topic": "中考书面表达常用句型",
+      "aliases": [
+        "作文句型",
+        "提建议",
+        "表达观点"
+      ],
+      "category": "初中·题型方法",
+      "detail": "中考作文高频实用句型：开头 In my opinion, ... / I think ... is important for us.；提建议 You'd better (not) do... / Why not do...? / What about doing...? / It's a good idea to do... / We should...；表达原因 because... / so that... / It's important for sb to do sth；列举 First,... Second,... What's more,... Finally,...；结尾 All in all, we should... / I hope everyone can... / Let's take action now.。句型要配合具体要点，避免脱离题目硬套模板。"
+    },
+    {
+      "topic": "英语错题归因与提升",
+      "aliases": [
+        "错题归因",
+        "查漏补缺",
+        "复习"
+      ],
+      "category": "初中·题型方法",
+      "detail": "把错题按原因分五类：①词汇拼写与词形（名词复数、三单、过去式）；②语法规则（时态、从句语序、非谓语、介词搭配）；③语篇理解（定位错误、推理过度、词义误解）；④固定搭配与惯用法；⑤审题与粗心（漏看 not、单复数、要求词数）。每类每周统计频次，优先攻克最高频的一类；错题重做时盖住答案独立作答，连续两次做对才算真正掌握。"
+    },
+    {
+      "topic": "语法体系总览与易错清单",
+      "aliases": [
+        "语法总览",
+        "易错点",
+        "体系"
+      ],
+      "category": "高中·语法",
+      "detail": "高中语法可归为三大板块：①词法（冠词、名词、代词、数词、形容词副词、介词连词、动词时态语态与情态）；②句法（五大基本句型、三大从句、非谓语、虚拟语气、倒装强调省略）；③语篇（主谓一致、衔接连贯、时态呼应、平行结构）。高频易错点集中在：非谓语逻辑主语、宾语从句陈述语序、虚拟语气时间错位、定语从句与同位语从句混淆、主谓一致就近/就远、because 与 so 同句、there be 与 have 混用。建立「语法错因清单」比泛刷语法题更有效。"
+    },
+    {
+      "topic": "英语口语与情景表达",
+      "aliases": [
+        "口语",
+        "情景问答",
+        "朗读"
+      ],
+      "category": "高中·题型写作",
+      "detail": "高考口语或日常交流常用功能句：问候与寒暄 How's it going? / Long time no see.；观点表达 As far as I'm concerned, ... / From my perspective, ...；礼貌打断 Excuse me, may I add something?；请求澄清 Could you explain that a bit more?；委婉反对 I see your point, but...；总结 In a nutshell, ...。口语重在「互动与可理解」，不必追求复杂长句，但要注意语调、语速、眼神与回应，避免沉默或只答单词。"
+    },
+    {
+      "topic": "英语学习规划与阶段目标",
+      "aliases": [
+        "学习规划",
+        "高一高二高三",
+        "备考"
+      ],
+      "category": "高中·文化阅读",
+      "detail": "高中英语分阶段推进：高一重在夯实 1600→2500 核心词、五大句型与基础从句，养成朗读与听写习惯；高二攻克 3500 词、非谓语、虚拟语气、倒装与三大从句，开始限时阅读与语篇写作训练；高三以真题为核心，按题型专项突破（语法填空、七选五、完形、阅读、应用文与读后续写），建立错题与同义替换积累本。词汇复习贯穿全程，按「当天—次日—一周—一月」间隔重复，比临考突击更稳。"
+    },
+    {
+      "topic": "预设与蕴涵",
+      "aliases": [
+        "presupposition",
+        "entailment",
+        "预设",
+        "蕴涵",
+        "语义预设"
+      ],
+      "category": "大学·语言学",
+      "detail": "预设（presupposition）是说话者视为双方已知、句子成立所依赖的背景假设，否定句子后通常仍保留：\"Tom regrets buying the car.\" 预设「Tom 买了车」，否定后 \"Tom doesn't regret buying the car.\" 仍预设买了车。蕴涵（entailment）是句子为真则另一句必为真的逻辑关系：\"She bought a rose.\" 蕴涵「她买了花」，但否定后蕴涵消失。二者都是语义学与语用学的重要概念，预设还常触发「语义谓词」（regret、stop、manage、again）与焦点结构。"
+    },
+    {
+      "topic": "言语行为理论三分",
+      "aliases": [
+        "speech act",
+        "locution",
+        "illocution",
+        "perlocution",
+        "言内行为",
+        "言外行为",
+        "言后行为",
+        "言语行为"
+      ],
+      "category": "大学·语言学",
+      "detail": "Austin 提出言语行为三分：①言内行为（locutionary act）：发出有意义的词句本身；②言外行为（illocutionary act）：说话所实施的意图，如承诺、命令、道歉、宣告；③言后行为（perlocutionary act）：话语对听者产生的实际效果，如说服、吓到、安慰。Searle 进一步把言外行为分为断言/陈述（assertives）、指令（directives）、承诺（commissives）、表达（expressives）、宣告（declarations）五类。区分「说了什么」与「用这句话做了什么」是语用学入门关键。"
+    },
+    {
+      "topic": "语义场与语义特征",
+      "aliases": [
+        "semantic field",
+        "componential analysis",
+        "语义场",
+        "义素分析",
+        "语义特征"
+      ],
+      "category": "大学·语言学",
+      "detail": "语义场（semantic field）指共享某一语义域的一组词，如颜色场（red/orange/yellow...）、亲属场（father/mother/uncle...），场内成员彼此制约意义。义素分析（componential analysis）用二元语义特征刻画词义，如 man = [+HUMAN, +MALE, +ADULT]、boy = [+HUMAN, +MALE, -ADULT]、woman = [+HUMAN, -MALE, +ADULT]。这一方法能精确解释同义、反义与上下义关系，也用于机器翻译的词义消歧与词汇语义研究。"
+    },
+    {
+      "topic": "翻译单位与对等层次",
+      "aliases": [
+        "translation unit",
+        "对等层次",
+        "语篇",
+        "翻译单位",
+        "功能对等",
+        "形式对等"
+      ],
+      "category": "大学·翻译与文化",
+      "detail": "翻译单位可设在音素、词素、词、短语、句子、段落或语篇层级；现代译学多主张以「语篇」或「语义单位/信息单元」为基本单位，避免逐词对译造成的生硬。对等层次包括形式对等（结构、词类、字面对应）与功能/动态对等（交际效果相近），并可分语音、词汇、句法、语篇、语用五层考察。决定翻译单位的依据是文本类型与翻译目的：法律条文常须句级精确对应，广告与公示语则允许语篇级功能改写。"
+    },
+    {
+      "topic": "世界英语与英语变体",
+      "aliases": [
+        "World Englishes",
+        "全球英语",
+        "变体",
+        "世界英语",
+        "英语变体",
+        "内圈外圈"
+      ],
+      "category": "大学·翻译与文化",
+      "detail": "Kachru 用「同心圈」描述英语全球分布：内圈（inner circle，英、美、澳等母语国家）、外圈（outer circle，印度、新加坡、尼日利亚等将英语作为官方或第二语言的国家）、扩展圈（expanding circle，中国、日本、德国等作为外语学习）。外圈与扩展圈发展出本土化变体（如 Indian English、Singapore English），在语音、词汇、句法与语用上有系统特征，不应一概视为「错误」。世界英语研究关注语言身份、可逆性与英语作为通用语（ELF）的交际策略。"
+    },
+    {
+      "topic": "翻译技术与语料库辅助翻译",
+      "aliases": [
+        "CAT",
+        "TM",
+        "翻译记忆",
+        "机器翻译"
+      ],
+      "category": "大学·翻译与文化",
+      "detail": "现代翻译实践依赖 CAT（Computer-Assisted Translation）工具：翻译记忆库（TM）复用已译句段并保持一致，术语库（TB）确保专业术语统一，对齐工具（alignment）从双语语料中提取句对，质量检查（QA）自动排查数字、术语与标点遗漏。神经机器翻译（NMT）在信息型文本中效率高，但文学、法律与营销文本仍需译者做译后编辑（MTPE）与创意改写。译者能力已从「双语转换」扩展为「语言 + 技术 + 领域知识 + 项目管理」。"
+    },
+    {
+      "topic": "英语专业四级与八级人文知识",
+      "aliases": [
+        "TEM-4",
+        "TEM-8",
+        "人文知识",
+        "英美概况"
+      ],
+      "category": "大学·考试专项",
+      "detail": "英语专业四、八级的人文知识部分涵盖：英美国家概况（地理、政治体制、历史、节日、教育）、英美文学史（各时期代表作家作品与流派）、语言学基本概念（语音、音系、形态、句法、语义、语用、二语习得）以及跨文化常识。复习要按「时期—作家—代表作—流派特征」建立时间轴与对照表，并区分英国与美国文学，避免把 Dwight 与 Dickens、Emerson 与 Eliot 混为一谈。"
+    }
+  ]
+}

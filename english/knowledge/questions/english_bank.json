@@ -1,0 +1,4370 @@
+{
+  "meta": {
+    "title": "英语智能体题库",
+    "description": "精确命中题库：题型|题干|选项|答案|解析。同义题干见 aliases。覆盖小学至大学全学段。",
+    "version": 1,
+    "count": 332
+  },
+  "questions": [
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "下列哪个字母是元音字母？",
+      "aliases": [],
+      "options": [
+        "B",
+        "C",
+        "D",
+        "G"
+      ],
+      "answer": "A",
+      "explanation": "英语的元音字母只有 A、E、I、O、U 五个，其余 21 个为辅音字母（Y 为半元音）。选项中只有 B 属于元音字母，C、D、G 都是辅音字母，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "单词 cake 中字母 a 的读音属于哪一类音节？",
+      "aliases": [],
+      "options": [
+        "开音节",
+        "闭音节",
+        "重读闭音节",
+        "非重读音节"
+      ],
+      "answer": "A",
+      "explanation": "cake 的结构是「元音字母 a + 辅音 k + 不发音的 e」，属于相对开音节。开音节中的元音字母读字母本身音，所以 a 读 /eɪ/，整个词读 /keɪk/，与闭音节 cat 中的短音 /æ/ 形成对比，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "下列单词中，字母组合 oo 读短音 /ʊ/ 的是？",
+      "aliases": [
+        "下列单词中字母组合oo读短音ʊ"
+      ],
+      "options": [
+        "food",
+        "moon",
+        "book",
+        "school"
+      ],
+      "answer": "C",
+      "explanation": "oo 组合常见两读：food、moon、school 读长音 /uː/；book、look、good、foot 读短音 /ʊ/。四个选项中只有 book 读 /bʊk/，其余均读 /uː/，故选 C。可用「看书做饭好，oo 读短音」帮助记忆。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "下列单词中 th 发清辅音 /θ/ 的是？",
+      "aliases": [
+        "下列单词中th发清辅音θ"
+      ],
+      "options": [
+        "this",
+        "that",
+        "three",
+        "father"
+      ],
+      "answer": "C",
+      "explanation": "th 有清浊两读：this、that、father 中的 th 声带振动，读浊辅音 /ð/；three、think、thank、mouth 中的 th 声带不振动，读清辅音 /θ/。故选 C。可摸喉咙感受声带是否振动来区分。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "英语共有多少个国际音标（常用 48 音标体系）？",
+      "aliases": [
+        "英语共有个国际音标常用48音标体系"
+      ],
+      "options": [
+        "26",
+        "40",
+        "48",
+        "52"
+      ],
+      "answer": "C",
+      "explanation": "英语常用的国际音标体系共有 48 个音标，其中元音音素 20 个、辅音音素 28 个。26 是字母个数，不是音标个数。音素是语音的最小单位，音标是记录音素的符号，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "下列哪个单词的重音在第二个音节？",
+      "aliases": [],
+      "options": [
+        "apple",
+        "window",
+        "banana",
+        "table"
+      ],
+      "answer": "C",
+      "explanation": "apple、window、table 都是双音节名词，重音在首音节；banana 分为 ba-na-na 三个音节，重音在第二个音节 /bəˈnɑːnə/。双音节名词重音多在首音节，但三音节词需逐个记忆，故选 C。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "以不发音的字母 e 结尾的开音节中，前面的元音字母通常读字母本身音。",
+      "aliases": [],
+      "options": [],
+      "answer": "对",
+      "explanation": "正确。相对开音节的结构是「元音字母 + 辅音字母 + 不发音的 e」，如 cake、name、bike、home、use，其中元音字母读长音即字母本身音：a /eɪ/、i /aɪ/、o /əʊ/。与 cat、big、dog 等闭音节读短音形成鲜明对比。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "字母 Y 在英语中永远只作辅音字母。",
+      "aliases": [],
+      "options": [],
+      "answer": "错",
+      "explanation": "错误。Y 是半元音，既可作辅音（yes、yellow、you，读 /j/），也可作元音（happy、my、fly、gym）。在词尾且前面是辅音时，Y 常充当元音，如 my 中 y 读 /aɪ/，happy 中 y 读 /ɪ/。所以说「永远只作辅音」不正确。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "下列哪个单词中 sh 的读音与 ship 相同？",
+      "aliases": [],
+      "options": [
+        "chair",
+        "watch",
+        "chip",
+        "fish"
+      ],
+      "answer": "D",
+      "explanation": "ship 中的 sh 读摩擦音 /ʃ/。fish 中的 sh 也读 /ʃ/；chair、watch、chip 中的 ch 读破擦音 /tʃ/。区分 sh /ʃ/ 与 ch /tʃ/ 是小学语音的高频考点，故选 D。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "「I」这个单词在英语句子中应该怎样写？",
+      "aliases": [
+        "i这个单词在英语句子中应该写"
+      ],
+      "options": [
+        "小写i",
+        "永远大写I",
+        "句首才大写",
+        "看情况"
+      ],
+      "answer": "B",
+      "explanation": "人称代词 I（我）在英语中无论出现在句子的什么位置都必须大写，这是英语独有的书写规则，目的是让这个最短的词在句子中清晰可辨，如 Tom and I are friends. 句首的 i 也要大写，但 I 在句中同样大写，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "「二十七」的英文写法是？",
+      "aliases": [
+        "二十七的英文写法"
+      ],
+      "options": [
+        "twenty-seven",
+        "twenty seven",
+        "two-seven",
+        "thirty-seven"
+      ],
+      "answer": "A",
+      "explanation": "21-99 的基数词由「整十 + 连字符 + 个位」构成，27 是 twenty-seven，中间必须有连字符。two-seven 是逐个读数字，用于报号码而非数值；thirty-seven 是 37。故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "下列哪个词表示的不是颜色？",
+      "aliases": [],
+      "options": [
+        "purple",
+        "brown",
+        "pencil",
+        "grey"
+      ],
+      "answer": "C",
+      "explanation": "purple 紫、brown 棕、grey/gray 灰都是颜色词；pencil 是文具「铅笔」，属于学校用品类词汇。按主题分类记忆词汇能避免混淆，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "My father's brother is my ____.",
+      "aliases": [],
+      "options": [
+        "uncle",
+        "aunt",
+        "cousin",
+        "grandfather"
+      ],
+      "answer": "A",
+      "explanation": "父亲的兄弟是叔叔/伯伯，英语统称 uncle；aunt 是姑姑、阿姨等女性长辈；cousin 是堂（表）兄弟姐妹；grandfather 是爷爷或外公。英语亲属称谓不如汉语细致，uncle 同时涵盖叔叔、伯伯、舅舅、姑父、姨父，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "There are three ____ on the desk.",
+      "aliases": [],
+      "options": [
+        "book",
+        "books",
+        "a book",
+        "bookes"
+      ],
+      "answer": "B",
+      "explanation": "three 后接可数名词复数，book 的复数直接加 -s 为 books。book 是单数不能与 three 连用；a book 也与 three 冲突；bookes 拼写错误（book 不以 s/x/ch/sh 结尾，不加 -es）。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "下列名词中，复数形式与原形相同的是？",
+      "aliases": [
+        "下列名词中复数形式与原形相同"
+      ],
+      "options": [
+        "child",
+        "tooth",
+        "sheep",
+        "mouse"
+      ],
+      "answer": "C",
+      "explanation": "sheep（羊）单复数同形，two sheep 不能写成 sheeps；child→children、tooth→teeth、mouse→mice 都是不规则变化。同类单复数同形的还有 Chinese、Japanese、deer 以及表条数的 fish，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I'd like a glass of ____.",
+      "aliases": [],
+      "options": [
+        "water",
+        "apples",
+        "books",
+        "eggs"
+      ],
+      "answer": "A",
+      "explanation": "a glass of 后接不可数名词，表示「一杯……」，如 water、milk、juice。apples、books、eggs 都是可数复数，不能与 a glass of 搭配（应说 a basket of apples 等量词）。不可数名词无复数，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "下列哪个词是蔬菜？",
+      "aliases": [],
+      "options": [
+        "banana",
+        "tomato",
+        "grape",
+        "pear"
+      ],
+      "answer": "B",
+      "explanation": "tomato（西红柿）是蔬菜，其复数为 tomatoes；banana 香蕉、grape 葡萄、pear 梨都是水果。以 o 结尾的 tomato、potato 变复数加 -es，而 photo、piano 只加 -s，是常考拼写点，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "It's ____ today. Let's fly a kite.",
+      "aliases": [],
+      "options": [
+        "rainy",
+        "sunny",
+        "snowy",
+        "foggy"
+      ],
+      "answer": "B",
+      "explanation": "放风筝需要有风且晴朗的天气，四个选项中 sunny（晴朗的）最符合语境；rainy 下雨、snowy 下雪、foggy 有雾都不适合放风筝。天气词由名词加 -y 构成：sun 双写 n 变 sunny，rain→rainy，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "We have English class ____ Monday morning.",
+      "aliases": [],
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "answer": "B",
+      "explanation": "具体某一天或某一天的上午、下午、晚上用介词 on，如 on Monday、on Monday morning、on a rainy day；in 用于年、月、季节、泛指的上午下午（in the morning）；at 用于具体时刻（at eight）。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "「乘公交车去学校」的正确表达是？",
+      "aliases": [
+        "乘公交车去学校的正确表达"
+      ],
+      "options": [
+        "by a bus",
+        "by buses",
+        "by bus",
+        "on bus"
+      ],
+      "answer": "C",
+      "explanation": "by + 交通工具单数且不加任何冠词，表示「乘某种交通工具」，如 by bus、by bike、by train、by plane。by a bus、by buses、on bus 均不符合固定搭配；若改用动词短语则是 take a bus，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I like playing ____ football, and my sister likes playing ____ piano.",
+      "aliases": [],
+      "options": [
+        "the;the",
+        "/;the",
+        "the;/",
+        "/;/"
+      ],
+      "answer": "B",
+      "explanation": "球类运动名词前不加冠词：play football、play basketball；乐器名词前必须加定冠词 the：play the piano、play the guitar。这是最常考的固定规则，故选 B（第一空不填，第二空填 the）。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The cat is ____ the tree. （猫爬在树上，不是树本身长出的东西）",
+      "aliases": [],
+      "options": [
+        "in",
+        "on",
+        "at",
+        "of"
+      ],
+      "answer": "A",
+      "explanation": "表示外来物停在树上（鸟、猫、风筝）用 in the tree；表示树本身长出的花、叶、果实用 on the tree，如 apples on the tree。猫属于外来物，故用 in the tree，选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "This is ____ orange. ____ orange is sweet.",
+      "aliases": [],
+      "options": [
+        "a;The",
+        "an;The",
+        "an;An",
+        "a;An"
+      ],
+      "answer": "B",
+      "explanation": "orange 以元音音素 /ɒ/ 开头，前面用 an；第二空特指前面提到的那个橙子，用定冠词 the 且位于句首需大写为 The。故选 B。判断 a/an 看读音而非字母，如 a university（/juː/ 辅音音素）用 a。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "My ____ are blue and white.",
+      "aliases": [],
+      "options": [
+        "shoes",
+        "shoe",
+        "is shoe",
+        "one shoe"
+      ],
+      "answer": "A",
+      "explanation": "谓语动词是 are，说明主语为复数，shoes 是复数形式；且鞋、裤、袜等成双物品通常以复数出现，a pair of shoes 表示「一双鞋」。shoe 单数须配 is，故选 A。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "不可数名词 water 可以加 -s 变成 waters 表示「很多水」。",
+      "aliases": [],
+      "options": [],
+      "answer": "错",
+      "explanation": "错误。water 是不可数名词，没有复数形式，不能加 -s，也不能说 many waters 或 a water。表达数量要用量词结构：a glass of water、two bottles of water、much water。某些不可数名词在具体语境下可转化词义（如 waters 表「水域」），但小学阶段「很多水」绝不能这样用。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "「What's the weather like today?」可以用来询问今天的天气。",
+      "aliases": [],
+      "options": [],
+      "answer": "对",
+      "explanation": "正确。What's the weather like today? 与 How is the weather today? 都可询问天气，回答用 It's sunny / rainy / windy 等。注意 weather 是不可数名词，不能说 What's a weather like 或 What are the weather like。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "「你今天星期几？」应说：____",
+      "aliases": [
+        "你今天星期应说"
+      ],
+      "options": [
+        "What's the date today?",
+        "What day is it today?",
+        "What time is it?",
+        "How is the weather?"
+      ],
+      "answer": "B",
+      "explanation": "What day is it today? 问星期几，回答 It's Monday.；What's the date today? 问日期，回答 It's May 1st.；What time is it? 问几点；How is the weather? 问天气。四者功能不同，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "「六点半」最直接的英语读法是？",
+      "aliases": [
+        "六点半最直接的英语读法"
+      ],
+      "options": [
+        "six thirty",
+        "thirty six",
+        "six and thirty",
+        "six past half"
+      ],
+      "answer": "A",
+      "explanation": "时间可直接按「小时 + 分钟」读数，六点半即 six thirty；也可用 half past six。thirty six 是数字 36，six and thirty 与 six past half 均不合英语习惯，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I ____ a student, and my friends ____ in Class One.",
+      "aliases": [],
+      "options": [
+        "am;is",
+        "am;are",
+        "is;are",
+        "are;is"
+      ],
+      "answer": "B",
+      "explanation": "be 动词搭配口诀「我用 am，你用 are，is 跟着他她它，复数全用 are」。主语 I 用 am；my friends 是复数，用 are。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "She ____ TV every evening.",
+      "aliases": [],
+      "options": [
+        "watch",
+        "watches",
+        "watching",
+        "is watch"
+      ],
+      "answer": "B",
+      "explanation": "every evening 表明是一般现在时；主语 She 是第三人称单数，动词 watch 以 ch 结尾，加 -es 变 watches。watch 原形不能配三单，watching 缺 be 动词，is watch 结构错误，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ he like apples?",
+      "aliases": [],
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "answer": "B",
+      "explanation": "主语 he 是第三人称单数，且句中有实义动词 like，一般现在时疑问句要借助 Does，后面动词用原形 like。Is/Are 后不能接动词原形 like 作谓语，Do 不配三单，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "He ____ like coffee.",
+      "aliases": [],
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "not"
+      ],
+      "answer": "B",
+      "explanation": "主语 He 是第三人称单数，实义动词 like 的一般现在时否定用 doesn't + 动词原形。don't 用于非三单，isn't 后不能接实义动词原形 like，not 不能单独否定实义动词，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Look! The children ____ in the playground.",
+      "aliases": [],
+      "options": [
+        "run",
+        "runs",
+        "are running",
+        "ran"
+      ],
+      "answer": "C",
+      "explanation": "Look! 是现在进行时的标志词，表示此刻正在发生；主语 The children 是复数，be 动词用 are，run 为重读闭音节且末尾单辅音，双写 n 加 -ing 变 running。故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "My mother is ____ in the kitchen now.",
+      "aliases": [],
+      "options": [
+        "cook",
+        "cooks",
+        "cooking",
+        "cooked"
+      ],
+      "answer": "C",
+      "explanation": "is + 动词-ing 构成现在进行时，cook 直接加 -ing 变 cooking。cook 原形、cooks 三单、cooked 过去式都不能跟在 is 后构成进行时，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I ____ to the zoo with my parents yesterday.",
+      "aliases": [],
+      "options": [
+        "go",
+        "goes",
+        "went",
+        "going"
+      ],
+      "answer": "C",
+      "explanation": "yesterday 是一般过去时标志词，go 的过去式是不规则变化 went。goes 是三单，going 需配 be 动词，go 是原形，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "They ____ at home last night.",
+      "aliases": [],
+      "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "answer": "B",
+      "explanation": "last night 表过去，主语 They 是复数，be 动词过去式用 were；was 用于 I/he/she/it 单数，is/are 是现在时。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I ____ my homework yesterday evening.",
+      "aliases": [],
+      "options": [
+        "didn't do",
+        "didn't did",
+        "don't do",
+        "not did"
+      ],
+      "answer": "A",
+      "explanation": "yesterday evening 表过去，实义动词 do 的否定用 didn't + 动词原形 do。didn't did 双重过去（错），don't 是现在时，not 不能独立否定实义动词，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ you ____ to Beijing last summer?",
+      "aliases": [],
+      "options": [
+        "Do;go",
+        "Did;go",
+        "Did;went",
+        "Were;go"
+      ],
+      "answer": "B",
+      "explanation": "last summer 表过去，实义动词 go 的一般过去时疑问句用 Did + 主语 + 动词原形 go。用了 Did 后动词必须恢复原形，不能填 went；Were 后不能接动词原形 go，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "We ____ visit our grandparents next Sunday.",
+      "aliases": [],
+      "options": [
+        "are going to",
+        "is going to",
+        "was going to",
+        "go to"
+      ],
+      "answer": "A",
+      "explanation": "next Sunday 表将来，主语 We 是复数，be going to 中的 be 用 are，即 are going to visit，表示计划去做某事。is 不配 we，was 是过去，go to 缺少将来标记，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "It ____ rain tomorrow afternoon.",
+      "aliases": [],
+      "options": [
+        "will",
+        "is",
+        "was",
+        "did"
+      ],
+      "answer": "A",
+      "explanation": "tomorrow afternoon 表将来，will + 动词原形表示将来或预测，It will rain 意为「明天下午会下雨」。is 后不能直接接动词原形 rain，was/did 为过去，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "There ____ a book and two pens on the desk.",
+      "aliases": [],
+      "options": [
+        "is",
+        "are",
+        "have",
+        "has"
+      ],
+      "answer": "A",
+      "explanation": "There be 句型遵循就近原则：be 动词与紧随其后的第一个名词保持一致。本句离 there 最近的是单数 a book，故用 is。空格后是名词且表「存在」，不能用 have/has（表「拥有」），故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "There ____ some milk in the glass.",
+      "aliases": [],
+      "options": [
+        "is",
+        "are",
+        "have",
+        "be"
+      ],
+      "answer": "A",
+      "explanation": "milk 是不可数名词，视为单数，There be 句型中用 There is。some 可修饰不可数名词。are 配可数复数，have 表拥有不用于 there be 结构，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ you swim? — Yes, I can.",
+      "aliases": [],
+      "options": [
+        "Do",
+        "Are",
+        "Can",
+        "Must"
+      ],
+      "answer": "C",
+      "explanation": "答句用 Yes, I can.，问句必须用 Can 提问，保持问答动词一致。Can you swim? 询问能力「你会游泳吗」。Do/Are 引导的问句应分别用 do/be 回答，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ the window, please. It's cold outside.",
+      "aliases": [],
+      "options": [
+        "Close",
+        "Closing",
+        "Closed",
+        "To close"
+      ],
+      "answer": "A",
+      "explanation": "祈使句表示请求或命令，省略主语 you，以动词原形开头，否定用 Don't + 动词原形。本句为肯定祈使句，用 Close；句末 please 使语气更礼貌。其余形式都不能作祈使句谓语，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ play computer games too late.",
+      "aliases": [],
+      "options": [
+        "Not",
+        "Don't",
+        "Doesn't",
+        "Isn't"
+      ],
+      "answer": "B",
+      "explanation": "祈使句的否定形式是 Don't + 动词原形，即 Don't play computer games too late.。Not 不能单独置于句首否定动词；Doesn't 用于三单陈述句；Isn't 后不能接动词原形 play，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I go to school ____ seven o'clock ____ the morning.",
+      "aliases": [],
+      "options": [
+        "at;in",
+        "in;at",
+        "on;in",
+        "at;on"
+      ],
+      "answer": "A",
+      "explanation": "具体钟点前用 at（at seven o'clock）；泛指「在上午」用 in（in the morning）。若具体到某一天的上午才用 on（on Sunday morning）。故选 A。口诀「年月季节用 in，具体某天用 on，钟点时刻用 at」。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "My book is ____ the desk and my pencil is ____ the pencil box.",
+      "aliases": [],
+      "options": [
+        "on;in",
+        "in;on",
+        "under;in",
+        "at;on"
+      ],
+      "answer": "A",
+      "explanation": "书放在桌子表面上（接触）用 on the desk；铅笔在铅笔盒内部用 in the pencil box。on 表接触表面，in 表在内部，符合常识与搭配，故选 A。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "在一般过去时中，用了 did 之后，实义动词仍然要用过去式。",
+      "aliases": [],
+      "options": [],
+      "answer": "错",
+      "explanation": "错误。助动词 did / didn't 已经承担了「过去」的语法功能，后面的实义动词必须恢复原形。正确写法是 Did you go to the park? 和 I didn't watch TV.，不能写成 Did you went... 或 I didn't watched...。这是小学高年级最常考的易错点。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "He doesn't likes apples. 这句话语法正确。",
+      "aliases": [],
+      "options": [],
+      "answer": "错",
+      "explanation": "错误。doesn't 后必须接动词原形，正确句子是 He doesn't like apples.。第三人称单数的 -s 只能出现在肯定句的谓语动词上，一旦借助 does/doesn't 构成疑问或否定，动词就要去掉 -s 恢复原形。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "This is my book. = This book is ____.",
+      "aliases": [],
+      "options": [
+        "my",
+        "mine",
+        "me",
+        "I"
+      ],
+      "answer": "B",
+      "explanation": "「This is my book.」中 my 是形容词性物主代词，后接名词 book；改写为「This book is mine.」时，空后没有名词，需要用名词性物主代词 mine（= my book）。me 是宾格「我」，I 是主格「我」，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Tom is ____ than Jim.",
+      "aliases": [],
+      "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "the taller"
+      ],
+      "answer": "B",
+      "explanation": "句中有 than，说明是两者比较，要用比较级；tall 是单音节词，直接加 -er 变 taller。tallest 是最高级（三者及以上），tall 是原级，比较级前一般不加 the，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— How are you? — ____",
+      "aliases": [],
+      "options": [
+        "I'm ten.",
+        "I'm fine, thank you.",
+        "My name is Tom.",
+        "It's a book."
+      ],
+      "answer": "B",
+      "explanation": "How are you? 询问身体状况或近况，应回答 I'm fine, thank you. / Very well, thanks.。I'm ten. 回答年龄（How old are you?），My name is Tom. 回答姓名（What's your name?），It's a book. 回答物品（What's this?），故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— What's your name? — ____",
+      "aliases": [],
+      "options": [
+        "I'm fine.",
+        "I'm Lily.",
+        "It's red.",
+        "Yes, I am."
+      ],
+      "answer": "B",
+      "explanation": "What's your name? 问姓名，用 My name is Lily. 或 I'm Lily. 回答。I'm fine. 回答 How are you?；It's red. 回答颜色；Yes, I am. 回答一般疑问句 Are you...，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— How old is your brother? — ____",
+      "aliases": [],
+      "options": [
+        "He is twelve.",
+        "She is twelve.",
+        "It is twelve.",
+        "Yes, he is."
+      ],
+      "answer": "A",
+      "explanation": "问句主语是 your brother（男性），回答用 He is twelve (years old).。She 指女性，It 指物或非人，Yes, he is. 用于回答一般疑问句，而 How old 是特殊疑问句，不能用 Yes/No 回答，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— How many apples do you have? — ____",
+      "aliases": [],
+      "options": [
+        "I have three.",
+        "They are red.",
+        "It's ten yuan.",
+        "Yes, I do."
+      ],
+      "answer": "A",
+      "explanation": "How many 问可数名词的数量，应回答具体数字，如 I have three (apples).。They are red. 回答颜色；It's ten yuan. 回答价格（How much）；Yes, I do. 回答 Do you... 一般疑问句，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— ____ is your bag? — It's under the chair.",
+      "aliases": [],
+      "options": [
+        "What",
+        "Where",
+        "Who",
+        "How"
+      ],
+      "answer": "B",
+      "explanation": "答句 It's under the chair. 描述位置，所以问句用 Where 提问地点。What 问事物，Who 问人，How 问方式或状态，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— Do you like bananas? — ____",
+      "aliases": [],
+      "options": [
+        "Yes, I like.",
+        "Yes, I do.",
+        "No, I'm not.",
+        "Yes, it is."
+      ],
+      "answer": "B",
+      "explanation": "Do you like...? 的肯定回答用 Yes, I do.，否定回答用 No, I don't.，不能说 Yes, I like.（like 后需接宾语）。No, I'm not. 回答 Are you...；Yes, it is. 回答 Is it...，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— Can you play basketball? — ____",
+      "aliases": [],
+      "options": [
+        "Yes, I can.",
+        "Yes, I do.",
+        "No, I'm not.",
+        "Yes, it is."
+      ],
+      "answer": "A",
+      "explanation": "Can you...? 询问能力，肯定回答 Yes, I can.，否定回答 No, I can't.，问答必须沿用情态动词 can，不能用 do/be 回答，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— What are you doing now? — ____",
+      "aliases": [],
+      "options": [
+        "I read a book.",
+        "I am reading a book.",
+        "I will read a book.",
+        "I read books every day."
+      ],
+      "answer": "B",
+      "explanation": "问句 What are you doing now? 是现在进行时，询问此刻正在做的动作，答句也必须用现在进行时 I am reading a book.。A 缺时态标记，C 是将来时，D 是一般现在时表习惯，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— What did you do last weekend? — ____",
+      "aliases": [],
+      "options": [
+        "I go to the park.",
+        "I went to the park.",
+        "I am going to the park.",
+        "I am playing."
+      ],
+      "answer": "B",
+      "explanation": "问句用 did + 过去时间 last weekend，答句谓语要用过去式，go 的过去式是 went，故 I went to the park. 正确。A 是一般现在时，C 是将来时，D 是现在进行时，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— Can I help you? — ____",
+      "aliases": [],
+      "options": [
+        "Yes, I'd like a pen.",
+        "No, I can't.",
+        "It's Monday.",
+        "I'm fine."
+      ],
+      "answer": "A",
+      "explanation": "Can I help you? 是店员招呼顾客的用语，顾客应说明想买什么，如 Yes, I'd like a pen. / I want to buy a hat.。No, I can't. 是回答能力问句，其余两项答非所问，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— How much is this hat? — ____",
+      "aliases": [],
+      "options": [
+        "It's red.",
+        "It's twenty yuan.",
+        "There are two.",
+        "Yes, it is."
+      ],
+      "answer": "B",
+      "explanation": "How much is...? 询问单数物品的价格，回答用 It's + 价格，如 It's twenty yuan.。yuan 单复数同形，不加 -s。It's red. 回答颜色，There are two. 回答数量，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— Excuse me, where is the library? — ____",
+      "aliases": [],
+      "options": [
+        "It's Monday.",
+        "Go straight and turn left.",
+        "I'm fine.",
+        "Yes, please."
+      ],
+      "answer": "B",
+      "explanation": "Excuse me 用于问路前礼貌打扰，Where is the library? 问地点，应指路：Go straight and turn left. / It's next to the school.。其余选项分别回答星期、近况、是否需要，均不合语境，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— May I speak to Lily? — ____",
+      "aliases": [],
+      "options": [
+        "I am Lily.",
+        "This is Lily speaking.",
+        "Yes, I do.",
+        "She is ten."
+      ],
+      "answer": "B",
+      "explanation": "电话中介绍自己用 This is Lily speaking. 或 This is Lily.，不能用 I am Lily.；Who's that? 问对方是谁，不能用 Who are you?。这是电话英语的固定习惯，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— I'm sorry I'm late. — ____",
+      "aliases": [],
+      "options": [
+        "You're welcome.",
+        "That's OK.",
+        "Thank you.",
+        "No, I can't."
+      ],
+      "answer": "B",
+      "explanation": "I'm sorry... 道歉的回应常用 That's OK. / That's all right. / Never mind. / It doesn't matter.。You're welcome. 是回应 Thank you 的，不能混用，故选 B。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "因为中文常说「因为……所以……」，英语中 because 和 so 可以同时出现在一个句子里。",
+      "aliases": [],
+      "options": [],
+      "answer": "错",
+      "explanation": "错误。英语中 because（因为）和 so（所以）不能同时用于同一个句子，只能二选一：Because it rained, I stayed at home. 或 It rained, so I stayed at home.。这种受中文影响的「双连词」是中式英语的典型错误，考试常考。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I like apples ____ bananas, ____ I don't like pears.",
+      "aliases": [],
+      "options": [
+        "and;and",
+        "and;but",
+        "or;but",
+        "but;and"
+      ],
+      "answer": "B",
+      "explanation": "前半句 like apples 与 bananas 是并列肯定，用 and；后半句「不喜欢梨」与前文喜欢形成转折，用 but。or 用于选择或否定并列，不合语境，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "连词成句：often / I / football / play / . → ____",
+      "aliases": [],
+      "options": [
+        "I play football often.",
+        "I often play football.",
+        "Often I play football.",
+        "Football play I often."
+      ],
+      "answer": "B",
+      "explanation": "英语陈述句语序为「主语 + 频度副词 + 谓语 + 宾语」：主语 I，频度副词 often 放在实义动词 play 之前，宾语 football，句末加句号且 I 永远大写，即 I often play football.，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "选词填空：My sister ____ her homework every day. (do)",
+      "aliases": [],
+      "options": [
+        "do",
+        "does",
+        "doing",
+        "did"
+      ],
+      "answer": "B",
+      "explanation": "every day 表一般现在时，主语 My sister 是第三人称单数，动词 do 的三单形式为 does（以 o 结尾加 -es）。doing 缺 be 动词，did 是过去式，do 是原形不配三单，故选 B。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "做英语连词成句时，只要把单词排通顺即可，句首大小写和标点不用管。",
+      "aliases": [],
+      "options": [],
+      "answer": "错",
+      "explanation": "错误。连词成句既要语序正确，也必须检查句首字母大写、人称代词 I 永远大写、专有名词大写以及句末标点（陈述句句号、疑问句问号、感叹句感叹号）。这些书写规范在评分中单独计分，漏掉会扣分。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "英语国际音标中，元音音素共有多少个？",
+      "aliases": [
+        "英语国际音标中元音音素共有个"
+      ],
+      "options": [
+        "20",
+        "28",
+        "26",
+        "48"
+      ],
+      "answer": "A",
+      "explanation": "常用 48 个国际音标中，元音音素 20 个（12 个单元音 + 8 个双元音），辅音音素 28 个。48 是音标总数，26 是字母个数，注意不要混淆「字母」与「音素」，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "下列哪一组全是双元音？",
+      "aliases": [],
+      "options": [
+        "/eɪ/ /aɪ/ /ɔɪ/",
+        "/iː/ /ɪ/ /e/",
+        "/p/ /b/ /t/",
+        "/m/ /n/ /ŋ/"
+      ],
+      "answer": "A",
+      "explanation": "/eɪ/、/aɪ/、/ɔɪ/ 都是由两个元音滑读而成的双元音；/iː/ /ɪ/ /e/ 是单元音；/p/ /b/ /t/ 是爆破辅音；/m/ /n/ /ŋ/ 是鼻辅音。故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "下列单词中，字母组合 ch 读音与其他三个不同的是？",
+      "aliases": [
+        "下列单词中字母组合ch读音与其他三个不同"
+      ],
+      "options": [
+        "chair",
+        "child",
+        "school",
+        "watch"
+      ],
+      "answer": "C",
+      "explanation": "chair、child、watch 中的 ch 读 /tʃ/；school 中的 ch 来自希腊语词源，读 /k/（同类还有 Christmas、chemistry、technology）。故选 C。这类例外词要专门积累。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "「pick it up」在连贯朗读时，正确的连读方式是？",
+      "aliases": [
+        "pickitup在连贯朗读时正确的连读方式"
+      ],
+      "options": [
+        "三个词完全断开",
+        "pick 与 it 连读、it 与 up 连读",
+        "只在 it 与 up 间连读",
+        "不连读但重读 it"
+      ],
+      "answer": "B",
+      "explanation": "连读规则是「前词辅音结尾 + 后词元音开头」要连起来：pick /k/ + it /ɪ/ 连读，it /t/ + up /ʌ/ 连读，整体读成 /pɪ-kɪ-tʌp/。代词 it 是宾格且短小，读作弱读并夹在中间，故选 B。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "一般疑问句通常读升调，特殊疑问句通常读降调。",
+      "aliases": [],
+      "options": [],
+      "answer": "对",
+      "explanation": "正确。一般疑问句（Are you ready?↗）用升调表示询问确认；特殊疑问句（Where are you going?↘）、陈述句、祈使句、感叹句用降调。选择疑问句前项升、后项降。语调是中考口语与听力理解的重要基础。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "下列哪个音素是清辅音？",
+      "aliases": [],
+      "options": [
+        "/d/",
+        "/z/",
+        "/θ/",
+        "/ʒ/"
+      ],
+      "answer": "C",
+      "explanation": "清辅音发音时声带不振动：/p/ /t/ /k/ /f/ /s/ /ʃ/ /θ/ /tʃ/ /h/ 等；/d/、/z/、/ʒ/ 都是对应的浊辅音（声带振动）。/θ/ 是 think、three 中的咬舌清音，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I have ____ homework to do today.",
+      "aliases": [],
+      "options": [
+        "a",
+        "many",
+        "much",
+        "a few"
+      ],
+      "answer": "C",
+      "explanation": "homework 是不可数名词，不能加 a、many 或 a few（这些都修饰可数名词）。修饰不可数名词表「许多」用 much（也可 a lot of / plenty of）。注意「做作业」说 do homework，不说 do a homework，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "This is ____ room. It's very tidy.",
+      "aliases": [],
+      "options": [
+        "Tom and Jack",
+        "Tom's and Jack's",
+        "Tom and Jack's",
+        "Tom's and Jack"
+      ],
+      "answer": "C",
+      "explanation": "room 是单数，说明是 Tom 和 Jack 共同住一间房，共同拥有时只在最后一人名后加 's，即 Tom and Jack's room。若是 Tom's and Jack's rooms 则表示各自的房间（两间，用复数）。故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The teacher gave ____ a book.",
+      "aliases": [],
+      "options": [
+        "I",
+        "me",
+        "my",
+        "mine"
+      ],
+      "answer": "B",
+      "explanation": "gave 是动词，后接人称代词要用宾格：give me a book（双宾结构，me 为间接宾语）。I 是主格，my 是形容词性物主代词，mine 是名词性物主代词，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Help ____ to some fish, children.",
+      "aliases": [],
+      "options": [
+        "yourself",
+        "yourselves",
+        "themselves",
+        "ourselves"
+      ],
+      "answer": "B",
+      "explanation": "称呼语是 children（复数），对孩子们说「请随便吃」用 Help yourselves to...。yourself 用于单数 you，themselves 指「他们自己」，ourselves 指「我们自己」，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The weather in Kunming is better than ____ in Beijing.",
+      "aliases": [],
+      "options": [
+        "it",
+        "one",
+        "that",
+        "those"
+      ],
+      "answer": "C",
+      "explanation": "比较的是「昆明的天气」与「北京的天气」，weather 是不可数名词且表特指同类而非同一物，用 that 代替。it 指同一物；one 指可数单数同类；those 指复数，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Two thirds of the students ____ girls.",
+      "aliases": [],
+      "options": [
+        "is",
+        "are",
+        "was",
+        "be"
+      ],
+      "answer": "B",
+      "explanation": "「分数 + of + 名词」作主语时，谓语单复数由 of 后名词决定：students 是可数复数，故用 are。若改为 Two thirds of the water，则因 water 不可数而用 is。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which is ____, the sun, the moon or the earth?",
+      "aliases": [],
+      "options": [
+        "big",
+        "bigger",
+        "the biggest",
+        "most big"
+      ],
+      "answer": "C",
+      "explanation": "三者比较用最高级，big 是重读闭音节且末尾单辅音，双写 g 加 -est 变 biggest，最高级前加 the，即 the biggest。bigger 是比较级（两者），most big 变化方式错误，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "He is ____ young ____ go to school.",
+      "aliases": [],
+      "options": [
+        "so;that",
+        "too;to",
+        "very;to",
+        "enough;to"
+      ],
+      "answer": "B",
+      "explanation": "「太……而不能……」用 too + 形容词 + to do：He is too young to go to school.。so...that 后接从句（so young that he can't go to school）；very...to 不存在；enough 要后置且语义相反（old enough to go），故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I have been learning English ____ 2020.",
+      "aliases": [],
+      "options": [
+        "for",
+        "since",
+        "in",
+        "at"
+      ],
+      "answer": "B",
+      "explanation": "现在完成时中，since + 过去时间点（since 2020、since I was ten），for + 时间段（for three years）。2020 是具体过去时间点，故用 since。in 用于一般将来或过去，at 用于钟点，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "— Have you finished your homework ____? — Yes, I have ____ finished it.",
+      "aliases": [],
+      "options": [
+        "already;yet",
+        "yet;already",
+        "yet;yet",
+        "already;already"
+      ],
+      "answer": "B",
+      "explanation": "already 多用于肯定句（I have already finished.），yet 多用于否定句和疑问句且常置句末（Have you finished yet?）。问句用 yet，肯定答句用 already，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Great changes ____ in my hometown in the past ten years.",
+      "aliases": [],
+      "options": [
+        "have taken place",
+        "have been taken place",
+        "took place",
+        "take place"
+      ],
+      "answer": "A",
+      "explanation": "in the past ten years 是现在完成时标志；take place（发生）是不及物短语，没有被动语态，故不能用 have been taken place。主语 Great changes 是复数，用 have taken place，故选 A。同类无被动的还有 happen、arrive、belong to。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I ____ this book for two weeks.",
+      "aliases": [],
+      "options": [
+        "have borrowed",
+        "have kept",
+        "borrowed",
+        "kept"
+      ],
+      "answer": "B",
+      "explanation": "for two weeks 是时间段，现在完成时与之连用必须用延续性动词。borrow 是瞬间动词，不能与时间段连用，须转换为 keep（借并保持）。主语 I 用 have kept，故选 B。同类转换：buy→have、die→be dead、join→be in。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "He said that he ____ to Beijing the next day.",
+      "aliases": [],
+      "options": [
+        "will go",
+        "would go",
+        "goes",
+        "went"
+      ],
+      "answer": "B",
+      "explanation": "主句 said 是过去时，宾语从句表示「第二天要去」（相对于过去是将来），须用过去将来时 would + 动词原形，即 would go。the next day 也呼应过去将来，故选 B。这是时态呼应的典型考法。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "When I got to the cinema, the film ____ already ____.",
+      "aliases": [],
+      "options": [
+        "has;begun",
+        "had;begun",
+        "had;been on",
+        "was;begin"
+      ],
+      "answer": "B",
+      "explanation": "「电影开始」发生在「我到达」之前，即「过去的过去」，用过去完成时 had + 过去分词：had already begun。has begun 是现在完成时，与过去时 got 不呼应；begin 是瞬间动词，不能与 already 单独表持续时用 been on 需配时间段，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The classroom ____ every day.",
+      "aliases": [],
+      "options": [
+        "cleans",
+        "is cleaned",
+        "cleaned",
+        "was cleaned"
+      ],
+      "answer": "B",
+      "explanation": "主语 classroom 是动作 clean 的承受者，用被动语态 be + 过去分词；every day 表一般现在时，主语单数用 is cleaned。cleans 是主动三单，cleaned 是过去式主动，was cleaned 是过去时被动，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The homework must ____ before dinner.",
+      "aliases": [],
+      "options": [
+        "finish",
+        "be finished",
+        "is finished",
+        "finished"
+      ],
+      "answer": "B",
+      "explanation": "homework 是 finish 的承受者，含情态动词 must 的被动结构为 must + be + 过去分词，即 must be finished，不能加 is（must 后接动词原形 be）。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The soup tastes ____.",
+      "aliases": [],
+      "options": [
+        "well",
+        "good",
+        "badly",
+        "carefully"
+      ],
+      "answer": "B",
+      "explanation": "taste 是感官系动词，后接形容词作表语，描述「汤好喝」用 good。well 作形容词时只指「身体好」，badly、carefully 是副词不能作表语。同类：look/feel/sound/smell + 形容词，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "You ____ smoke here. It's a non-smoking area.",
+      "aliases": [],
+      "options": [
+        "mustn't",
+        "don't have to",
+        "needn't",
+        "may not"
+      ],
+      "answer": "A",
+      "explanation": "「无烟区」表示「禁止吸烟」，用 mustn't（禁止）。don't have to 与 needn't 都表示「不必」，语气完全不同；may not 表「可能不」或较弱的许可否定。故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The lights are on. He ____ be at home.",
+      "aliases": [],
+      "options": [
+        "can't",
+        "must",
+        "may not",
+        "need"
+      ],
+      "answer": "B",
+      "explanation": "「灯亮着」是强依据，表肯定推测「一定在家」用 must be；can't be 表「不可能」，may not 表「可能不」，need 不作推测。肯定推测用 must，否定推测用 can't，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I remember ____ the door, but it's open now.",
+      "aliases": [],
+      "options": [
+        "to lock",
+        "locking",
+        "lock",
+        "locked"
+      ],
+      "answer": "B",
+      "explanation": "remember doing 表「记得做过某事」（已做），remember to do 表「记得要去做」（未做）。后半句「但现在门开着」说明「我记得锁过门」，故用 locking，选 B。同类：forget to do / forget doing、stop to do / stop doing。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I'm looking forward to ____ you soon.",
+      "aliases": [],
+      "options": [
+        "see",
+        "seeing",
+        "saw",
+        "to see"
+      ],
+      "answer": "B",
+      "explanation": "look forward to 中的 to 是介词，后接名词或动名词，故用 seeing，即 I'm looking forward to seeing you soon.。同类「介词 + doing」：be interested in doing、be good at doing、thank you for doing、give up doing，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "This is an ____ book, and I am ____ in it.",
+      "aliases": [],
+      "options": [
+        "interested;interesting",
+        "interesting;interested",
+        "interesting;interesting",
+        "interested;interested"
+      ],
+      "answer": "B",
+      "explanation": "现在分词形容词 interesting 修饰物，表「令人感兴趣的」；过去分词形容词 interested 修饰人，表「（人）感兴趣的」，搭配 be interested in。因此 an interesting book、I am interested in it，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Neither he nor his friends ____ been to Shanghai.",
+      "aliases": [],
+      "options": [
+        "has",
+        "have",
+        "is",
+        "are"
+      ],
+      "answer": "B",
+      "explanation": "neither...nor 连接主语遵循就近原则，与最近的 his friends（复数）一致；「去过某地」用 have been to，故选 have。若改为 Neither his friends nor he，则谓语用 has，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Tom with his parents ____ watching TV now.",
+      "aliases": [],
+      "options": [
+        "are",
+        "is",
+        "were",
+        "be"
+      ],
+      "answer": "B",
+      "explanation": "with his parents 是介词短语作伴随状语，不是并列主语，谓语与最前面的 Tom 保持一致（就远原则），用单数；now 表现在，故用 is watching，选 B。同类：as well as、together with、along with。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The book ____ on the desk is mine.",
+      "aliases": [],
+      "options": [
+        "lay",
+        "lying",
+        "laid",
+        "lie"
+      ],
+      "answer": "B",
+      "explanation": "lie（躺、位于）作「平放」讲时，现在分词为 lying，作后置定语修饰 book，表「平放在桌上的书」；lay 是动词原形或 lie 的过去式，laid 是 lay 的过去分词（放置），均不合此处主动状态，故选 B。注意 lie→lay→lain→lying。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "My father used to ____ a bike to work, but now he is used to ____ by bus.",
+      "aliases": [],
+      "options": [
+        "ride;go",
+        "ride;going",
+        "riding;go",
+        "riding;going"
+      ],
+      "answer": "B",
+      "explanation": "used to + 动词原形表「过去常常」，第一空填 ride；be used to + 动名词表「习惯于」，to 是介词，第二空填 going。故选 B。三兄弟：used to do / be used to doing / be used to do（被用于做）。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "There ____ a football match tomorrow afternoon.",
+      "aliases": [],
+      "options": [
+        "will have",
+        "will be",
+        "is going to have",
+        "has"
+      ],
+      "answer": "B",
+      "explanation": "There be 句型的将来时是 There will be 或 There is/are going to be，不能与 have 混用（There will have 是典型错误）。tomorrow afternoon 表将来，match 单数，故选 B。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "Because it was raining, so we stayed at home. 这句话语法正确。",
+      "aliases": [],
+      "options": [],
+      "answer": "错",
+      "explanation": "错误。英语中 because 和 so 不能出现在同一个句子里，只能保留一个：Because it was raining, we stayed at home. 或 It was raining, so we stayed at home.。同理 although/though 不能与 but 连用。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I spent two hours ____ my homework yesterday.",
+      "aliases": [],
+      "options": [
+        "do",
+        "to do",
+        "doing",
+        "did"
+      ],
+      "answer": "C",
+      "explanation": "spend time (in) doing sth 或 spend time on sth，介词 in 常省略，后接动名词 doing，即 spent two hours doing my homework（= on my homework）。spend 不接 to do，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Can you ____ me your bike? Mine is broken.",
+      "aliases": [],
+      "options": [
+        "borrow",
+        "lend",
+        "keep",
+        "buy"
+      ],
+      "answer": "B",
+      "explanation": "主语 you 是「借出」的一方，lend sb sth = lend sth to sb，表示「把自行车借给我」，用 lend。borrow 是「向别人借入」（borrow sth from sb），keep 表「借多久」，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The old man lives ____, but he doesn't feel ____.",
+      "aliases": [],
+      "options": [
+        "alone;lonely",
+        "lonely;alone",
+        "alone;alone",
+        "lonely;lonely"
+      ],
+      "answer": "A",
+      "explanation": "alone 客观表「独自一人」，修饰 lives；lonely 主观表「孤独寂寞」，作 feel 的表语。句意「老人独自居住，但不觉得孤独」，故选 A。经典辨析句：I am alone, but not lonely."
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The population of China is larger than ____ of Japan.",
+      "aliases": [],
+      "options": [
+        "it",
+        "one",
+        "that",
+        "those"
+      ],
+      "answer": "C",
+      "explanation": "比较的是「中国的人口」与「日本的人口」，population 是整体概念且为特指同类，用 that 代替，避免重复。it 指同一对象，one 指可数复数同类，those 指复数，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which of the following is NOT a countable noun?",
+      "aliases": [],
+      "options": [
+        "apple",
+        "information",
+        "student",
+        "chair"
+      ],
+      "answer": "B",
+      "explanation": "information（信息）在英语中是不可数名词，不能说 an information 或 informations，要说 a piece of information。apple、student、chair 都是可数名词有单复数。同类不可数：advice、homework、news、weather、money，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I don't know ____.",
+      "aliases": [],
+      "options": [
+        "where does he live",
+        "where he lives",
+        "where did he live",
+        "where he living"
+      ],
+      "answer": "B",
+      "explanation": "宾语从句一律用陈述句语序（主语 + 谓语），不能用疑问语序 does he live，故排除 A、C；D 缺谓语动词。正确为 where he lives，主句现在时，从句按需用一般现在时，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The teacher told us that the earth ____ around the sun.",
+      "aliases": [],
+      "options": [
+        "moves",
+        "moved",
+        "will move",
+        "is moving"
+      ],
+      "answer": "A",
+      "explanation": "虽然主句 told 是过去时，但宾语从句表达的是客观真理（地球绕太阳转），从句仍用一般现在时 moves，不受主句过去时影响。这是时态呼应的例外规则，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "If it ____ tomorrow, we will stay at home.",
+      "aliases": [],
+      "options": [
+        "rains",
+        "will rain",
+        "rained",
+        "is raining"
+      ],
+      "answer": "A",
+      "explanation": "if 引导条件状语从句，主句 will stay 是一般将来时，从句须用一般现在时表将来（主将从现），主语 it 三单用 rains。不能填 will rain，故选 A。时间状语从句 when/as soon as/until 同样遵循此规则。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I will call you as soon as I ____ there.",
+      "aliases": [],
+      "options": [
+        "arrive",
+        "will arrive",
+        "arrived",
+        "am arriving"
+      ],
+      "answer": "A",
+      "explanation": "as soon as 引导时间状语从句，主句将来时，从句用一般现在时表将来；主语 I 用动词原形 arrive。注意「主将从现」只适用于时间和条件状语从句，宾语从句不受此限，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ beautiful flowers they are!",
+      "aliases": [],
+      "options": [
+        "How",
+        "What",
+        "What a",
+        "How a"
+      ],
+      "answer": "B",
+      "explanation": "去掉主语 they are 后，剩余中心词是复数名词 flowers，故用 What 引导：What beautiful flowers they are!。What a 只接可数单数；How 修饰形容词或副词（How beautiful the flowers are!）。口诀「What 提名词，How 提形副」，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ interesting the story is!",
+      "aliases": [],
+      "options": [
+        "What",
+        "What an",
+        "How",
+        "How an"
+      ],
+      "answer": "C",
+      "explanation": "去掉主语 the story is 后，剩余中心词是形容词 interesting（无名词），故用 How：How interesting the story is!。若改用 What 则为 What an interesting story it is!，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "You are late, ____?",
+      "aliases": [],
+      "options": [
+        "aren't you",
+        "are you",
+        "don't you",
+        "do you"
+      ],
+      "answer": "A",
+      "explanation": "前句 You are... 是肯定，附问句用否定，并沿用 be 动词 are，即 aren't you。前后人称、动词保持一致，故选 A。注意前否后肯、前肯后否的总原则。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "He never goes to bed late, ____?",
+      "aliases": [],
+      "options": [
+        "doesn't he",
+        "does he",
+        "is he",
+        "isn't he"
+      ],
+      "answer": "B",
+      "explanation": "前句含否定副词 never，视为否定句，附问句用肯定；谓语是实义动词 goes，借助 does，主语 he，故用 does he。同类否定词：few、little、hardly、nothing、nobody、seldom，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "This is the school ____ I studied three years ago.",
+      "aliases": [],
+      "options": [
+        "which",
+        "that",
+        "where",
+        "who"
+      ],
+      "answer": "C",
+      "explanation": "先行词 school 是地点，从句 I studied three years ago 主谓宾完整（study 此处不及物），不缺主语宾语，缺地点状语，故用关系副词 where（= in which）。若从句是 I studied in the school，则可用 which/that，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "This is the book ____ I bought yesterday.",
+      "aliases": [],
+      "options": [
+        "who",
+        "whom",
+        "which",
+        "where"
+      ],
+      "answer": "C",
+      "explanation": "先行词 book 指物，从句 I bought yesterday 中 bought 缺宾语，故用指物的关系代词 which（或 that，作宾语可省略）。who/whom 指人，where 是关系副词不能作宾语，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I like English. — ____.",
+      "aliases": [],
+      "options": [
+        "So I do",
+        "So do I",
+        "Neither do I",
+        "So am I"
+      ],
+      "answer": "B",
+      "explanation": "表示「我也一样」用 So + 助动词 + 主语（倒装），前句谓语 like 是实义动词一般现在时，助动词用 do，故 So do I.。So I do. 表「我确实如此」（不倒装，强调肯定自己）；Neither do I. 表「我也不」；前句无 be 动词不能用 am，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The book on the desk is ____ I want.",
+      "aliases": [],
+      "options": [
+        "that",
+        "what",
+        "which",
+        "who"
+      ],
+      "answer": "B",
+      "explanation": "is 后是表语从句，从句 I want 缺宾语（想要的东西），用 what 引导（= the thing that）。that 引导表语从句不作成分；which 表选择；who 指人，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ the help of my teacher, I passed the exam.",
+      "aliases": [],
+      "options": [
+        "With",
+        "Under",
+        "By",
+        "In"
+      ],
+      "answer": "A",
+      "explanation": "固定搭配 with the help of sb（在某人的帮助下），也可说 with one's help。under 表「在……下面」，by 表方式，in 表在……里，均不与 the help of 搭配，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The more you practice, ____ you will become.",
+      "aliases": [],
+      "options": [
+        "the more confident",
+        "more confident",
+        "the most confident",
+        "confident"
+      ],
+      "answer": "A",
+      "explanation": "「越……越……」用「The + 比较级..., the + 比较级...」结构，前后都要带定冠词 the 且用比较级：The more you practice, the more confident you will become.。B 缺 the，C 是最高级，D 是原级，故选 A。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "在宾语从句中，即使主句是过去时，如果从句说的是客观真理，从句仍用一般现在时。",
+      "aliases": [],
+      "options": [],
+      "answer": "对",
+      "explanation": "正确。例如 The teacher told us that light travels faster than sound. 中，主句 told 是过去时，但「光比声音快」是客观真理，从句用一般现在时 travels。这是时态呼应的重要例外，中考常考。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Hurry up, ____ you will miss the bus.",
+      "aliases": [],
+      "options": [
+        "and",
+        "or",
+        "but",
+        "so"
+      ],
+      "answer": "B",
+      "explanation": "「祈使句 + or + 陈述句」表「……否则……」：Hurry up, or you will miss the bus.（快点，否则会错过公交）。若用 and 则表「……就会……」（Hurry up, and you'll catch the bus.），语义相反，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "It ____ me two hours to finish the work yesterday.",
+      "aliases": [],
+      "options": [
+        "spent",
+        "cost",
+        "took",
+        "paid"
+      ],
+      "answer": "C",
+      "explanation": "固定句型 It takes/took sb + 时间 + to do sth，yesterday 用过去式 took。spend 主语是人；cost 主语是物且接钱；pay 主语是人且接 for，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The new computer ____ him 5,000 yuan.",
+      "aliases": [],
+      "options": [
+        "spent",
+        "cost",
+        "took",
+        "paid"
+      ],
+      "answer": "B",
+      "explanation": "主语 The new computer 是物，花费金钱用 cost，过去式与原形同形 cost。spend/pay 主语须是人；take 常用 It takes sb... to do 结构，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I ____ 50 yuan for this dictionary.",
+      "aliases": [],
+      "options": [
+        "spent",
+        "cost",
+        "paid",
+        "took"
+      ],
+      "answer": "C",
+      "explanation": "主语是人且后面有 for，用 pay + 钱 + for sth，过去式 paid。spend 搭配 on sth / (in) doing；cost 主语是物；take 不接 for，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Don't ____ the book for too long. You should return it on time.",
+      "aliases": [],
+      "options": [
+        "borrow",
+        "lend",
+        "keep",
+        "buy"
+      ],
+      "answer": "C",
+      "explanation": "「借太久」指借入后持续保有的时间，须用延续性动词 keep，与 for too long 搭配；borrow 与 lend 都是瞬间动作，不能与时间段连用。故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I can't hear you clearly. Could you speak more ____?",
+      "aliases": [],
+      "options": [
+        "loud",
+        "louder",
+        "aloud",
+        "loudly"
+      ],
+      "answer": "B",
+      "explanation": "修饰动词 speak 且含「比刚才更大声」的比较含义，用副词比较级 louder（loud 可作副词，比较级 louder）。aloud 表「出声地」（read aloud），loudly 侧重喧闹，loud 原级未体现比较，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The music sounds ____. I like it very much.",
+      "aliases": [],
+      "options": [
+        "well",
+        "beautifully",
+        "beautiful",
+        "bad"
+      ],
+      "answer": "C",
+      "explanation": "sound 是系动词，后接形容词作表语，排除副词 well、beautifully；后句「很喜欢」说明是褒义，故用 beautiful（不能填 bad）。同类：look/feel/smell/taste + 形容词，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "He raised his head. 句中 raised 的意思是？",
+      "aliases": [
+        "heraisedhishead句中raised的意思"
+      ],
+      "options": [
+        "自己上升",
+        "举起、抬起",
+        "躺下",
+        "下降"
+      ],
+      "answer": "B",
+      "explanation": "raise 是及物动词，意为「举起、抬起、提高」，raised his head 即「抬起头」。rise 才表示「（自己）上升」，不及物，不能接宾语 his head。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "There are ____ people in the park, so it's very quiet.",
+      "aliases": [],
+      "options": [
+        "a few",
+        "few",
+        "a little",
+        "little"
+      ],
+      "answer": "B",
+      "explanation": "people 是可数复数，排除修饰不可数的 a little/little；后半句「很安静」说明人「几乎没有」，表否定含义用 few。a few 表「有几个」，与 quiet 矛盾，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "All the students went to the park ____ Tom. He was ill at home.",
+      "aliases": [],
+      "options": [
+        "besides",
+        "except",
+        "except for",
+        "including"
+      ],
+      "answer": "B",
+      "explanation": "Tom 生病没去，说明「把 Tom 排除在外」，用 except。besides 表「除……之外还有（包含）」，与句意矛盾；except for 用于排除细节或不同类事物；including 表「包括」，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Walk ____ the forest, and you'll find a small village.",
+      "aliases": [],
+      "options": [
+        "across",
+        "through",
+        "over",
+        "past"
+      ],
+      "answer": "B",
+      "explanation": "森林是立体空间，从内部穿过用 through；across 表从表面横过（across the street / river）；over 表从上方越过；past 表「经过」Rather than「穿过内部」。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The underlined word \"enormous\" in \"an enormous whale\" most probably means ____.",
+      "aliases": [],
+      "options": [
+        "very small",
+        "very big",
+        "very old",
+        "very fast"
+      ],
+      "answer": "B",
+      "explanation": "enormous 修饰 whale（鲸），结合构词与常识可推断意为「巨大的」，即 very big。做词义猜测题要结合被修饰名词与上下文，不要只凭字母形状乱猜，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "阅读理解中，题干出现 \"According to the passage\" 时，应主要采用什么方法？",
+      "aliases": [
+        "阅读理解中题干出现accordingtothepassage时应主要采用方法"
+      ],
+      "options": [
+        "凭常识推断",
+        "回原文定位比对",
+        "只看标题",
+        "读最后一段"
+      ],
+      "answer": "B",
+      "explanation": "According to the passage 要求依据原文，属于细节理解题，应圈出题干关键词回原文定位，逐项与原文比对，警惕偷换概念与无中生有。推理题才用 infer/suggest/probably 等标志，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "作文中「不但……而且……」且连接两个主语时，谓语应遵循什么原则？",
+      "aliases": [
+        "作文中不但……而且……且连接两个主语时谓语应遵循原则"
+      ],
+      "options": [
+        "就近原则",
+        "就远原则",
+        "一律单数",
+        "一律复数"
+      ],
+      "answer": "A",
+      "explanation": "not only...but also 连接两个主语时谓语遵循就近原则：Not only the students but also the teacher is excited.（靠近 teacher 用 is）；Not only the teacher but also the students are excited.。同类就近：either...or、neither...nor、there be，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "By the time we arrived at the station, the train ____.",
+      "aliases": [],
+      "options": [
+        "has left",
+        "had left",
+        "left",
+        "would leave"
+      ],
+      "answer": "B",
+      "explanation": "By the time + 过去时从句（we arrived）表示「到过去某时为止」，主句动作发生在此之前，即「过去的过去」，用过去完成时 had left。has left 是现在完成时，不能与过去参照点搭配；left 未体现先后；would leave 表过去将来，均与「车已开走」语义不符，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "By the end of next month, we ____ 3,000 English words.",
+      "aliases": [],
+      "options": [
+        "will learn",
+        "will have learned",
+        "have learned",
+        "had learned"
+      ],
+      "answer": "B",
+      "explanation": "By the end of next month 是「到将来某时为止」的截止时间状语，主句动作在该时点前将已完成，用将来完成时 will have learned。will learn 只表将来发生，不强调「已完成」；have learned 是现在完成时；had learned 是过去完成时，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I ____ English for ten years by the time I graduate.",
+      "aliases": [],
+      "options": [
+        "have studied",
+        "will have been studying",
+        "will study",
+        "am studying"
+      ],
+      "answer": "B",
+      "explanation": "by the time I graduate 指向将来时点，for ten years 强调从过去持续到该时点的过程，用将来完成进行时 will have been studying，兼顾「持续」与「截止到将来」。have studied 缺将来参照；will study 不表持续；am studying 是现在进行，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The new bridge ____ now, so traffic is delayed.",
+      "aliases": [],
+      "options": [
+        "is building",
+        "is being built",
+        "has built",
+        "was built"
+      ],
+      "answer": "B",
+      "explanation": "now 表示此刻正在进行；主语 bridge 是 build 的承受者，应用现在进行时被动 am/is/are being + 过去分词，即 is being built。is building 是主动（桥自己建桥？）；has built 主动完成；was built 过去被动，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "All the preparations ____ before the guests arrived.",
+      "aliases": [],
+      "options": [
+        "have been made",
+        "had been made",
+        "were made",
+        "made"
+      ],
+      "answer": "B",
+      "explanation": "before the guests arrived 是过去参照点，准备工作在客人到达之前已完成，且 preparations 是 make 的承受者，用过去完成时被动 had been made。have been made 是现在完成被动；were made 未体现「先于」；made 主动，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The report needs ____ before it can be submitted.",
+      "aliases": [],
+      "options": [
+        "to revise",
+        "revising",
+        "revise",
+        "being revised"
+      ],
+      "answer": "B",
+      "explanation": "need/want/require + doing 主动形式表被动含义，等于 need to be done，即 The report needs revising. = needs to be revised.。to revise 是主动不定式，主语 report 不能自己修订；revise 原形不接 need 后；being revised 不用于此固定结构，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The novel is well worth ____ twice.",
+      "aliases": [],
+      "options": [
+        "to read",
+        "reading",
+        "being read",
+        "to be read"
+      ],
+      "answer": "B",
+      "explanation": "be worth doing 是固定搭配，用主动动名词表被动意义「值得被读」，不能接不定式，也不能用 being read。故 The novel is well worth reading twice.（well 修饰 worth，表「很值得」），选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ from the top of the mountain, the city looks beautiful.",
+      "aliases": [],
+      "options": [
+        "Seeing",
+        "Seen",
+        "To see",
+        "Having seen"
+      ],
+      "answer": "B",
+      "explanation": "主句主语 the city 与 see 是被动关系（城市「被」从山顶看），故用过去分词 Seen 作状语，等于 When it is seen from...。Seeing 表主动（城市自己看），逻辑主语错误；To see 表目的；Having seen 表主动先于谓语，均不合，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ the haystack, he saw a snake.",
+      "aliases": [],
+      "options": [
+        "Crossing",
+        "Crossed",
+        "To cross",
+        "Having crossed"
+      ],
+      "answer": "A",
+      "explanation": "主句主语 he 与 cross 是主动关系，且「穿过草垛」与「看见蛇」同时或紧接着发生，用现在分词 Crossing（= When he was crossing...）。Crossed 被动；To cross 表目的，与「看见蛇」逻辑不通；Having crossed 强调先完成再看见，不如 Crossing 贴合「正穿过时看见」，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ his homework, he went out to play football.",
+      "aliases": [],
+      "options": [
+        "Finishing",
+        "Having finished",
+        "To finish",
+        "Finished"
+      ],
+      "answer": "B",
+      "explanation": "「完成作业」先于「出去踢球」发生，且主语 he 与 finish 是主动关系，用完成式现在分词 Having finished。Finishing 表同时，不能体现先后；To finish 表目的（去外面踢球是为了完成作业？语义荒谬）；Finished 表被动，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The meeting ____ tomorrow is of great importance.",
+      "aliases": [],
+      "options": [
+        "held",
+        "holding",
+        "to be held",
+        "being held"
+      ],
+      "answer": "C",
+      "explanation": "tomorrow 表将来，meeting 与 hold 是被动关系（会议「被举行」），故用不定式的被动式 to be held 作后置定语，表「将要被举行的」。held 是过去已举行；holding 主动；being held 正在举行，均与 tomorrow 矛盾，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "It is no use ____ over spilt milk.",
+      "aliases": [],
+      "options": [
+        "cry",
+        "to cry",
+        "crying",
+        "cried"
+      ],
+      "answer": "C",
+      "explanation": "固定句型 It is no use / no good doing sth（做某事没用），必须接动名词：It is no use crying over spilt milk.（覆水难收，后悔无益）。不能接 to cry 或原形，故选 C。同类：It is a waste of time doing sth、There is no doing sth。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "With a lot of difficult problems ____, the manager feels worried.",
+      "aliases": [],
+      "options": [
+        "to settle",
+        "settled",
+        "settling",
+        "settle"
+      ],
+      "answer": "A",
+      "explanation": "with + 宾语 + 宾补：problems 与 settle 是被动关系，但「有待解决」指向将来，故用不定式主动形式 to settle（主动表被动，= to be settled），即 with problems to settle「有许多难题要处理」。settled 表已完成，与 worried 矛盾；settling 表主动进行，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____, we will go hiking tomorrow.",
+      "aliases": [],
+      "options": [
+        "Weather permitting",
+        "Weather permits",
+        "If weather permitting",
+        "Weather permitted"
+      ],
+      "answer": "A",
+      "explanation": "no 连词连接两个句子时，前半部分须用独立主格结构：Weather permitting（天气允许的话 = If weather permits），名词 Weather 自带逻辑主语，现在分词表主动。Weather permits 是完整句，两句话不能只用逗号连接（comma splice）；If weather permitting 结构错误；permitted 被动，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I remember ____ the door before I left, but I'm not quite sure.",
+      "aliases": [],
+      "options": [
+        "to lock",
+        "locking",
+        "locked",
+        "lock"
+      ],
+      "answer": "B",
+      "explanation": "remember doing 表「记得做过」（已做），remember to do 表「记得要去做」（未做）。句中 before I left 与「但不太确定」说明是回忆「离开前锁过门」，故用 locking。若填 to lock 则意为「记得要去锁门却没锁」，与语境不符，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "He stopped ____ a rest because he was exhausted.",
+      "aliases": [],
+      "options": [
+        "to have",
+        "having",
+        "have",
+        "had"
+      ],
+      "answer": "A",
+      "explanation": "stop to do 表「停下来（手头的事）去做另一件事」，stop doing 表「停止正在做的事」。筋疲力尽所以「停下来去休息」，用 to have a rest；若填 having 则变成「停止休息」，与逻辑相反，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "It was ____ of you to lend me your bike when I was in trouble.",
+      "aliases": [],
+      "options": [
+        "important",
+        "kind",
+        "necessary",
+        "possible"
+      ],
+      "answer": "B",
+      "explanation": "It is + 形容词 + of sb + to do 中，形容词描述「人的品质性格」，可改写为「Sb is kind to do sth.」：You were kind to lend me your bike.。important、necessary、possible 描述「事情的性质」，须用 for sb to do，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The boy stood there, ____ by his mother.",
+      "aliases": [],
+      "options": [
+        "accompany",
+        "accompanying",
+        "accompanied",
+        "to accompany"
+      ],
+      "answer": "C",
+      "explanation": "主语 the boy 与 accompany（陪伴）是被动关系（男孩「被」母亲陪着），用过去分词 accompanied 作伴随状语，等于 and he was accompanied by his mother。accompanying 表主动（男孩陪着母亲）与 by his mother 冲突，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ he said at the meeting surprised everyone present.",
+      "aliases": [],
+      "options": [
+        "That",
+        "What",
+        "Which",
+        "Whether"
+      ],
+      "answer": "B",
+      "explanation": "主语从句中 said 缺宾语（他说的内容），须用兼具连接与指代功能的 what（= the thing that）。That 引导主语从句不作成分且不可省；Which 表特定范围内选择；Whether 表「是否」不充当宾语，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ the earth moves around the sun is known to all.",
+      "aliases": [],
+      "options": [
+        "What",
+        "That",
+        "Which",
+        "Whether"
+      ],
+      "answer": "B",
+      "explanation": "从句 the earth moves around the sun 结构完整、语义肯定，不缺任何成分，用 that 引导主语从句（句首 that 不可省略）。What 须在从句中作成分；Which 表选择；Whether 表「是否」，与 is known to all 的确定事实不符，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The fact ____ he was absent from the meeting caused suspicion.",
+      "aliases": [],
+      "options": [
+        "which",
+        "that",
+        "what",
+        "why"
+      ],
+      "answer": "B",
+      "explanation": "fact 后的从句 he was absent from the meeting 结构完整，具体说明 fact 的内容，是同位语从句，用 that 引导且不可省。若用 which 则为定语从句且须在从句中作成分，此处不缺成分；what 不能引导同位语从句；why 表原因，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The fact ____ he told me yesterday was not true.",
+      "aliases": [],
+      "options": [
+        "that",
+        "what",
+        "whether",
+        "why"
+      ],
+      "answer": "A",
+      "explanation": "从句 he told me yesterday 中 told 缺直接宾语（他告诉我的「内容」），因此是修饰 fact 的定语从句，用关系代词 that（作 told 的宾语，可省略）。它与上题「同位语从句」结构同形但功能不同：判断标准就是从句缺不缺成分，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I don't think he is right, ____?",
+      "aliases": [],
+      "options": [
+        "do I",
+        "don't I",
+        "is he",
+        "isn't he"
+      ],
+      "answer": "C",
+      "explanation": "主句为 I think/believe/suppose 且否定转移到主句时，反意疑问句的附问句须与「从句」的主语和谓语一致，且用肯定形式：I don't think he is right, is he?。不能按主句填 do I，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I find ____ difficult to finish the task in one day.",
+      "aliases": [],
+      "options": [
+        "that",
+        "this",
+        "it",
+        "one"
+      ],
+      "answer": "C",
+      "explanation": "find/make/think/consider + it + 形容词 + to do 中，it 作形式宾语，真正的宾语是后面的不定式 to finish the task。that/this 不能作形式宾语；one 指代可数名词，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The reason ____ he gave for his absence was unconvincing.",
+      "aliases": [],
+      "options": [
+        "why",
+        "that",
+        "what",
+        "when"
+      ],
+      "answer": "B",
+      "explanation": "从句 he gave for his absence 中 gave 缺宾语（他给出的「理由」），故用关系代词 that/which 引导定语从句（可省略）。若从句完整（The reason why he was absent），才用关系副词 why。判断关键看从句缺不缺主宾，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "This is the very book ____ I have been looking for.",
+      "aliases": [],
+      "options": [
+        "which",
+        "that",
+        "who",
+        "what"
+      ],
+      "answer": "B",
+      "explanation": "先行词 book 被 the very 修饰，定语从句中关系代词习惯只用 that（不用 which）；先行词被 the only、the first、最高级、all/every/no 等修饰，或含人与物时，也只用 that。what 不能引导定语从句，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "He failed the exam again, ____ surprised his parents.",
+      "aliases": [],
+      "options": [
+        "that",
+        "what",
+        "which",
+        "as"
+      ],
+      "answer": "C",
+      "explanation": "空处指代「他再次考试不及格」这整件事，引导非限制性定语从句，只能用 which（不能只用 that，且置于主句后）；what 不引导定语从句；as 引导非限制性定语从句虽有「正如」之意，但本句是意外结果「这使父母惊讶」，用 which 更恰当，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ is known to all, the earth is not the only planet with life.",
+      "aliases": [],
+      "options": [
+        "Which",
+        "As",
+        "That",
+        "What"
+      ],
+      "answer": "B",
+      "explanation": "固定表达 As is known to all（众所周知），as 引导非限制性定语从句可置于句首，指代后面整个主句，含「正如」意味；which 引导此类从句只能置于主句之后，不能放句首；that/what 不能引导非限制性定语从句，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The teacher asked us ____ we had finished the experiment.",
+      "aliases": [],
+      "options": [
+        "that",
+        "whether",
+        "what",
+        "which"
+      ],
+      "answer": "B",
+      "explanation": "asked 后接「是否完成了实验」的一般疑问句转化来的宾语从句，用 whether 或 if 引导；that 用于陈述内容；what/which 须在从句中作成分，而从句结构完整，故选 B。（若紧跟 or not 或置于介词后，只能用 whether。）"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "If I ____ you, I would accept the offer.",
+      "aliases": [],
+      "options": [
+        "am",
+        "were",
+        "was",
+        "will be"
+      ],
+      "answer": "B",
+      "explanation": "「如果我是你」是与现在事实相反的假设，if 从句谓语用过去式，且 be 动词在虚拟语气中一律用 were（不分人称），主句用 would + 动词原形。am/will be 非虚拟；was 虽口语可见，但考试标准答案用 were，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "If you ____ me earlier, I would have helped you.",
+      "aliases": [],
+      "options": [
+        "told",
+        "had told",
+        "have told",
+        "tell"
+      ],
+      "answer": "B",
+      "explanation": "「 earlier」与「would have helped」表明是与过去事实相反的假设：if 从句用 had + 过去分词（had told），主句用 would have + 过去分词。told 是一般过去时，用于与现在相反或真实条件；have told/tell 不合结构，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "If it ____ tomorrow, we would cancel the outdoor activity.",
+      "aliases": [],
+      "options": [
+        "rains",
+        "rained",
+        "will rain",
+        "had rained"
+      ],
+      "answer": "B",
+      "explanation": "主句 would cancel 表明是与将来事实相反（或可能性极小）的虚拟，if 从句用过去式 rained（或 were to rain / should rain）。rains 用于真实条件（主句 will...）；will rain 不能用于 if 条件从句；had rained 是与过去相反，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ I known about the meeting, I would have attended it.",
+      "aliases": [],
+      "options": [
+        "Had",
+        "Were",
+        "Should",
+        "If"
+      ],
+      "answer": "A",
+      "explanation": "虚拟条件从句含 had 时可省略 if，把 had 提到主语前构成倒装：Had I known... = If I had known...。主句 would have attended 表明与过去相反，故用 Had。Were 用于与现在相反（Were I you...）；Should 用于与将来相反（Should it rain...），故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "He talks as if he ____ everything about the project.",
+      "aliases": [],
+      "options": [
+        "knows",
+        "knew",
+        "has known",
+        "will know"
+      ],
+      "answer": "B",
+      "explanation": "as if 引导的从句表示与现在事实不符的假设（他其实并不全知道），用过去式 knew。knows 表真实陈述；has known/will know 不合 as if 虚拟语气。若表与过去相反则用 had known，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The committee suggested that the plan ____ at once.",
+      "aliases": [],
+      "options": [
+        "was carried out",
+        "be carried out",
+        "carried out",
+        "would carry out"
+      ],
+      "answer": "B",
+      "explanation": "suggest 表「建议」时，其后宾语从句谓语用 (should) + 动词原形；plan 与 carry out 是被动关系，故用 (should) be carried out，should 省略后为 be carried out。was carried out 是陈述语气（suggest 表「表明、暗示」时才用），语义不符，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "His pale face suggested that he ____ ill yesterday.",
+      "aliases": [],
+      "options": [
+        "be",
+        "should be",
+        "was",
+        "would be"
+      ],
+      "answer": "C",
+      "explanation": "suggest 表「表明、暗示」时不用虚拟语气而用陈述语气；yesterday 指向过去，主语 he 用 was。A 缺谓语，B 是「建议」才用的 (should) be 虚拟式，D 表过去将来，均与「脸色苍白表明当时病了」不合，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "It is high time we ____ action to protect the environment.",
+      "aliases": [],
+      "options": [
+        "take",
+        "took",
+        "will take",
+        "have taken"
+      ],
+      "answer": "B",
+      "explanation": "It is (high/about) time + 主语 + 过去式，是虚拟语气固定句型，表「早该做某事了」，含催促意味：It is high time we took action.。take 原形、will take、have taken 均不合该句型，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I would rather you ____ me the truth yesterday.",
+      "aliases": [],
+      "options": [
+        "told",
+        "had told",
+        "tell",
+        "would tell"
+      ],
+      "answer": "B",
+      "explanation": "would rather + 主语 + 过去式（与现在/将来相反）；与过去相反用 had + 过去分词。句中 yesterday 指向过去，故用 had told（我宁愿你昨天告诉了我真相，实际没告诉）。told 用于现在/将来虚拟，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "But for your timely help, I ____ the project on time.",
+      "aliases": [],
+      "options": [
+        "would not finish",
+        "would not have finished",
+        "did not finish",
+        "will not finish"
+      ],
+      "answer": "B",
+      "explanation": "But for...（要不是……）是含蓄虚拟条件，等于 If it hadn't been for your timely help，与过去事实相反，主句用 would (not) have + 过去分词：would not have finished。would not finish 是与现在/将来相反，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Not only ____ the problem, but he also proposed a solution.",
+      "aliases": [],
+      "options": [
+        "he identified",
+        "did he identify",
+        "identified he",
+        "he did identify"
+      ],
+      "answer": "B",
+      "explanation": "Not only 置于句首引导并列句时，所在分句须部分倒装（把助动词 did 提到主语前，动词恢复原形 identify），而 but also 后的分句不倒装：Not only did he identify the problem, but he also proposed a solution.。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Only after the experiment ____ that the hypothesis was wrong.",
+      "aliases": [],
+      "options": [
+        "he realized",
+        "did he realize",
+        "realized he",
+        "he did realize"
+      ],
+      "answer": "B",
+      "explanation": "only + 状语（介词短语/副词/状语从句）置于句首时，主句须部分倒装：Only after the experiment did he realize...。注意 only 修饰主语时不倒装（Only he realized it.），故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Never before ____ such a remarkable improvement.",
+      "aliases": [],
+      "options": [
+        "I have seen",
+        "have I seen",
+        "I saw",
+        "did I see"
+      ],
+      "answer": "B",
+      "explanation": "否定词 Never before 置于句首，须部分倒装，把助动词 have 提到主语 I 前：Never before have I seen...。before 与完成时呼应表「以往任何时候」，用 have seen 而非 saw，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Little ____ that the decision would affect his whole career.",
+      "aliases": [],
+      "options": [
+        "he knew",
+        "did he know",
+        "knew he",
+        "he did know"
+      ],
+      "answer": "B",
+      "explanation": "半否定词 Little（几乎不）置于句首时部分倒装，实义动词 knew 需借助助动词 did 并恢复原形：Little did he know that...。这是正式文体中常见的倒装强调，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Here ____ the bus; let's get on.",
+      "aliases": [],
+      "options": [
+        "comes",
+        "it comes",
+        "coming",
+        "is come"
+      ],
+      "answer": "A",
+      "explanation": "方位副词 Here 置句首且主语 the bus 是名词时，用完全倒装（整个谓语提到主语前）：Here comes the bus.。若主语是代词则不倒装（Here it comes.），故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ was in the library that I met Professor Li.",
+      "aliases": [],
+      "options": [
+        "It",
+        "That",
+        "There",
+        "This"
+      ],
+      "answer": "A",
+      "explanation": "强调句结构为 It is/was + 被强调部分（in the library）+ that + 其余部分。去掉 It was 与 that 后，I met Professor Li in the library 仍是完整句，可判定为强调句。That/There/This 均不能构成强调句型，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "It was not until midnight ____ he finished the paper.",
+      "aliases": [],
+      "options": [
+        "when",
+        "that",
+        "then",
+        "which"
+      ],
+      "answer": "B",
+      "explanation": "not...until 的强调句型为 It is/was not until + 时间 + that + 主句，固定用 that，不能用 when/which/then：It was not until midnight that he finished the paper.（= He didn't finish the paper until midnight.），故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "It was 10 o'clock ____ he came back home.",
+      "aliases": [],
+      "options": [
+        "that",
+        "when",
+        "which",
+        "since"
+      ],
+      "answer": "B",
+      "explanation": "判断关键：去掉 It was 后，10 o'clock when he came back home 不成完整句（缺主句谓语），说明不是强调句，而是 when 引导的定语从句修饰时间点 10 o'clock，意为「他十点回家的」。若改为 It was at 10 o'clock that he came back home. 才是强调句，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "When ____ about his research, he became quite enthusiastic.",
+      "aliases": [],
+      "options": [
+        "asking",
+        "asked",
+        "to ask",
+        "he asked"
+      ],
+      "answer": "B",
+      "explanation": "when 引导的状语从句主语与主句主语 he 一致，且含 be 动词（he was asked），可省略主语和 be，保留过去分词 asked（被动：他被问及研究）。asking 表主动；to ask 表目的；he asked 是主动语态，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I don't like coffee, and my sister doesn't ____.",
+      "aliases": [],
+      "options": [
+        "too",
+        "either",
+        "neither",
+        "also"
+      ],
+      "answer": "B",
+      "explanation": "否定句中的「也不」用 either，且置于句末：...and my sister doesn't either.。too/also 用于肯定句；neither 用于「Neither does my sister.」倒装结构，不能直接接在 doesn't 后，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The new policy is expected to ____ economic growth.",
+      "aliases": [],
+      "options": [
+        "facilitate",
+        "hinder",
+        "undermine",
+        "aggravate"
+      ],
+      "answer": "A",
+      "explanation": "facilitate「促进、便利」与 economic growth 搭配，且 is expected to 表预期正面效果；hinder（阻碍）、undermine（削弱）、aggravate（使恶化）均为负面动词，与「政策预期」的常规语境相反，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "His argument was ____ by the latest survey data.",
+      "aliases": [],
+      "options": [
+        "contradicted",
+        "corroborated",
+        "imposed",
+        "allocated"
+      ],
+      "answer": "B",
+      "explanation": "corroborate「证实、佐证」，与 by the latest survey data 搭配，指「论据得到最新调查数据佐证」。contradict（与……矛盾）虽语法可通，但按正向学术语境与词义辨析考点选 corroborated；impose（强加）、allocate（分配）不接 argument，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The two theories are difficult to ____.",
+      "aliases": [],
+      "options": [
+        "reconcile",
+        "replace",
+        "substitute",
+        "confirm"
+      ],
+      "answer": "A",
+      "explanation": "reconcile A with B / reconcile two things 表「调和、使一致」，句意「这两种理论难以调和」。replace 与 substitute 均表「替代」，需有替代对象；confirm 表「证实」，与 two theories 并列不搭，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The factors ____ the decline in sales are still under investigation.",
+      "aliases": [],
+      "options": [
+        "contributing to",
+        "resulting from",
+        "amounting to",
+        "consisting of"
+      ],
+      "answer": "A",
+      "explanation": "contribute to「促成、导致」，factors contributing to the decline 作后置定语，指「导致销量下滑的因素」。result from 表「由……产生」，因果方向相反（应是 The decline results from these factors）；amount to 总计；consist of 由……组成，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The report aims to ____ light on the causes of the phenomenon.",
+      "aliases": [],
+      "options": [
+        "shed",
+        "make",
+        "give",
+        "take"
+      ],
+      "answer": "A",
+      "explanation": "固定搭配 shed light on / throw light on 表「阐明、使清楚」，如 shed light on the causes「阐明原因」。make/take light on 不存在；give light on 非固定搭配，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The evidence is ____ to support such a bold conclusion.",
+      "aliases": [],
+      "options": [
+        "tenuous",
+        "robust",
+        "conclusive",
+        "ample"
+      ],
+      "answer": "A",
+      "explanation": "tenuous「站不住脚的、薄弱的」，与「不足以支持如此大胆的结论」语义一致；robust（稳健的）、conclusive（决定性的）、ample（充分的）均表证据充分，与「不能支持」矛盾，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The author's tone in the last paragraph can be described as ____.",
+      "aliases": [],
+      "options": [
+        "skeptical",
+        "indifferent",
+        "enthusiastic",
+        "objective"
+      ],
+      "answer": "A",
+      "explanation": "skeptical「怀疑的」，常由 however、doubt、questionable 等措辞体现；indifferent「漠不关心的」、enthusiastic「热情的」、objective「客观的」需有对应文本依据。题干设定为对结论持保留态度，故选 A。此类题必须回原文找语气词，不能凭印象。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The new regulation will ____ effect next month.",
+      "aliases": [],
+      "options": [
+        "take",
+        "come",
+        "put",
+        "bring"
+      ],
+      "answer": "A",
+      "explanation": "take effect 固定搭配「生效、起作用」，如 The law took effect in 2020.。come into effect 也可，但需加 into；put into effect 主语是人（实施）；bring into effect 同理，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "We should distinguish ____ facts ____ opinions.",
+      "aliases": [],
+      "options": [
+        "between;and",
+        "from;and",
+        "between;from",
+        "with;and"
+      ],
+      "answer": "A",
+      "explanation": "「区分 A 与 B」有两种标准表达：distinguish between A and B 或 distinguish A from B，不能混用为 between...from...。本句两空分别填 between 与 and，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The university offers a wide ____ of courses for exchange students.",
+      "aliases": [],
+      "options": [
+        "range",
+        "variety",
+        "number",
+        "amount"
+      ],
+      "answer": "A",
+      "explanation": "a wide range of「范围广泛的……」，可修饰可数复数 courses；a variety of 也可接复数，但常与 wide 搭配的是 range（a wide range of 为高频固定语块）；a number of 不与 wide 搭配；an amount of 修饰不可数，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which festival is traditionally associated with turkey and gratitude in the US?",
+      "aliases": [],
+      "options": [
+        "Christmas",
+        "Thanksgiving",
+        "Halloween",
+        "Easter"
+      ],
+      "answer": "B",
+      "explanation": "Thanksgiving（感恩节，美国 11 月第四个星期四）与传统食物火鸡（turkey）及感恩主题直接相关，源自早期移民与印第安人的丰收庆典。Christmas 常配圣诞树与礼物；Halloween 配南瓜灯与不给糖就捣蛋；Easter 配彩蛋与兔子，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Who wrote the play Hamlet?",
+      "aliases": [],
+      "options": [
+        "Charles Dickens",
+        "William Shakespeare",
+        "Jane Austen",
+        "George Orwell"
+      ],
+      "answer": "B",
+      "explanation": "《哈姆雷特》（Hamlet）是英国文艺复兴时期剧作家 William Shakespeare（莎士比亚）的四大悲剧之一，其余三部为 Othello、King Lear、Macbeth。Dickens 著 Oliver Twist、Great Expectations；Austen 著 Pride and Prejudice；Orwell 著 1984，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which of the following is a British English spelling?",
+      "aliases": [],
+      "options": [
+        "color",
+        "center",
+        "traveller",
+        "organize"
+      ],
+      "answer": "C",
+      "explanation": "英式英语保留双 l 的 traveller，并在 -our（colour）、-re（centre）、-ise（organise）上与美式不同。color、center、organize 均为美式拼写，故选 C。注意同一篇写作应保持英美拼写统一。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "In a cause-and-effect argument, \"correlation\" ____ \"causation\".",
+      "aliases": [],
+      "options": [
+        "is identical to",
+        "does not necessarily imply",
+        "always proves",
+        "is the opposite of"
+      ],
+      "answer": "B",
+      "explanation": "「相关性不必然意味着因果性」（correlation does not necessarily imply causation）是学术阅读与批判性思维的核心原则：两个变量同时变化可能由第三变量或巧合导致。is identical to（等同）、always proves（总证明）错误；is the opposite of（相反）也不对，故选 B。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "在虚拟语气中，if 从句省略 if 时，可把 were、had、should 提到主语前构成倒装，但否定词 not 要随之前置到主语前。",
+      "aliases": [],
+      "options": [],
+      "answer": "错",
+      "explanation": "错误。省略 if 的倒装只把 were / had / should 提到主语前，否定词 not 仍留在主语之后：Had he not been ill, he would have attended.（= If he had not been ill, ...），不能写成 Had not he been ill。这是正式书面语的高频易错点。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "英语中 although 和 but 可以同时出现在同一个句子里，以加强转折语气。",
+      "aliases": [],
+      "options": [],
+      "answer": "错",
+      "explanation": "错误。英语一个句子只能使用一个并列/从属连词表达转折：Although it was difficult, we succeeded. 或 It was difficult, but we succeeded.，不能说 Although it was difficult, but we succeeded.。同理 because 与 so 不可同句，这是中式英语的典型错误。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "在 It is high time we took action. 中，took 是过去式但表达的是「现在该做」的虚拟含义。",
+      "aliases": [],
+      "options": [],
+      "answer": "对",
+      "explanation": "正确。It is (high/about) time + 主语 + 过去式是虚拟语气固定句型，形式上用过去式，含义上表示「现在是该做某事的时候了」，常带「早该做却还没做」的催促意味，而非过去发生。同类：I'd rather you didn't smoke here. 也以过去式表现在/将来虚拟。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "在七选五中，若某选项以 \"This approach\" 开头，解题时最应关注什么？",
+      "aliases": [
+        "在七选五中若某选项以thisapproach开头解题时最应关注"
+      ],
+      "options": [
+        "选项里的生词",
+        "前文是否有可指代的对象",
+        "选项是否最长",
+        "是否含最高级"
+      ],
+      "answer": "B",
+      "explanation": "This approach 含指示词 This，要求前文必须存在可被指代的「某种方法/途径」，否则指代悬空。七选五的指代衔接线索（it、they、this、these、such）是强约束，应优先回前文核对指代对象与语义一致，而不是看选项长度或猜生词，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "语法填空：The ____ (accurate) of the data was questioned by reviewers.",
+      "aliases": [],
+      "options": [
+        "accurate",
+        "accuracy",
+        "accurately",
+        "inaccurate"
+      ],
+      "answer": "B",
+      "explanation": "空格前有定冠词 The、后接 of the data，需填名词作主语；accurate（形容词）的名词形式是 accuracy（准确性）。accurately 是副词；inaccurate 是反义形容词且词性不符。注意定冠词 + 名词 + of 是高频结构，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "语法填空：The measurements ____ (take) before the device was calibrated.",
+      "aliases": [],
+      "options": [
+        "take",
+        "took",
+        "were taken",
+        "had been taken"
+      ],
+      "answer": "D",
+      "explanation": "「测量」发生在「设备校准」之前（过去的过去），且 measurements 是 take 的承受者，故用过去完成时被动 had been taken。were taken 只表过去，不体现先后；took 主动；take 原形，故选 D。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Walking through the archives, ____.",
+      "aliases": [],
+      "options": [
+        "the old letter was discovered",
+        "I discovered the old letter",
+        "the old letter caught my eye",
+        "no documents were found"
+      ],
+      "answer": "B",
+      "explanation": "Walking through the archives 的逻辑主语必须是「能走进档案室的人」，只有 I 满足；A、C 让 the old letter 作主语，构成悬垂修饰语（dangling modifier）；D 中 no documents 也不能「走路」。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ more time, the researchers would have completed the survey.",
+      "aliases": [],
+      "options": [
+        "Given",
+        "Giving",
+        "To give",
+        "Having given"
+      ],
+      "answer": "A",
+      "explanation": "主句 would have completed 表明与过去事实相反；researchers 与 give 是被动关系（「被给予」更多时间），故用过去分词 Given 构成含蓄条件，= If they had been given more time。Giving 表主动；To give 表目的；Having given 表主动先于谓语，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Young ____ he is, he has already published three papers.",
+      "aliases": [],
+      "options": [
+        "but",
+        "although",
+        "as",
+        "because"
+      ],
+      "answer": "C",
+      "explanation": "「表语/状语 + as/though + 主语 + 谓语」构成让步倒装：Young as he is = Although he is young。although 一般不能用于这种倒装前置；but 不能与让步从句同句；because 表原因与语义相反，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The data suggest that the two variables are strongly correlated; ____, causation cannot be inferred.",
+      "aliases": [],
+      "options": [
+        "therefore",
+        "moreover",
+        "however",
+        "consequently"
+      ],
+      "answer": "C",
+      "explanation": "前半句「强相关」与后半句「不能推出因果」构成转折，用 however。therefore、consequently 表结果；moreover 表递进，均不合逻辑。学术写作中 however 是标志性的转折路标词，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The committee's decision ____ the project was widely criticized.",
+      "aliases": [],
+      "options": [
+        "to postpone",
+        "postponing",
+        "postponed",
+        "postpone"
+      ],
+      "answer": "A",
+      "explanation": "decision 后常接不定式作同位语说明决定内容：decision to postpone the project（推迟该项目的决定）。decision 不接 doing；postponed 过去分词与 decision 被动关系不符；postpone 原形不接名词后，故选 A。同类：ability to do、attempt to do、plan to do。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The evidence is now available ____ links the two phenomena.",
+      "aliases": [],
+      "options": [
+        "what",
+        "that",
+        "which one",
+        "it"
+      ],
+      "answer": "B",
+      "explanation": "先行词 evidence 与同位/定语从句 that links the two phenomena 被谓语 is now available 分隔；从句缺主语且指物，用 that（或 which）。what 不引导定语从句；which one 不作关系词；it 不能连接从句，故选 B。阅读时要能识别这种「先行词与关系从句被分隔」的结构。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "I intended to attend the seminar, but I ____.",
+      "aliases": [],
+      "options": [
+        "didn't",
+        "didn't do",
+        "didn't do so",
+        "not"
+      ],
+      "answer": "A",
+      "explanation": "并列句中省略与前文重复的谓语部分，只保留助动词：I intended to attend..., but I didn't (attend the seminar).。didn't do / didn't do so 虽在某些语境可用，但 do so 替代「动作 + 宾语」时须前动词为实义动词且形式一致，本句前为 intended to attend，直接用 didn't 最简且最规范；not 不能独立作谓语，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The findings, ____ in the Journal of Linguistics, have sparked debate.",
+      "aliases": [],
+      "options": [
+        "published",
+        "publishing",
+        "to publish",
+        "being published"
+      ],
+      "answer": "A",
+      "explanation": "主语 The findings 与 publish 是被动关系（成果「被发表」），且发表已完成，用过去分词 published 作非限制性后置定语，等于 which were published...。publishing 主动；to publish 表将来主动；being published 表正在被发表，与 have sparked 的完成语境不符，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The project requires ____ funding before it can proceed.",
+      "aliases": [],
+      "options": [
+        "a great deal of",
+        "a great many",
+        "a number of",
+        "dozens of"
+      ],
+      "answer": "A",
+      "explanation": "funding（资金）是不可数名词，须用修饰不可数的 a great deal of。a great many、a number of、dozens of 均修饰可数名词复数，故选 A。同类修饰不可数：a large amount of、much、plenty of。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The number of participants ____ from 50 to 120 last year.",
+      "aliases": [],
+      "options": [
+        "increase",
+        "increased",
+        "have increased",
+        "were increased"
+      ],
+      "answer": "B",
+      "explanation": "the number of + 复数名词（……的数量）作主语时谓语用单数；last year 表过去，故用 increased。a number of（许多）才接复数谓语；increase 原形时态不符；were increased 被动且复数，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Neither the methodology nor the conclusions ____ convincing.",
+      "aliases": [],
+      "options": [
+        "is",
+        "are",
+        "was",
+        "be"
+      ],
+      "answer": "B",
+      "explanation": "neither...nor 连接主语遵循就近原则，与最近的 the conclusions（复数）一致；陈述一般性评价用现在时 are。若改为 Neither the conclusions nor the methodology，则用 is，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "____ the fact that the sample was small, the results are noteworthy.",
+      "aliases": [],
+      "options": [
+        "Although",
+        "Despite",
+        "However",
+        "Because"
+      ],
+      "answer": "B",
+      "explanation": "空后是名词短语 the fact that...（含同位语从句），需要介词 Despite / In spite of 引导让步；Although、However 是连词，须接完整从句（Although the sample was small）；Because 表原因且为连词，故选 B。这是「介词 + 名词 vs 连词 + 从句」的经典考点。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The more carefully you read the abstract, ____ you will understand the main argument.",
+      "aliases": [],
+      "options": [
+        "the better",
+        "better",
+        "the best",
+        "more better"
+      ],
+      "answer": "A",
+      "explanation": "「The + 比较级..., the + 比较级...」表「越……越……」，后半句同样须带 the 且用比较级：...the better you will understand...。B 缺 the，C 是最高级，D 双重比较级错误，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "She speaks English ____ she were a native speaker.",
+      "aliases": [],
+      "options": [
+        "as if",
+        "as long as",
+        "even though",
+        "in case"
+      ],
+      "answer": "A",
+      "explanation": "as if + 主语 + 过去式（she were）表示与现在事实不符的假设「仿佛她是母语者」，用虚拟语气。even though 接真实让步；as long as 表条件「只要」；in case 表「以防」，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which sentence is grammatically well-formed?",
+      "aliases": [],
+      "options": [
+        "The data is collected by a team of researchers, and then they analyzed it.",
+        "The data were collected by a team of researchers, and then analyzed statistically.",
+        "Because the sample was too small, so the results were inconclusive.",
+        "The article discusses about the impact of social media."
+      ],
+      "answer": "B",
+      "explanation": "A 前后时态与指代混乱（is collected 与 analyzed）；C 同时用 Because 与 so（双连词错误）；D discuss 是及物动词，不加 about（应 discusses the impact）；B 用 were collected 与 analyzed statistically 并列，被动一致、语义清晰，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The new evidence ____ the hypothesis that sleep consolidates memory.",
+      "aliases": [],
+      "options": [
+        "corroborates",
+        "contradicts",
+        "undermines",
+        "dispenses"
+      ],
+      "answer": "A",
+      "explanation": "corroborate「佐证、证实」，与 hypothesis 搭配表「新证据支持该假设」；contradict 与 undermine 均表反驳/削弱，语义相反；dispense（分发、免除）不与 hypothesis 搭配，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The policy may ____ unintended consequences in rural areas.",
+      "aliases": [],
+      "options": [
+        "yield",
+        "abide",
+        "deduce",
+        "reconcile"
+      ],
+      "answer": "A",
+      "explanation": "yield 作及物动词表「产生（结果、收益）」，yield unintended consequences「产生意外后果」是地道学术搭配；abide（遵守，abide by）、deduce（推断）、reconcile（调和）均不接 consequences，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The two accounts of the event are difficult to ____.",
+      "aliases": [],
+      "options": [
+        "reconcile",
+        "substitute",
+        "allocate",
+        "impose"
+      ],
+      "answer": "A",
+      "explanation": "reconcile「调和、使一致」，reconcile two accounts 指「两种说法难以对得上/调和」。substitute（替代）、allocate（分配）、impose（强加）均不合「两种叙述」的语义关系，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The study found a significant ____ between income and educational attainment.",
+      "aliases": [],
+      "options": [
+        "correlation",
+        "causation",
+        "criterion",
+        "premise"
+      ],
+      "answer": "A",
+      "explanation": "correlation「相关性」，搭配 between A and B，且 found a significant correlation 是高频学术表述；causation（因果关系）不能仅由一项相关研究「发现」，且通常不搭 between；criterion（标准）、premise（前提）不合语境，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The word \"biography\" contains the Greek root \"graph\", meaning ____.",
+      "aliases": [],
+      "options": [
+        "life",
+        "write",
+        "earth",
+        "time"
+      ],
+      "answer": "B",
+      "explanation": "graph = write（写）：biography（传记，bio 生命 + graph 书写）、autograph（亲笔签名）、geography（地理）均含此词根。life 对应 bio、earth 对应 geo、time 对应 chron，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The word \"incredible\" is formed with the prefix \"in-\", which means ____.",
+      "aliases": [],
+      "options": [
+        "again",
+        "not",
+        "before",
+        "between"
+      ],
+      "answer": "B",
+      "explanation": "in-（在 b/m/p 前变 im-，在 l 前变 il-，在 r 前变 ir-）表否定「不、非」：incredible（难以置信的）、impossible、illegal、irregular。again 对应 re-、before 对应 pre-、between 对应 inter-，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "From the underlined sentence \"The results imply a shift in policy\", we can ____ that the author believes policy has changed.",
+      "aliases": [],
+      "options": [
+        "imply",
+        "infer",
+        "refer",
+        "confer"
+      ],
+      "answer": "B",
+      "explanation": "imply 是「（文本/说话人）暗示」，主语常为 results/statement；infer 是「（读者）从……推断出」，主语为研究者/读者，搭配 infer ... from ...。题干主语 we 是读者，故用 infer，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The committee is ____ of five professors and two students.",
+      "aliases": [],
+      "options": [
+        "comprised",
+        "composed",
+        "consisted",
+        "constituted"
+      ],
+      "answer": "B",
+      "explanation": "be composed of「由……组成」为标准搭配；comprise 表「整体包含各部分」时不用 comprised of（应说 The committee comprises five professors...）；consist of 无被动（不能 is consisted of）；constitute 表「构成」且主语为部分（Five professors constitute the committee.），故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "In academic writing, \"may suggest\" is an example of ____.",
+      "aliases": [],
+      "options": [
+        "boosting",
+        "hedging",
+        "nominalization",
+        "paraphrasing"
+      ],
+      "answer": "B",
+      "explanation": "hedging（缓和/模糊限制语）用 may、might、seem to、suggest 等降低断言强度，把结论限定在证据支持范围内；boosting（强化）用 clearly、demonstrate、undoubtedly；nominalization 是名词化；paraphrasing 是改述，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which pair best illustrates formal vs informal register?",
+      "aliases": [],
+      "options": [
+        "commence / begin",
+        "begin / start",
+        "start / kick off",
+        "kick off / commence"
+      ],
+      "answer": "A",
+      "explanation": "commence 属正式书面语（法律、学术），begin 为中性通用语，二者构成「正式 vs 中性」的语域对照；kick off 是口语/新闻标题式表达。选项中只有 commence / begin 明确体现正式与一般的层级差异，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "When you read a journal article only to locate a specific statistic, the appropriate strategy is ____.",
+      "aliases": [],
+      "options": [
+        "skimming",
+        "scanning",
+        "intensive reading",
+        "critical reading"
+      ],
+      "answer": "B",
+      "explanation": "scanning（查读）指带特定目标（数字、人名、年份、术语）快速扫视定位；skimming（略读）抓主旨大意；intensive reading（精读）逐句深究；critical reading（批判性阅读）评估论证与证据。题干「定位某一具体数据」对应 scanning，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "In an IMRaD paper, where are the data and statistical results normally presented?",
+      "aliases": [],
+      "options": [
+        "Introduction",
+        "Methods",
+        "Results",
+        "Discussion"
+      ],
+      "answer": "C",
+      "explanation": "IMRaD 中 Results 部分客观呈现数据、图表与统计结果，不掺杂解释与推论；Introduction 提背景与问题，Methods 交代研究设计与过程，Discussion 解释结果意义、比较既有研究与指出局限。故数据结果在 Results，选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which of the following is an example of paraphrasing rather than direct quotation?",
+      "aliases": [],
+      "options": [
+        "Copying a sentence verbatim with quotation marks",
+        "Restating an author's idea in your own wording and citing the source",
+        "Summarizing only the first paragraph without citation",
+        "Translating a source into Chinese without acknowledgement"
+      ],
+      "answer": "B",
+      "explanation": "paraphrase（转述）是用自己的句式与措辞完整重述原意并注明出处，既不照抄也不歪曲。A 是直接引语 quotation；C 漏引且只取局部；D 未注明的翻译同样构成抄袭，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which statement best expresses the relationship between correlation and causation?",
+      "aliases": [],
+      "options": [
+        "Correlation always proves causation",
+        "Causation is impossible without correlation",
+        "Correlation alone does not establish causation",
+        "Correlation and causation are synonyms"
+      ],
+      "answer": "C",
+      "explanation": "「相关不等于因果」是批判性阅读与实证研究的基本准则：两变量共变可能源自第三变量（混杂因素）、反向因果或巧合；确立因果需控制变量、时间先后与机制证据。A 把相关当因果；B 过于绝对（如干预研究可产生因果但样本中未必呈简单相关）；D 混同概念，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "A well-written thesis statement should be ____.",
+      "aliases": [],
+      "options": [
+        "broad enough to cover every possible topic",
+        "a specific, arguable claim guiding the whole essay",
+        "a list of the sources you will cite",
+        "an objective description of the topic with no stance"
+      ],
+      "answer": "B",
+      "explanation": "thesis statement 应具体（specific）、可论证（arguable）、能统摄全文论证路径，而非泛泛话题描述、文献清单或纯事实陈述。过于宽泛（A）无法展开；无立场（D）不成论点，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "In translating \"The experiment was conducted in 2020\" into Chinese, the passive voice is usually ____.",
+      "aliases": [],
+      "options": [
+        "kept as \"被进行\"",
+        "converted into an active or subjectless Chinese clause",
+        "rendered word for word",
+        "deleted entirely"
+      ],
+      "answer": "B",
+      "explanation": "英语科技文体常用被动以显客观，而汉语更倾向主动或无主句：「2020 年进行了该实验」或「实验于 2020 年开展」，生硬保留「被进行」不符合汉语习惯。翻译转换（词类、语态、语序）须以目标语自然度为依据，但不能删掉「时间/动作」信息，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "A translator renders \"as poor as a church mouse\" as \"一贫如洗\". This strategy is ____.",
+      "aliases": [],
+      "options": [
+        "literal translation",
+        "free/idiomatic translation",
+        "transliteration",
+        "calque"
+      ],
+      "answer": "B",
+      "explanation": "保留原比喻直译成「像教堂老鼠一样穷」会让中文读者费解；改用目标语中功能对等的成语「一贫如洗」属意译/地道化翻译（free/idiomatic translation）。音译（transliteration）用于专名，借译（calque）是逐成分直译，均不合，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Citing a source in APA style typically uses ____.",
+      "aliases": [],
+      "options": [
+        "author-page, e.g. (Smith 23)",
+        "author-year, e.g. (Smith, 2020)",
+        "footnote numbers only",
+        "title-page format"
+      ],
+      "answer": "B",
+      "explanation": "APA 格式采用「作者-年份」括注，如 (Smith, 2020)，文末附 References；MLA 采用「作者-页码」如 (Smith 23)；Chicago 注释体可用脚注；GB/T 7714 用顺序编码制 [1]。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which branch of linguistics studies the sound system and rules of a language?",
+      "aliases": [],
+      "options": [
+        "phonetics",
+        "phonology",
+        "morphology",
+        "pragmatics"
+      ],
+      "answer": "B",
+      "explanation": "phonology（音系学）研究语音的系统组织与规则（音位、最小对立对、音系过程）；phonetics（语音学）研究语音的物理与生理属性；morphology 研究词的内部结构；pragmatics 研究语境中的意义，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The pair \"pin\" and \"bin\" demonstrates that /p/ and /b/ are distinct ____.",
+      "aliases": [],
+      "options": [
+        "allophones",
+        "phonemes",
+        "morphemes",
+        "syllables"
+      ],
+      "answer": "B",
+      "explanation": "pin 与 bin 仅首音不同且词义不同，构成最小对立对（minimal pair），证明 /p/ 与 /b/ 是能区别意义的不同音位（phonemes）。allophones 是同一音位在不同语境中的变体，不区别词义；morpheme 是词素；syllable 是音节，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The word \"unhappiness\" contains three ____: un-, happy, and -ness.",
+      "aliases": [],
+      "options": [
+        "phonemes",
+        "morphemes",
+        "syllables",
+        "clauses"
+      ],
+      "answer": "B",
+      "explanation": "morpheme（词素）是携带意义或语法功能的最小单位：un-（否定前缀，黏着词素）、happy（自由词素/词根）、-ness（名词后缀，黏着词素），共三个词素。unhappiness 有三个音节（un-hap-pi-ness 实际四音节？注意：unhappiness 读 /ʌnˈhæpinəs/ 为四个音节），故音节不是三；phoneme 是音素，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "According to Grice's Cooperative Principle, deliberately violating the maxim of relevance typically produces ____.",
+      "aliases": [],
+      "options": [
+        "a speech act",
+        "a conversational implicature",
+        "a phonological rule",
+        "a morphological change"
+      ],
+      "answer": "B",
+      "explanation": "Grice 合作原则含质、量、关系、方式四准则；故意违反某准则（如答非所问）正是产生会话含义（conversational implicature）的机制，听者据此推导言外之意。speech act 属言语行为理论；音系与形态规则属其他层面，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "In Halliday's terms, the sentence \"The committee approved the proposal\" has \"The committee\" as ____.",
+      "aliases": [],
+      "options": [
+        "the predicate",
+        "the subject",
+        "the complement",
+        "the adjunct"
+      ],
+      "answer": "B",
+      "explanation": "主语（Subject）是句子陈述的对象、谓语之前的核心名词短语；approved the proposal 是谓语（Predicative/Predicate 含动词与宾语），the proposal 是宾语/补语成分。按功能语法视角，The committee 承担主语功能，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "\"Rose\" is a ____ of \"flower\".",
+      "aliases": [],
+      "options": [
+        "synonym",
+        "antonym",
+        "hyponym",
+        "homonym"
+      ],
+      "answer": "C",
+      "explanation": "上下义关系（hyponymy）中，下义词（hyponym）「rose 玫瑰」是上义词（superordinate）「flower 花」的一种。synonym 同义词；antonym 反义词；homonym 同音/同形异义词，故选 C。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which theory holds that learners build an evolving system between their native and target language?",
+      "aliases": [],
+      "options": [
+        "Input Hypothesis",
+        "Interlanguage Theory",
+        "Universal Grammar",
+        "Skopos Theory"
+      ],
+      "answer": "B",
+      "explanation": "中介语理论（Interlanguage，Selinker）认为学习者构建的是一个介于母语与目标语之间、随输入与反馈不断重组的动态语法系统，并可能出现石化（fossilization）。Krashen 输入假说强调 i+1 可理解输入；UG 属乔姆斯基先天语法；Skopos 属翻译目的论，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The Great Vowel Shift refers to a major change in ____.",
+      "aliases": [],
+      "options": [
+        "English spelling",
+        "English vowel pronunciation",
+        "English vocabulary size",
+        "English syntax"
+      ],
+      "answer": "B",
+      "explanation": "元音大推移（Great Vowel Shift，约 1400–1700）是英语史上长元音系统性高化/双元音化的语音演变，如 name 的 /aː/→/eɪ/、bite 的 /iː/→/aɪ/，而拼写大多保留，造成现代英语拼写与读音脱节。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "A corpus is best described as ____.",
+      "aliases": [],
+      "options": [
+        "a single literary text",
+        "a large machine-readable collection of authentic texts",
+        "a grammar textbook",
+        "a dictionary of phonetics"
+      ],
+      "answer": "B",
+      "explanation": "语料库（corpus）是为特定研究目的 assembled 的大规模机器可读真实文本集合（如 COCA、BNC），可用于词频、搭配、语义韵与语体分析，强调真实性与可检索性。它不是单篇文本、语法书或音标词典，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Who is the author of \"Pride and Prejudice\"?",
+      "aliases": [],
+      "options": [
+        "Charles Dickens",
+        "Jane Austen",
+        "Virginia Woolf",
+        "Thomas Hardy"
+      ],
+      "answer": "B",
+      "explanation": "《傲慢与偏见》（Pride and Prejudice, 1813）是英国维多利亚时代前夕女作家 Jane Austen（简·奥斯汀）的代表作，以伊丽莎白与达西的爱情讽刺当时婚姻与阶级观念。Dickens 著 Oliver Twist、Great Expectations；Woolf 著 Mrs Dalloway；Hardy 著 Tess，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which work is associated with the stream-of-consciousness technique?",
+      "aliases": [],
+      "options": [
+        "The Old Man and the Sea",
+        "Mrs Dalloway",
+        "Great Expectations",
+        "The Adventures of Tom Sawyer"
+      ],
+      "answer": "B",
+      "explanation": "Virginia Woolf（弗吉尼亚·伍尔夫）的 Mrs Dalloway（《达洛维夫人》）与 James Joyce 的 Ulysses 是意识流（stream of consciousness）文学的经典，通过人物内心跳跃的感知、记忆与联想推进叙事。其余为现实主义或简洁叙事作品，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "The literary term \"foreshadowing\" refers to ____.",
+      "aliases": [],
+      "options": [
+        "a hint of what will happen later in the plot",
+        "a character's internal conflict",
+        "the final resolution of the plot",
+        "the physical setting of the story"
+      ],
+      "answer": "A",
+      "explanation": "foreshadowing（伏笔/预示）是作者在前文埋下暗示后续情节的线索（如契诃夫「第一幕墙上挂枪，最后一幕枪必须响」）。B 是内心冲突；C 是结局（denouement/resolution）；D 是背景（setting），故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which movement emphasized emotion, imagination, and nature in reaction to industrialisation?",
+      "aliases": [],
+      "options": [
+        "Neoclassicism",
+        "Romanticism",
+        "Realism",
+        "Modernism"
+      ],
+      "answer": "B",
+      "explanation": "Romanticism（浪漫主义，约 1798–1832）以华兹华斯、柯勒律治、拜伦、雪莱、济慈为代表，反对新古典主义的理性与工业化的机械，强调情感、想象、个体与自然。Neoclassicism 重理性与规范；Realism 重社会写实；Modernism 重形式实验与内心，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Emerson and Thoreau are key figures of ____.",
+      "aliases": [],
+      "options": [
+        "Puritanism",
+        "Transcendentalism",
+        "Naturalism",
+        "Postmodernism"
+      ],
+      "answer": "B",
+      "explanation": "爱默生（Ralph Waldo Emerson）与梭罗（Henry David Thoreau，《瓦尔登湖》）是美国超验主义（Transcendentalism）代表，主张直觉与个体精神高于经验与制度化宗教，推崇自然与自助（Self-Reliance）。Puritanism 是清教主义；Naturalism 是自然主义；Postmodernism 是后现代主义，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "A Shakespearean sonnet consists of ____.",
+      "aliases": [],
+      "options": [
+        "14 lines in ABAB CDCD EFEF GG",
+        "14 lines in ABBAABBA CDECDE",
+        "12 lines in three quatrains",
+        "16 lines with a recurring refrain"
+      ],
+      "answer": "A",
+      "explanation": "莎士比亚体十四行诗（Shakespearean/English sonnet）由 3 个四行节 + 1 个对句组成，共 14 行，韵式 ABAB CDCD EFEF GG，末对句常点题或反转；彼特拉克体（Petrarchan）为 ABBAABBA CDECDE（八行节 + 六行节），故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Yan Fu's famous three criteria for translation are ____.",
+      "aliases": [],
+      "options": [
+        "faithfulness, expressiveness, elegance",
+        "accuracy, fluency, beauty",
+        "literal, free, equivalent",
+        "form, sense, spirit"
+      ],
+      "answer": "A",
+      "explanation": "严复在《天演论·译例言》中提出「译事三难：信、达、雅」，对应 faithfulness（忠实原文）、expressiveness（通顺达意）、elegance（文辞典雅），是中国近代译论的奠基命题。傅雷后来提出「神似」、钱钟书提出「化境」，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Nida's \"dynamic equivalence\" mainly emphasizes ____.",
+      "aliases": [],
+      "options": [
+        "word-for-word correspondence",
+        "similarity of the target reader's response",
+        "preserving original sentence order",
+        "transliterating all proper nouns"
+      ],
+      "answer": "B",
+      "explanation": "奈达（Eugene Nida）的动态/功能对等（dynamic/functional equivalence）主张译文读者对译文的反应应与原文读者对原文的反应大体相近，而非追求字面对应或语序一致；形式对等（formal equivalence）才侧重逐字与结构对应，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Skopos theory holds that translation strategy is primarily determined by ____.",
+      "aliases": [],
+      "options": [
+        "the source text's literal form",
+        "the translation's intended purpose",
+        "the translator's preference",
+        "the original author's biography"
+      ],
+      "answer": "B",
+      "explanation": "目的论（Skopos Theory，Vermeer / Reiss）中 Skopos 希腊语意为「目的」，核心命题是「目的决定手段」：译文的交际目的与目标受众决定采用的翻译策略，忠实于原文从属于功能适当（functionalism），故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "In Hall's framework, a culture where much meaning is carried by context and implicit shared knowledge is called ____.",
+      "aliases": [],
+      "options": [
+        "low-context",
+        "high-context",
+        "monochronic",
+        "individualistic"
+      ],
+      "answer": "B",
+      "explanation": "Hall 的高语境文化（high-context）中，信息大量依赖语境、关系与内隐共识，沟通含蓄、重言外之意（如中国、日本、中东）；低语境文化（low-context）靠明确语言编码传达信息（如美国、德国）。monochronic 是单时制时间观；individualistic 属 Hofstede 维度，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Hofstede's dimension that measures the degree to which less powerful members accept unequal power distribution is ____.",
+      "aliases": [],
+      "options": [
+        "Uncertainty Avoidance",
+        "Power Distance",
+        "Individualism",
+        "Long-Term Orientation"
+      ],
+      "answer": "B",
+      "explanation": "权力距离（Power Distance）衡量权力不等分配在组织或社会中被接受的程度；不确定性规避（UA）衡量对模糊与风险的容忍；个人主义衡量个体与群体联结；长期取向考量延迟满足与长远规划，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "In Brown and Levinson's theory, a request that restricts the hearer's freedom of action is typically a threat to ____.",
+      "aliases": [],
+      "options": [
+        "positive face",
+        "negative face",
+        "linguistic competence",
+        "social deixis"
+      ],
+      "answer": "B",
+      "explanation": "消极面子（negative face）指个体希望行动不受妨碍、自由不被侵犯的需求；请求、命令等限制对方行动自由的行为属消极面子威胁行为（FTA），因此常用间接、缓和与给选择权的消极礼貌策略。积极面子指希望被认可与接纳，故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Edward Said's \"Orientalism\" primarily critiques ____.",
+      "aliases": [],
+      "options": [
+        "the study of Asian languages",
+        "the West's discursive construction of the \"Orient\" in relation to colonial power",
+        "the decline of English literature",
+        "a theory of translation equivalence"
+      ],
+      "answer": "B",
+      "explanation": "萨义德《东方主义》借福柯话语理论批判西方近代通过学术、文学与殖民权力建构出「东方」这一被凝视、被本质化的他者形象，从而服务于殖民支配，而非客观知识。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which feature best distinguishes English hypotaxis from Chinese parataxis?",
+      "aliases": [],
+      "options": [
+        "English relies more on explicit connectives and subordination",
+        "English has no verbs",
+        "Chinese cannot use conjunctions",
+        "Chinese always uses passive voice"
+      ],
+      "answer": "A",
+      "explanation": "英语重形合（hypotaxis），靠连词、关系词、介词与形态标记显性组织层级关系；汉语重意合（parataxis），更多依赖语义与语序意会，连接词常隐含。B、C、D 均为错误绝对化表述，故选 A。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "Which of the following is unique to CET-6 compared with the typical CET-4 vocabulary requirement?",
+      "aliases": [],
+      "options": [
+        "About 4,500 words",
+        "About 6,000 words",
+        "About 3,500 words",
+        "About 13,000 words"
+      ],
+      "answer": "B",
+      "explanation": "四级要求约 4500 词，六级约 6000 词；3500 是高中课标词量，13000 约为英语专业八级词量。故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "In Chinese postgraduate English (English I), the translation section typically asks candidates to ____.",
+      "aliases": [],
+      "options": [
+        "translate a Chinese paragraph into English",
+        "translate five underlined long English sentences into Chinese",
+        "write an English summary of a Chinese text",
+        "translate a business contract"
+      ],
+      "answer": "B",
+      "explanation": "考研英语（一）翻译为从一篇约 400 词英文文章中挑出 5 个划线长句（每句约 30 词）译成汉语，共 10 分，按语义单元踩点给分；英语（二）才是译一段约 150 词英文段落（15 分），故选 B。"
+    },
+    {
+      "type": "C",
+      "typeName": "单选题",
+      "stem": "In IELTS Academic Writing Task 1, candidates are expected to ____.",
+      "aliases": [],
+      "options": [
+        "write an argumentative essay of at least 250 words",
+        "describe visual data or a diagram in at least 150 words, including an overview",
+        "write a letter of complaint",
+        "translate a Chinese chart into English"
+      ],
+      "answer": "B",
+      "explanation": "雅思学术类 Task 1 要求至少 150 词，描述图表（柱状、折线、饼图、表格）或流程图/地图，须包含 overview（总体趋势概述）与关键数据对比；Task 2 才是 250 词议论文；书信属 General Training Task 1，故选 B。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "在考研英语（一）中，只要把划线长句的整体意思译出即可，不需要逐点对应语义单元，因为阅卷只按整体通顺给分。",
+      "aliases": [],
+      "options": [],
+      "answer": "错",
+      "explanation": "错误。考研英一翻译采用「踩点给分」：每句拆成 2–4 个语义单元，准确译出各单元分别得分，整体通顺另计。漏译关键信息（如定语从句、插入语、代词所指、专业术语）会直接扣对应分值，因此必须逐层拆解、逐点落实，不能只顾大意。"
+    },
+    {
+      "type": "J",
+      "typeName": "判断题",
+      "stem": "语用学（pragmatics）研究的是脱离语境的字面真值意义，而语义学（semantics）研究语境中的说话人意图。",
+      "aliases": [],
+      "options": [],
+      "answer": "错",
+      "explanation": "错误。两者恰好相反：语义学（semantics）研究语言表达式脱离具体语境的字面意义、涵义与真值条件；语用学（pragmatics）研究特定语境中说话人的真实意图、会话含义、言语行为与礼貌策略。题干把两个学科的定义对调了。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列哪些词属于不可数名词？",
+      "aliases": [],
+      "options": [
+        "advice",
+        "information",
+        "homework",
+        "furniture"
+      ],
+      "answer": "ABCD",
+      "explanation": "advice（建议）、information（信息）、homework（作业）、furniture（家具）在英语中全部是不可数名词，不能直接加 -s 或与 a/an 连用，需借助量词如 a piece of advice、a piece of furniture。故选 ABCD。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列哪几个句子使用了现在完成时？",
+      "aliases": [],
+      "options": [
+        "I have finished the report.",
+        "She has lived here for five years.",
+        "They went to London last week.",
+        "The problem has been solved."
+      ],
+      "answer": "ABD",
+      "explanation": "现在完成时结构为 have/has + 过去分词：A have finished、B has lived、D has been solved（现在完成时被动）均是；C went 是一般过去时，且 last week 是典型过去时间点，不能与完成时连用。故选 ABD。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列引导词中，哪些可以引导定语从句？",
+      "aliases": [],
+      "options": [
+        "that",
+        "which",
+        "whose",
+        "what"
+      ],
+      "answer": "ABC",
+      "explanation": "that、which、whose 都是定语从句的关系词（whose 表所属，作定语）；what 不能引导定语从句，它引导名词性从句且自带先行语义（= the thing that），前面不能有先行名词。故选 ABC。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列哪些情况会触发部分倒装？",
+      "aliases": [],
+      "options": [
+        "Never before seen such a sight.",
+        "Only then did I realize the truth.",
+        "Not only did he come but he also helped.",
+        "Here comes the bus."
+      ],
+      "answer": "ABC",
+      "explanation": "A 否定词 Never before 置句首部分倒装（此处省略助动词形式，完整为 Never before had I seen...）；B only + 状语置句首部分倒装；C Not only 置句首所在分句部分倒装；D Here + 名词主语用完全倒装（整个谓语 comes 提到主语前），不是部分倒装。故选 ABC。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列关于虚拟语气的表述，哪些是正确的？",
+      "aliases": [],
+      "options": [
+        "与现在相反时 if 从句 be 动词用 were",
+        "与过去相反时主句用 would have done",
+        "省略 if 时可将 had/were/should 提前",
+        "suggest 表「暗示」时从句用 should do"
+      ],
+      "answer": "ABC",
+      "explanation": "A、B、C 均为虚拟语气标准规则；D 错误：suggest 表「建议、要求」时从句用 (should) do，但表「表明、暗示」时用陈述语气，如 His pale face suggests that he is ill.。故选 ABC。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列哪些短语中的 to 是介词、后接动名词 doing？",
+      "aliases": [],
+      "options": [
+        "look forward to seeing you",
+        "be used to getting up early",
+        "want to go home",
+        "give up smoking"
+      ],
+      "answer": "ABD",
+      "explanation": "look forward to、be used to（习惯于）中的 to 是介词，后接 doing；give up 后接 doing；而 want to go 中的 to 是不定式标志，后接动词原形 go。故选 ABD。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列哪些词根与「看」或「听」有关？",
+      "aliases": [],
+      "options": [
+        "spect",
+        "vis",
+        "aud",
+        "port"
+      ],
+      "answer": "ABC",
+      "explanation": "spect/spic = look（看，inspect、respect）、vis/vid = see（看，vision、revise）、aud = hear（听，audience、audible）；port = carry（搬运，import、transport），与「看/听」无关。故选 ABC。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列哪些属于英国浪漫主义诗人？",
+      "aliases": [],
+      "options": [
+        "William Wordsworth",
+        "Samuel Taylor Coleridge",
+        "John Keats",
+        "Jonathan Swift"
+      ],
+      "answer": "ABC",
+      "explanation": "华兹华斯、柯勒律治、济慈（以及拜伦、雪莱）是英国浪漫主义代表；Jonathan Swift（乔纳森·斯威夫特，《格列佛游记》）属启蒙时代/新古典主义讽刺作家，故选 ABC。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列关于英汉翻译的表述，哪些正确？",
+      "aliases": [],
+      "options": [
+        "英语重形合、汉语重意合",
+        "英语多树状嵌套、汉语多竹状铺排",
+        "英语常用被动、汉语常转主动或无主句",
+        "汉译英时可随意增补原文没有的观点"
+      ],
+      "answer": "ABC",
+      "explanation": "A、B、C 准确概括了英汉在形合/意合、句法结构与语态上的差异；D 错误，翻译须忠实原意，增译只补语法或语境必需成分，不能擅自添加原文没有的观点。故选 ABC。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "Grice 合作原则包括哪些准则？",
+      "aliases": [],
+      "options": [
+        "质的准则",
+        "量的准则",
+        "关系准则",
+        "方式准则"
+      ],
+      "answer": "ABCD",
+      "explanation": "Grice 合作原则（Cooperative Principle）含四条准则：质（不说假话、不说无据之言）、量（信息不多不少）、关系（切题）、方式（清晰、简洁、避免歧义）。故意违反某条准则会产生会话含义。故选 ABCD。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列哪些属于 Hofstede 文化维度？",
+      "aliases": [],
+      "options": [
+        "权力距离",
+        "个人主义与集体主义",
+        "不确定性规避",
+        "高语境与低语境"
+      ],
+      "answer": "ABC",
+      "explanation": "权力距离、个人主义/集体主义、不确定性规避均属 Hofstede 维度（另有男性化/女性化、长期取向、放纵/克制）；高语境与低语境是 Edward T. Hall 提出的概念，不属于 Hofstede 模型。故选 ABC。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "考研英语（一）试卷包含哪些题型？",
+      "aliases": [],
+      "options": [
+        "完形填空",
+        "阅读理解与新题型",
+        "英译汉长句",
+        "应用文与短文写作"
+      ],
+      "answer": "ABCD",
+      "explanation": "考研英语（一）100 分包含完形填空 10 分、阅读理解四篇 40 分、新题型 10 分、英译汉（5 个划线长句）10 分、写作（小作文应用文 10 分 + 大作文 20 分）30 分，四项全部包含，故选 ABCD。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列哪些表达是地道的英语语块？",
+      "aliases": [],
+      "options": [
+        "play a pivotal role in",
+        "shed light on",
+        "take into account",
+        "make a discussion about"
+      ],
+      "answer": "ABC",
+      "explanation": "play a pivotal role in（起关键作用）、shed light on（阐明）、take into account（考虑到）都是高频地道搭配；D 不地道，discuss 是及物动词，应说 discuss sth 或 have a discussion about sth，故选 ABC。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列哪些词属于「熟词生义」的高考常考点？",
+      "aliases": [],
+      "options": [
+        "book 表「预订」",
+        "charge 表「指控/充电」",
+        "address 表「处理/演讲」",
+        "apple 表「水果」"
+      ],
+      "answer": "ABC",
+      "explanation": "book、charge、address 在特定语境下分别可表「预订、指控/充电、处理/演讲」，属熟词生义；apple 表「苹果」是其基本义，不构成生义。故选 ABC。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列关于强调句的说法，哪些正确？",
+      "aliases": [],
+      "options": [
+        "可强调主语、宾语和状语",
+        "不能强调谓语动词",
+        "去掉 It is/was 与 that 后剩余部分仍完整",
+        "that 可换为 which"
+      ],
+      "answer": "ABC",
+      "explanation": "强调句可强调主语、宾语、状语（A 对），不能强调谓语（强调谓语用 do/does/did，B 对），去掉框架后句子仍完整是判断标准（C 对）；引导词只用 that（指人可用 who），不能用 which（D 错）。故选 ABC。"
+    },
+    {
+      "type": "M",
+      "typeName": "多选题",
+      "stem": "下列哪些属于学术写作中的 hedging（缓和表达）？",
+      "aliases": [],
+      "options": [
+        "may suggest",
+        "tend to",
+        "is likely to",
+        "clearly demonstrate"
+      ],
+      "answer": "ABC",
+      "explanation": "may suggest、tend to、is likely to 都降低了断言强度，属 hedging；clearly demonstrate 是强化断言的 boosting，不属于缓和表达。故选 ABC。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "英语中共有 ____ 个元音字母（填写数字）。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：5。元音字母是 A、E、I、O、U 共五个；其余 21 个是辅音字母，Y 为半元音。注意「元音字母」与「元音音素（20 个）」不同。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "相对开音节的结构是「元音字母 + 辅音字母 + 不发音的 ____ 」。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：字母 e（不发音的 e）。如 cake、name、bike、home、use，末尾的 e 不发音，却使前面的元音字母读字母本身音（长音）。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "一般现在时中，主语为第三人称单数时，动词通常加 ____ 。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：-s 或 -es。一般加 -s（play→plays）；以 s/x/ch/sh/o 结尾加 -es（go→goes、watch→watches）；「辅音字母 + y」变 y 为 i 加 -es（study→studies）。have 的三单是 has。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "现在进行时的结构是「am/is/are + 动词 ____ 」。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：-ing（现在分词）。如 is reading、are playing。以不发音 e 结尾去 e 加 -ing（make→making）；重读闭音节末尾单辅音双写再加 -ing（run→running、swim→swimming）。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "There be 句型中，be 动词与后面最近的名词保持一致，称为 ____ 原则。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：就近原则。如 There is a book and two pens on the desk.，离 there 最近的是单数 a book，故用 is。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "「 buys / borrows 」中，与 for two weeks 连用时应把 borrow 改为延续性动词 ____ 。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：keep。borrow 是瞬间动作，不能与时间段 for two weeks 连用；现在完成时表「借了多久」用 have/has kept，如 I have kept the book for two weeks.。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "宾语从句一律使用 ____ 语序。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：陈述（主语在谓语前）。如 I don't know where he lives.，不能写成 where does he live。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "if 引导条件状语从句、主句用一般将来时时，从句要用 ____ 时表将来（主将从现）。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：一般现在。如 If it rains tomorrow, we will stay at home.，从句用 rains 而非 will rain。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "虚拟语气中，与过去事实相反的 if 从句用 had + ____ 。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：过去分词。如 If you had told me earlier, I would have helped you.；主句用 would have + 过去分词。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "强调句的基本框架是 It is/was + 被强调部分 + ____ + 其余部分。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：that（被强调部分指人时也可用 who）。如 It was Tom that/who broke the window.。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "英语中「花费」某人金钱、主语是物时，用动词 ____ 。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：cost。结构为 sth costs (sb) + 钱，如 The book cost me 20 yuan.；主语是人用 spend/pay，It takes sb + 时间 + to do。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "单词 impossible 中的否定前缀是 ____ 。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：im-。in- 在 b/m/p 前同化为 im-（impossible、immoral），在 l 前变 il-（illegal），在 r 前变 ir-（irregular）。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "希腊词根 graph 的含义是 ____ 。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：写（write）。如 biography（传记）、photograph（照片）、geography（地理）、autograph（亲笔签名）。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "表示「相关性」的学术名词是 correlation，它 ____ （能/不能）直接推出因果关系。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：不能。correlation does not imply causation；两变量共变可能由第三变量或巧合导致，确立因果需控制混杂与机制证据。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "Grice 合作原则中，故意违反某条准则所产生的言外之意称为 ____ 。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：会话含义（conversational implicature）。如问「要 coffee 吗」答「我带了茶」，违反关系准则，隐含「没有咖啡」。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "严复提出的译事三难是「信、达、 ____ 」。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：雅。即 faithfulness（忠实）、expressiveness（通顺）、elegance（典雅），出自《天演论·译例言》。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "Hall 把文化分为高语境文化与 ____ 语境文化。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：低（low-context）。高语境依赖语境与内隐共识，低语境靠明确语言编码传达信息。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "文学术语中，前文埋下暗示后续情节的线索称为 ____ 。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：伏笔（foreshadowing）。与之相对，倒叙为 flashback，象征为 symbolism，戏剧反讽为 dramatic irony。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "英国文学史上《哈姆雷特》的作者是 ____ 。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：William Shakespeare（威廉·莎士比亚）。《哈姆雷特》与《奥赛罗》《李尔王》《麦克白》并称四大悲剧。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "英语中表示「……的数量」用 the number of，其谓语用 ____ 数。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：单。如 The number of students is 50.；而 a number of（许多）接复数谓语：A number of students are absent."
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "现在完成时与 for/since 连用时，谓语必须使用 ____ 动词。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：延续性。如 have kept、have lived、have been；瞬间动词 buy/borrow/die/join 须转换为 have/keep/be dead/be in。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "在宾语从句中，主句为过去时且从句表达客观真理时，从句仍用 ____ 时。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：一般现在。如 The teacher told us that the earth moves around the sun.，不受主句过去时影响。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "「越努力，越幸运」可译为 The harder you work, ____ luckier you will be.",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：the。「The + 比较级..., the + 比较级...」结构后半句也须带 the：The harder you work, the luckier you will be."
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "英语中「球类运动前不加冠词、西洋乐器前加 the」，因此 play ____ basketball、play ____ piano（填 / 或 the）。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：第一空不填（/），第二空填 the。即 play basketball、play the piano；同类 play football / play the guitar。"
+    },
+    {
+      "type": "F",
+      "typeName": "填空题",
+      "stem": "语音学中，能区别意义的最小语音单位称为 ____ 。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "答案：音位（phoneme）。如 pin/bin 构成最小对立对，证明 /p/ 与 /b/ 是不同音位；同一音位在不同语境的具体实现叫音位变体（allophone）。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请简述 a 与 an 的用法区别，并各举一个容易出错的例子。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：a 用在以辅音音素开头的词前，an 用在以元音音素开头的词前，判断依据是读音而非字母。例：a book、a university（u 读 /juː/，辅音音素开头，用 a 而非 an）；an apple、an hour（h 不发音，以元音音素 /aʊ/ 开头，用 an 而非 a）。若名词前有形容词，则看形容词读音：a good apple、an old man。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请比较一般过去时与现在完成时的区别，并各举一例。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：一般过去时只陈述过去某时发生的动作，与现在没有联系，常配 yesterday、last week、...ago、in 2020 等具体过去时间状语，如 I saw this film yesterday.；现在完成时强调过去动作对现在的影响或持续到现在的状态，不配具体过去时间点，常配 already、yet、just、for、since、so far，如 I have seen this film, so I don't need to see it again.。此外 have been to（去过已回）与 have gone to（去了未回）也须区分。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请说明被动语态的基本结构，并写出一般现在时、一般过去时和含情态动词的被动形式（各举一例）。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：被动语态表示主语是动作承受者，基本结构为 be + 过去分词（+ by + 执行者），be 随时态与人称变化，过去分词不变。一般现在时：am/is/are + done，如 English is spoken here.；一般过去时：was/were + done，如 The bridge was built in 1990.；含情态动词：can/must/should be + done，如 The homework must be finished today.。不及物动词（happen、arrive、belong to）无被动语态。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请简述宾语从句的三要素，并说明为什么「I don't know where does he live」是错的。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：宾语从句三要素是引导词、语序、时态呼应。引导词：陈述用 that、一般疑问用 if/whether、特殊疑问用原疑问词；语序一律为陈述语序（主语在谓语前）；时态呼应：主句过去时从句退为过去范畴，但客观真理仍用一般现在时。I don't know where does he live 错在保留了疑问语序 does he live，应改为陈述语序 I don't know where he lives.。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请说明定语从句中用关系代词还是关系副词的判断方法，并举例。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：先分析定语从句是否缺主语或宾语：若缺主/宾/表语，用关系代词 that/which/who/whom/whose；若从句结构完整、不缺主要名词成分，且先行词是地点、时间、原因，则用关系副词 where/when/why（可分别还原为 in/at which、on which、for which）。例：This is the school where I studied.（studied 不及物，不缺宾语，用 where）vs This is the school which I visited.（visited 缺宾语，用 which）。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请写出与现在、过去、将来事实相反的 if 虚拟条件句三种基本形式，各举一例。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：①与现在相反：if 从句过去式（be 用 were），主句 would/could/might + 动词原形，如 If I were you, I would accept it.；②与过去相反：if 从句 had done，主句 would/could/might + have done，如 If you had told me, I would have helped you.；③与将来相反（可能性极小）：if 从句过去式 / were to do / should do，主句 would/could/might + 动词原形，如 If it should rain tomorrow, we would cancel the trip.。核心是「时间往后退一格」。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请简述 spend / cost / take / pay 四个「花费」动词的主语与搭配区别。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：①spend 主语是人：spend time/money on sth 或 (in) doing sth；②cost 主语是物：sth costs (sb) + 钱，不用于时间；③take 常用 It takes/took sb + 时间 + to do sth；④pay 主语是人：pay + 钱 + for sth。口诀「人 spend、物 cost、It take、人 pay for」。例：I spent 20 yuan on the book. = The book cost me 20 yuan. = It took me an hour to read it. = I paid 20 yuan for the book."
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请举例说明 What 引导感叹句与 How 引导感叹句的区别。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：What 修饰名词或名词短语，How 修饰形容词或副词。判断方法是去掉主语与谓语后看剩余部分的中心词：中心词是名词用 What（What a beautiful city it is! / What bad weather it is!），中心词是形容词或副词用 How（How beautiful the city is! / How fast he runs!）。口诀「What 提名词，How 提形副」。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请说明 too...to...、so...that... 与 enough to 三种句型的转换关系并举例。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：三者可表达相近的「太……不能 / 足够……能」含义：He is too young to go to school. = He is so young that he can't go to school. = He is not old enough to go to school.。注意 enough 修饰形容词时后置（old enough），修饰名词时前置（enough money）；so...that 后接完整从句，too...to 后接动词原形且本身含否定意义。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请列举并简要解释英语中三类「主动表被动」的常见情况。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：①need/want/require + doing = to be done，如 The room needs cleaning. = needs to be cleaned.；②be worth doing，如 The film is worth seeing.（不能说 worth being seen）；③描述主语固有属性时，某些动词以主动形式表被动，常配 well/easily/smoothly，如 The book sells well.、The pen writes smoothly.、The door won't open.。这三类均无被动标记却表达被动语义，是高考与考研高频考点。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请简述英语阅读中「细节题」与「推理判断题」的解题差别。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：细节题（According to the passage、Which of the following is true）答案在原文有直接依据，用题干关键词回原文定位并逐项比对，警惕偷换主语、数字、范围与无中生有；推理判断题（infer、imply、suggest、probably、attitude、purpose）答案不直接陈述，须基于原文事实合理推进一步，选表述克制、与全文主旨一致的选项，排除绝对化与过度引申。简言之：细节题「找原句」，推理题「推一步」。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请说明读后续写应如何保证与原文衔接，并列举两种语言描写手段。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：衔接上要先读原文圈出人物性格、物品、冲突与伏笔，再依据两段续写首句确定情节走向，让人物动作、情绪与结局呼应原文伏笔，并保持人称和时态（多为一般过去时）一致，不凭空引入新角色。语言手段：①动作分解（把动作拆成 2–3 个连续细节，如 He froze, his hands trembling, and took a deep breath.）；②心理描写（A wave of relief washed over him. / His heart pounded with fear.）；亦可辅以环境烘托与 with 复合结构。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请简述语法填空中有提示词与无提示词两类空的常见考点。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：有提示词需判断词性与形式：动词区分谓语（时态、语态、主谓一致）与非谓语（to do/doing/done/having done）；名词考单复数或词性转换；形容词副词考比较级、反义词、形副互换；代词考主宾格、物主、反身。无提示词通常填冠词（a/an/the）、介词（固定搭配或句法功能）、连词（并列/从属）、情态或助动词。分析句子成分定词性，再套语法规则定形式。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请解释语义学与语用学的区别，并各举一例。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：语义学（semantics）研究语言表达式脱离语境的字面意义、涵义与真值条件，如「The door is open」表示门处于打开状态；语用学（pragmatics）研究特定语境中说话人的真实意图与言外之意，如屋里很冷时说 The door is open，实际可能是在委婉请求「请关门」。前者关注「字面说了什么」，后者关注「在此场合意图什么」，涉及会话含义、言语行为、指示语与预设。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请简要说明 Hall 的高低语境文化理论及其对跨文化交际的启示。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：Hall 按信息对语境的依赖度划分文化：高语境文化（中国、日本、中东等）中，大量信息存在于语境、关系与内隐共识，沟通含蓄、重面子与言外之意；低语境文化（美国、德国、北欧等）中，信息主要靠明确语言编码，沟通直接、重契约与清晰。启示：与高语境对象交流需留意弦外之音、维护面子、避免过于直白的否定；与低语境对象交流应把要求与结论说清楚，避免含糊造成误解，且不以自身标准评判对方失礼或啰嗦。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请简述英汉语言在形合/意合与句法结构上的主要差异及其对翻译的影响。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：英语重形合（hypotaxis），靠连词、关系词、介词与形态标记显性连接，以主句为核心嵌套从句呈「树状」；汉语重意合（parataxis），靠语义与语序意会，按时间/逻辑顺序铺排呈「竹状」。此外英语主语突出、物称与被动多，汉语话题突出、人称与主动多。翻译时需拆分英语长句、补出或省去连接词、调整语序、把被动转为主动或无主句，使译文符合目标语习惯而非逐词硬对。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请简述严复「信达雅」与奈达「功能对等」的各自侧重。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：严复「信达雅」出自《天演论·译例言》，信指忠实原文、达指译文通顺、雅指文辞典雅，是中国近代译论对「忠实—通顺—文采」三重标准的概括，偏重文本与译文质量。奈达（Nida）的功能/动态对等属现代西方译学，强调译文读者对译文的反应与原文读者对原文的反应大体相近，侧重交际效果与接受者，允许在形式与结构上作较大调整。二者分别代表「文本中心」与「读者/功能中心」的侧重。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请说明什么是「related 不等于 causation」，并举例。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：相关性（correlation）仅表示两个变量存在共变关系，不能直接推出一个导致另一个（causation），因为可能存在第三变量（混杂因素）、反向因果或纯属巧合。例：夏季冰淇淋销量与溺水人数同时上升，并非吃冰淇淋导致溺水，而是「高温」这一第三变量同时推高两者。确立因果需满足时间先后、控制混杂并建立作用机制，这是学术阅读与批判性思维的核心原则。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请列举英语中三种常见的病句类型并给出修改方法。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：①comma splice（逗号拼接）：仅用逗号连接两个独立分句，应改为句号、分号或加连词（He came, he sat down → He came and sat down. / He came; he sat down.）；②dangling modifier（悬垂修饰语）：分词短语逻辑主语与主句主语不一致（Walking in the park, the tree looked beautiful → Walking in the park, I admired the tree.）；③faulty parallelism（并列失衡）：并列成分形式不一致（He likes reading, writing and to sing → ...and singing.）。此外还有主谓不一致、代词指代不明、冗余啰嗦等。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请简述 IMRaD 论文结构及各部分功能。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：IMRaD 是实证研究论文常用框架：Introduction（引言，交代背景、文献缺口、研究问题与假设）、Methods（方法，说明对象/数据、设计与分析工具，保证可复现）、Results（结果，客观呈现数据与统计发现，不掺解释）、Discussion（讨论，解释结果、与既有研究比较、指出局限与未来方向），另配 Abstract（摘要）与 References（参考文献）。部分学科把结果与讨论合并为 Results and Discussion。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请说明直接引语、转述（paraphrase）与概括（summary）的区别，并指出学术写作中避免抄袭的要点。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：直接引语（quotation）照录原文、加引号并标注页码，适合原话需精确分析时；转述（paraphrase）用自己的句式与措辞完整重述某一句或几句话的原意，仍须注明出处；概括（summary）用精炼语言提炼整段或全文要点，同样须标注。避免抄袭要做到：凡借用他人的观点、数据、措辞与结构均需注明来源；不能只替换几个词而保留原句骨架（patchwriting）；引用须与参考文献一一对应；引用自己已发表作品也需注意自我抄袭规范。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请比较 British English 与 American English 在拼写和词汇上的主要差异，各举两例。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：拼写上英式保留 -our、-re、-ise 与双 l（colour/center 对比 color/center、centre/center、organise/organize、traveller/traveler）；词汇上同一事物用词不同，如 autumn/fall（秋）、lift/elevator（电梯）、flat/apartment（公寓）、football/soccer（足球）、biscuit/cookie（饼干）、postcode/zip code（邮编）。两者均属标准英语，但同一篇写作中应保持拼写体系统一。"
+    },
+    {
+      "type": "S",
+      "typeName": "简答题",
+      "stem": "请简述莎士比亚体十四行诗与彼特拉克体十四行诗在行数与韵式上的区别。",
+      "aliases": [],
+      "options": [],
+      "answer": "",
+      "explanation": "解析：两者均为 14 行。莎士比亚体（English sonnet）由三个四行节加一个对句构成，韵式 ABAB CDCD EFEF GG，末对句常点题或反转；彼特拉克体（Petrarchan sonnet）由八行节与六行节构成，韵式 ABBAABBA CDECDE（或 CDCDCD），八行节提出问题或情境，六行节作答或转折。对应代表作分别见莎士比亚十四行诗与彼特拉克《歌集》。"
+    }
+  ]
+}
