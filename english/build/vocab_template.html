@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>英语全词库 · 单词智能体</title>
+<style>
+:root{
+  --bg:#f4f6fb;--bg2:#e9eef8;--card:#ffffff;--card2:#f8faff;--ink:#172033;--ink2:#4a5772;--ink3:#7c89a3;
+  --line:#e2e8f3;--brand:#3b5bdb;--brand2:#7048e8;--accent:#0ca678;--warn:#e8590c;--err:#e03131;
+  --chip:#edf2ff;--shadow:0 10px 30px rgba(30,46,90,.08);--shadow2:0 4px 14px rgba(30,46,90,.06);
+  --code:#f1f3f9;--grad:linear-gradient(135deg,#3b5bdb 0%,#7048e8 55%,#0ca678 100%);
+}
+[data-theme="dark"]{
+  --bg:#0f1420;--bg2:#151c2c;--card:#1a2233;--card2:#212b40;--ink:#eef2fb;--ink2:#c3cde0;--ink3:#8d9ab4;
+  --line:#2c3850;--brand:#7c9cff;--brand2:#b197fc;--accent:#38d9a9;--warn:#ffa94d;--err:#ff8787;
+  --chip:#263252;--shadow:0 12px 34px rgba(0,0,0,.4);--shadow2:0 4px 14px rgba(0,0,0,.28);
+  --code:#243047;--grad:linear-gradient(135deg,#4263eb 0%,#845ef7 55%,#20c997 100%);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;transition:background .25s,color .25s}
+a{color:var(--brand);text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{max-width:1220px;margin:0 auto;padding:0 20px 60px}
+header{background:var(--grad);color:#fff;padding:26px 0 22px;box-shadow:var(--shadow)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.18);display:grid;place-items:center;font-size:24px;font-weight:800;backdrop-filter:blur(6px)}
+h1{margin:0;font-size:23px;letter-spacing:.5px}
+.sub{font-size:12.5px;opacity:.9;margin-top:2px}
+.hdr-actions{display:flex;gap:8px;align-items:center}
+.hbtn{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);color:#fff;border-radius:10px;padding:7px 13px;font-size:13px;transition:.15s}
+.hbtn:hover{background:rgba(255,255,255,.26)}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px}
+.stat{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:8px 14px;min-width:130px}
+.stat b{display:block;font-size:20px;line-height:1.2}
+.stat span{font-size:11.5px;opacity:.9}
+nav{display:flex;gap:6px;margin-top:22px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+.tab{border:0;background:transparent;color:var(--ink2);padding:9px 16px;border-radius:10px;font-weight:600;font-size:14px;transition:.15s}
+.tab:hover{background:var(--chip);color:var(--ink)}
+.tab.on{background:var(--brand);color:#fff;box-shadow:var(--shadow2)}
+.panel{display:none;margin-top:22px}
+.panel.on{display:block}
+.searchbar{position:relative;display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 14px;box-shadow:var(--shadow2)}
+.searchbar:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,91,219,.14)}
+.searchbar input{flex:1;border:0;outline:0;background:transparent;font-size:16px;padding:6px 4px;min-width:0}
+.kbd{font-size:11px;color:var(--ink3);border:1px solid var(--line);border-radius:6px;padding:2px 6px;background:var(--card2)}
+.btn{border:0;border-radius:10px;padding:9px 16px;font-weight:600;background:var(--brand);color:#fff;transition:.15s;white-space:nowrap}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:var(--chip);color:var(--brand)}
+.btn.ok{background:var(--accent)}
+.btn.warn{background:var(--warn)}
+.hint{color:var(--ink3);font-size:13px;margin:10px 2px 14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.guess{background:var(--chip);color:var(--brand);border-radius:99px;padding:3px 11px;font-size:12.5px;border:0;transition:.15s}
+.guess:hover{background:var(--brand);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow2);padding:20px;margin-bottom:14px}
+.word-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.word{font-size:30px;font-weight:800;letter-spacing:.3px;color:var(--ink)}
+.phon{color:var(--ink3);font-size:15px;font-family:"Lucida Sans Unicode","Segoe UI",sans-serif}
+.icon-btn{border:1px solid var(--line);background:var(--card2);border-radius:9px;padding:4px 9px;font-size:13px;color:var(--ink2)}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0 12px}
+.tag{font-size:11.5px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--chip);color:var(--brand)}
+.tag.star{background:rgba(12,166,120,.14);color:var(--accent)}
+.def{font-size:16px;line-height:1.9;color:var(--ink);margin:6px 0 10px}
+.ex{margin:8px 0;padding:9px 13px;border-left:3px solid var(--brand);background:var(--card2);border-radius:0 9px 9px 0;font-size:13.5px;color:var(--ink2)}
+.meta-line{font-size:12.5px;color:var(--ink3)}
+.rel{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.rel button{border:1px solid var(--line);background:var(--card2);border-radius:8px;padding:3px 10px;font-size:12.5px;color:var(--brand)}
+.rel button:hover{background:var(--chip)}
+.empty{text-align:center;padding:44px 20px;color:var(--ink3)}
+.empty .big{font-size:40px;margin-bottom:8px}
+.levels{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+.lv{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;color:var(--ink2);transition:.15s}
+.lv.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.wcard{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:13px 15px;box-shadow:var(--shadow2);transition:.15s}
+.wcard:hover{border-color:var(--brand);transform:translateY(-1px)}
+.wcard .w{font-size:18px;font-weight:700;color:var(--ink)}
+.wcard .d{font-size:13px;color:var(--ink2);margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.wcard .m{font-size:11px;color:var(--ink3);margin-top:6px;display:flex;justify-content:space-between;gap:6px}
+.pager{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:18px;flex-wrap:wrap}
+.flash{max-width:660px;margin:0 auto;text-align:center}
+.flash-card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:44px 30px;min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.flash-word{font-size:40px;font-weight:800;letter-spacing:.5px}
+.flash-mean{font-size:18px;color:var(--ink2);line-height:1.8}
+.flash-actions{display:flex;gap:10px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+.quiz{max-width:720px;margin:0 auto}
+.q-stem{font-size:22px;font-weight:700;margin:8px 0 18px}
+.opts{display:grid;gap:9px}
+.opt{text-align:left;background:var(--card2);border:1px solid var(--line);border-radius:11px;padding:12px 16px;font-size:15px;transition:.15s}
+.opt:hover{border-color:var(--brand)}
+.opt.right{border-color:var(--accent);background:rgba(12,166,120,.14);color:var(--ink);font-weight:700}
+.opt.wrong{border-color:var(--err);background:rgba(224,49,49,.12);color:var(--ink)}
+.q-fb{margin-top:14px;padding:12px 15px;border-radius:11px;background:var(--chip);color:var(--ink2);font-size:13.5px}
+.kv{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.kv .stat{min-width:110px;background:var(--card);border:1px solid var(--line);color:var(--ink);box-shadow:none}
+.kv .stat b{color:var(--brand);font-size:19px}
+.kv .stat span{color:var(--ink3)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink3);font-weight:600}
+.affix-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;margin-top:10px}
+.affix{background:var(--card2);border:1px solid var(--line);border-radius:9px;padding:8px 11px;font-size:13px}
+.affix b{color:var(--brand);font-family:Consolas,monospace}
+footer{text-align:center;color:var(--ink3);font-size:12px;margin-top:36px;padding-top:18px;border-top:1px solid var(--line)}
+@media(max-width:640px){h1{font-size:19px}.word{font-size:25px}.flash-word{font-size:32px}.wrap{padding:0 12px 40px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">A</div>
+      <div>
+        <h1>英语全词库 · 单词智能体</h1>
+        <div class="sub">从小学到专八 / 四六级 / 考研 / 雅思托福 GRE，全英语词表离线可查</div>
+      </div>
+    </div>
+    <div class="hdr-actions">
+      <button class="hbtn" id="themeBtn">切换深色</button>
+      <button class="hbtn" id="exportBtn">导出词库</button>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats" id="topStats"></div>
+  </div>
+</header>
+<div class="wrap">
+  <nav>
+    <button class="tab on" data-tab="lookup">查词词典</button>
+    <button class="tab" data-tab="browse">分级词库</button>
+    <button class="tab" data-tab="flash">背单词</button>
+    <button class="tab" data-tab="quiz">词汇测验</button>
+    <button class="tab" data-tab="notebook">生词本 / 统计</button>
+    <button class="tab" data-tab="affix">词根词缀</button>
+  </nav>
+
+  <section class="panel on" id="p-lookup">
+    <div class="searchbar">
+      <input id="q" placeholder="输入英文单词、中文释义或词根，如 abandon / 能力 / unhappiness" autocomplete="off">
+      <span class="kbd">Ctrl K</span>
+      <button class="btn" id="goBtn">查词</button>
+    </div>
+    <div class="hint" id="guessBox"></div>
+    <div id="result"></div>
+  </section>
+
+  <section class="panel" id="p-browse">
+    <div class="levels" id="browseLevels"></div>
+    <div class="hint" id="browseInfo"></div>
+    <div class="grid" id="browseGrid"></div>
+    <div class="pager" id="browsePager"></div>
+  </section>
+
+  <section class="panel" id="p-flash">
+    <div class="levels" id="flashLevels"></div>
+    <div class="flash">
+      <div class="hint" id="flashInfo" style="justify-content:center"></div>
+      <div class="flash-card" id="flashCard"></div>
+      <div class="flash-actions" id="flashActions"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="p-quiz">
+    <div class="levels" id="quizLevels"></div>
+    <div class="card quiz">
+      <div class="hint" id="quizHead"></div>
+      <div class="q-stem" id="qStem"></div>
+      <div class="opts" id="qOpts"></div>
+      <div class="q-fb" id="qFb" style="display:none"></div>
+      <div class="flash-actions" id="quizActions"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="p-notebook">
+    <div class="kv" id="statBox"></div>
+    <div class="levels">
+      <button class="lv on" data-nb="fav">收藏单词</button>
+      <button class="lv" data-nb="wrong">错词本</button>
+      <button class="lv" data-nb="learned">已掌握</button>
+    </div>
+    <div class="grid" id="nbGrid"></div>
+    <div class="flash-actions" style="justify-content:flex-start">
+      <button class="btn ghost" id="clearNb">清空当前列表</button>
+      <button class="btn ghost" id="exportNb">导出生词本 CSV</button>
+    </div>
+  </section>
+
+  <section class="panel" id="p-affix">
+    <div class="card">
+      <h2 style="margin-top:0">常见词根词缀速查</h2>
+      <p class="meta-line">查词时，若单词不在核心释义库但收录于全英语词表，系统会自动拆解前后缀与词根，并推荐同根词。</p>
+      <h3>前缀（改变词义）</h3><div class="affix-grid" id="preGrid"></div>
+      <h3>后缀（改变词性）</h3><div class="affix-grid" id="sufGrid"></div>
+      <h3>常见词根</h3><div class="affix-grid" id="rootGrid"></div>
+    </div>
+  </section>
+
+  <footer>纯离线单文件 · JSON 知识库内嵌 · 数据来自公开开源词表（KyleBing/english-vocabulary、huang9987/-json-、cd155/collins-vocabulary、dwyl/english-words 等）</footer>
+</div>
+
+<script>
+/*__DATA__*/
+(function(){
+"use strict";
+const CORE = VOCAB_DATA.core.map(a=>({w:a[0],p:a[1]||"",d:a[2]||"",t:a[3]||[],c:a[4]||0,e:a[5]||[]}));
+const ALL_WORDS = VOCAB_DATA.all.split("\n");
+const META = VOCAB_DATA.meta;
+const coreMap = new Map();
+for(const e of CORE) coreMap.set(e.w, e);
+const allSet = new Set(ALL_WORDS);
+for(const e of CORE) allSet.add(e.w);
+const LEVELS = ["全部","小学","初中","高中","CET4","CET6","考研","IELTS","TOEFL","SAT","GRE","专四","专八","柯林斯"];
+const byLevel = {};
+for(const lv of LEVELS) byLevel[lv] = [];
+for(const e of CORE){
+  if(!e.d) continue;
+  byLevel["全部"].push(e);
+  for(const t of e.t) if(byLevel[t]) byLevel[t].push(e);
+}
+const PREFIX = [
+ ["un-","不、非、相反","unhappy, unable, unfair"],
+ ["in-/im-/il-/ir-","不、非","incomplete, impossible, illegal, irregular"],
+ ["dis-","不、否定、除去","disagree, discover, disappear"],
+ ["non-","不、非","nonprofit, nonsense"],
+ ["anti-","反对、抵抗","antiwar, antibody"],
+ ["re-","再、重新、回","return, rebuild, review"],
+ ["pre-","在…之前","preview, predict, prepare"],
+ ["post-","在…之后","postwar, postpone"],
+ ["fore-","在…前面","forecast, foresee"],
+ ["over-","过度、在上","overwork, overcome"],
+ ["under-","不足、在下","underpay, underline"],
+ ["mis-","错误、坏","mistake, misunderstand"],
+ ["co-/com-/con-","共同、一起","cooperate, combine, connect"],
+ ["sub-","在…下、次、亚","subway, subtitle, subway"],
+ ["inter-","在…之间、互相","international, interact"],
+ ["trans-","跨越、转变","transport, transform, translate"],
+ ["ex-","出、外、前任","export, exit, ex-president"],
+ ["en-/em-","使…进入、使成为","enable, enrich, employ"],
+ ["de-","向下、去除、否定","decrease, deforest, decode"],
+ ["anti-/counter-","反、对抗","counterpart, counterattack"],
+ ["auto-","自动、自身","automatic, autobiography"],
+ ["bi-/tri-/multi-","二、三、多","bicycle, triangle, multilingual"],
+ ["semi-","半","semiconductor, semifinal"],
+ ["tele-","远距离","telephone, telescope"],
+ ["micro-","微小","microscope, microphone"],
+ ["macro-","巨大、宏观","macroeconomics"],
+ ["super-/sur-","超、在上","supermarket, surpass"],
+ ["pro-","向前、支持","progress, promote"],
+ ["be-","使成为、加强","believe, become, beside"],
+ ["with-","向后、反对","withdraw, withstand"]
+];
+const SUFFIX = [
+ ["-s/-es","名词复数；动词三单","books, boxes, goes"],
+ ["-ed/-d","过去式/过去分词","worked, loved"],
+ ["-ing","现在分词/动名词","working, building"],
+ ["-er/-or","做…的人/物；比较级","teacher, actor, faster"],
+ ["-est","最高级","fastest, best"],
+ ["-ly","副词；形容词（如 friendly）","quickly, friendly"],
+ ["-ness","名词：性质、状态","happiness, kindness"],
+ ["-ment","名词：动作、结果","development, agreement"],
+ ["-tion/-sion/-ation","名词：动作、状态","education, decision, information"],
+ ["-er/-ence","名词：性质、行为","difference, patience"],
+ ["-ity/-ty","名词：性质、状态","ability, safety, quality"],
+ ["-able/-ible","形容词：可…的","comfortable, possible"],
+ ["-ful","形容词：充满…的","hopeful, careful"],
+ ["-less","形容词：无…的","hopeless, careless"],
+ ["-ous/-ious/-eous","形容词：具有…的","dangerous, curious"],
+ ["-al/-ial/-ual","形容词：…的","national, official, annual"],
+ ["-ive/-ative","形容词：有…倾向的","active, creative"],
+ ["-ic/-ical","形容词：…的","scientific, historical"],
+ ["-ize/-ise","动词：使…化","modernize, realize"],
+ ["-fy/-ify","动词：使…成为","simplify, identify"],
+ ["-en","动词：使…；形容词：…制的","strengthen, widen, golden"],
+ ["-ist","名词：…主义者/专家","scientist, artist"],
+ ["-ism","名词：主义、学说","capitalism, tourism"],
+ ["-ship","名词：状态、身份","friendship, leadership"],
+ ["-hood","名词：时期、状态","childhood, neighborhood"],
+ ["-dom","名词：领域、状态","freedom, kingdom"],
+ ["-ward(s)","副词/形容词：朝…方向","forward, backwards"],
+ ["-wise","副词：在…方面","otherwise, likewise"]
+];
+const ROOTS = [
+ ["aud/audit","听","audience, audit, auditorium"],
+ ["vis/vid","看","vision, video, visible"],
+ ["spec/spect","看","inspect, respect, spectacle"],
+ ["scrib/script","写","describe, manuscript, script"],
+ ["dict","说、命令","predict, dictionary, contradict"],
+ ["duc/duct","引导","educate, conduct, introduce"],
+ ["port","搬运","transport, export, report"],
+ ["rupt","断裂","interrupt, corrupt, erupt"],
+ ["struct","建造","structure, construct, destroy"],
+ ["tract","拉","attract, extract, contract"],
+ ["ject","投掷","project, reject, inject"],
+ ["mit/miss","送出","submit, mission, permit"],
+ ["pos/pon","放置","position, postpone, compose"],
+ ["ced/cess","行走","proceed, access, succeed"],
+ ["fer","带来、携带","transfer, refer, offer"],
+ ["vert/vers","转","convert, reverse, universe"],
+ ["form","形状、形成","transform, reform, inform"],
+ ["cap/cept/ceive","抓取、容纳","accept, receive, capable"],
+ ["tain/ten","持有、保持","contain, maintain, retain"],
+ ["clude","关闭","include, exclude, conclude"],
+ ["pel/puls","推","propel, pulse, repel"],
+ ["pend/pens","悬挂、称量、花费","depend, expensive, suspend"],
+ ["voc/vok","声音、叫","vocal, vocabulary, invoke"],
+ ["mem/mnem","记忆","memory, remember, mnemonic"],
+ ["mort","死","mortal, immortal, mortgage"],
+ ["vit/viv","生命","vital, survive, vivid"],
+ ["gen","产生、种族","generate, gene, generous"],
+ ["log/logue","说话、学问","logic, dialogue, biology"],
+ ["graph","写、图","photograph, autograph, graph"],
+ ["phil","爱","philosophy, philanthropy"],
+ ["anthrop","人类","anthropology, misanthrope"],
+ ["chron","时间","chronic, chronology"],
+ ["ann/enn","年","annual, anniversary"],
+ ["man/manu","手","manual, manufacture, manipulate"],
+ ["ped/pod","脚","pedal, pedestrian, tripod"],
+ ["cap/capit","头","capital, captain, decapitate"],
+ ["corp","身体","corporation, corpse, incorporate"],
+ ["terra/terr","地","territory, terrain, terrestrial"],
+ ["aqua","水","aquarium, aquatic"],
+ ["sol","太阳","solar, parasol"],
+ ["lun","月亮","lunar"],
+ ["luc/lum","光","lucid, illuminate, luminous"],
+ ["phot","光","photograph, photosynthesis"],
+ ["therm","热","thermal, thermometer"],
+ ["magn","大","magnify, magnificent"],
+ ["min","小","minor, minimize, minute"],
+ ["equ","相等","equal, equivalent, equipoise"],
+ ["bene","好","benefit, benevolent"],
+ ["mal","坏","malice, malfunction"],
+ ["eu","好、美","eulogy, euphoria"],
+ ["pan","全部","panorama, pandemic"],
+ ["omni","全部","omnipotent, omnivore"],
+ ["semi","半","semicircle, semiconductor"],
+ ["cent","百","century, centimeter"],
+ ["mill","千","millennium, million"],
+ ["kilo","千","kilometer, kilogram"]
+];
+
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const LS = {
+  get(k,d){ try{ const v=localStorage.getItem("ev_"+k); return v?JSON.parse(v):d; }catch(e){ return d; } },
+  set(k,v){ try{ localStorage.setItem("ev_"+k,JSON.stringify(v)); }catch(e){} }
+};
+let state = {
+  tab:"lookup", lv:"全部", page:0, flashLv:"CET4", flashIdx:0, flashFlip:false, flashDeck:[],
+  quizLv:"CET4", quizQ:null, quizAnswered:false, nb:"fav",
+  fav:LS.get("fav",[]), wrong:LS.get("wrong",[]), learned:LS.get("learned",[]),
+  stats:LS.get("stats",{answered:0,correct:0,flash:0})
+};
+function save(){ LS.set("fav",state.fav); LS.set("wrong",state.wrong); LS.set("learned",state.learned); LS.set("stats",state.stats); }
+function esc(s){ return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function speak(w){ try{ if(window.speechSynthesis){ window.speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(w); u.lang="en-US"; window.speechSynthesis.speak(u); } }catch(e){} }
+function tagHtml(e){ return (e.t||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("") + (e.c?`<span class="tag star">柯林斯 ${e.c} 星</span>`:""); }
+function cardHtml(e, compact){
+  const isFav = state.fav.includes(e.w);
+  if(compact){
+    return `<div class="wcard" data-word="${esc(e.w)}"><div class="w">${esc(e.w)}</div><div class="d">${esc(e.d||"已收录于全英语词表")}</div><div class="m"><span>${esc((e.t||[]).slice(0,3).join(" / ")||"全词表")}</span><button class="icon-btn" data-fav="${esc(e.w)}">${isFav?"★":"☆"}</button></div></div>`;
+  }
+  return `<div class="card">
+    <div class="word-head"><span class="word">${esc(e.w)}</span>
+      ${e.p?`<span class="phon">${esc(e.p)}</span>`:""}
+      <button class="icon-btn" data-say="${esc(e.w)}">朗读</button>
+      <button class="icon-btn" data-fav="${esc(e.w)}">${isFav?"★ 已收藏":"☆ 收藏"}</button>
+    </div>
+    <div class="tags">${tagHtml(e)}</div>
+    <div class="def">${esc(e.d||"暂无中文释义，收录于全英语词表")}</div>
+    ${(e.e||[]).length?e.e.map(x=>`<div class="ex">${esc(x)}</div>`).join(""):""}
+    ${relHtml(e)}
+  </div>`;
+}
+function relatedWords(e){
+  const out=[];
+  const w=e.w;
+  // 同根/同前缀派生词
+  const stem = w.length>5 ? w.slice(0, Math.max(4, w.length-4)) : w;
+  for(const x of CORE){
+    if(x.w===w) continue;
+    if(x.w.startsWith(stem) && x.w.length-stem.length<=5){ out.push(x.w); if(out.length>=8) break; }
+  }
+  return out;
+}
+function relHtml(e){
+  const rel=relatedWords(e);
+  return rel.length?`<div class="meta-line">相关词：</div><div class="rel">${rel.map(w=>`<button data-word="${esc(w)}">${esc(w)}</button>`).join("")}</div>`:"";
+}
+function morphCandidates(w){
+  const c=[];
+  if(w.endsWith("ies") && w.length>4) c.push(w.slice(0,-3)+"y");
+  if(w.endsWith("es") && w.length>4){ c.push(w.slice(0,-2)); c.push(w.slice(0,-1)); }
+  if(w.endsWith("s") && w.length>3) c.push(w.slice(0,-1));
+  if(w.endsWith("ied") && w.length>4) c.push(w.slice(0,-3)+"y");
+  if(w.endsWith("ed") && w.length>4){ c.push(w.slice(0,-2)); c.push(w.slice(0,-1)); const s=w.slice(0,-2); if(s.length>2 && s[s.length-1]===s[s.length-2]) c.push(s.slice(0,-1)); }
+  if(w.endsWith("ing") && w.length>5){ const s=w.slice(0,-3); c.push(s); c.push(s+"e"); if(s.length>2 && s[s.length-1]===s[s.length-2]) c.push(s.slice(0,-1)); }
+  if(w.endsWith("ly") && w.length>4){ c.push(w.slice(0,-2)); c.push(w.slice(0,-1)); }
+  if(w.endsWith("er") && w.length>4){ c.push(w.slice(0,-2)); c.push(w.slice(0,-1)); }
+  if(w.endsWith("est") && w.length>5){ c.push(w.slice(0,-3)); c.push(w.slice(0,-2)); }
+  if(w.endsWith("ness") && w.length>6) c.push(w.slice(0,-4));
+  if(w.endsWith("ment") && w.length>6) c.push(w.slice(0,-4));
+  if(w.endsWith("ful") && w.length>5) c.push(w.slice(0,-3));
+  if(w.endsWith("less") && w.length>6) c.push(w.slice(0,-4));
+  return [...new Set(c)].filter(x=>x.length>=2);
+}
+function analyzeAffix(w){
+  const parts=[];
+  for(const [p,mean] of PREFIX){
+    const bare=p.replace(/\//g,"|").split("|").map(x=>x.replace(/-$/,""));
+    for(const q of bare){ if(w.startsWith(q) && w.length-q.length>=3){ parts.push({k:q+"-",v:mean,rest:w.slice(q.length)}); break; } }
+  }
+  for(const [s,mean] of SUFFIX){
+    const bare=s.split("/").map(x=>x.replace(/^-/,""));
+    for(const q of bare){ if(w.endsWith(q) && w.length-q.length>=3){ parts.push({k:"-"+q,v:mean,rest:w.slice(0,w.length-q.length)}); break; } }
+  }
+  for(const [r,mean] of ROOTS){
+    const arr=r.split("/");
+    for(const q of arr){ if(w.includes(q) && q.length>=3){ parts.push({k:q,v:"词根「"+mean+"」"}); break; } }
+  }
+  return parts.slice(0,5);
+}
+function doLookup(raw){
+  const q = (raw||"").trim();
+  const box = $("#result");
+  if(!q){ box.innerHTML=`<div class="empty"><div class="big">📖</div>输入任意英语单词、中文释义或词根开始查询</div>`; return; }
+  const w = q.toLowerCase().replace(/^[^a-z]*/,"").replace(/[^a-z'-]*$/,"");
+  if(w && coreMap.has(w)){ box.innerHTML = cardHtml(coreMap.get(w)); return; }
+  // 词形还原
+  if(w){
+    for(const cand of morphCandidates(w)){
+      if(coreMap.has(cand)){
+        const e=coreMap.get(cand);
+        box.innerHTML = `<div class="card" style="border-left:4px solid var(--accent)"><div class="meta-line">词形变化：<b>${esc(w)}</b> → 词元 <b>${esc(cand)}</b></div></div>` + cardHtml(e);
+        return;
+      }
+    }
+  }
+  // 中文释义 / 任意子串搜索
+  const zh = /[\u4e00-\u9fff]/.test(q);
+  let hits = [];
+  if(zh){
+    hits = CORE.filter(e=>e.d.includes(q)).slice(0,60);
+  } else if(w){
+    hits = CORE.filter(e=>e.w.startsWith(w)).sort((a,b)=>a.w.length-b.w.length || b.c-a.c).slice(0,60);
+    if(!hits.length) hits = CORE.filter(e=>e.w.includes(w)).slice(0,40);
+  }
+  if(hits.length){
+    box.innerHTML = `<div class="hint">匹配到 ${hits.length} 个词条${hits.length===60?"（仅显示前 60 条）":""}</div>` + hits.map(e=>cardHtml(e,true)).join("");
+    return;
+  }
+  // 全词表命中：给构词分析 + 相关词
+  const aff = w?analyzeAffix(w):[];
+  const inAll = w && allSet.has(w);
+  const similar = w ? CORE.filter(e=>e.w.startsWith(w.slice(0,Math.max(3,Math.min(5,w.length))))).slice(0,8).map(e=>e.w) : [];
+  let html = `<div class="card">
+    <div class="word-head"><span class="word">${esc(q)}</span>${inAll?`<span class="tag star">已收录于全英语词表</span>`:`<span class="tag">未收录</span>`}</div>
+    <div class="def">${inAll?"这是英语词表中的规范英文单词，但当前开源分级词典未提供其中文释义。":"未在词库中找到该词。"}</div>
+    ${aff.length?`<div class="meta-line">构词拆解：</div><div class="rel">${aff.map(a=>`<span class="tag">${esc(a.k)} ${esc(a.v)}</span>`).join("")}</div>`:""}
+    ${similar.length?`<div class="meta-line" style="margin-top:12px">拼写相近的词：</div><div class="rel">${similar.map(x=>`<button data-word="${esc(x)}">${esc(x)}</button>`).join("")}</div>`:""}
+  </div>`;
+  box.innerHTML = html;
+}
+function renderGuess(){
+  const pool = byLevel["CET4"].length?byLevel["CET4"]:CORE;
+  const picks = shuffle(pool).slice(0,6).map(e=>e.w);
+  $("#guessBox").innerHTML = `<span>猜你想搜：</span>` + picks.map(w=>`<button class="guess" data-word="${esc(w)}">${esc(w)}</button>`).join("");
+}
+function renderBrowse(){
+  const arr = byLevel[state.lv] || [];
+  const per=48, pages=Math.max(1,Math.ceil(arr.length/per));
+  if(state.page>=pages) state.page=0;
+  const slice=arr.slice(state.page*per,(state.page+1)*per);
+  $("#browseInfo").innerHTML = `<b>${esc(state.lv)}</b>：共 ${arr.length} 个带释义词条 · 第 ${state.page+1}/${pages} 页`;
+  $("#browseGrid").innerHTML = slice.map(e=>cardHtml(e,true)).join("") || `<div class="empty">该分类暂无词条</div>`;
+  $("#browsePager").innerHTML = arr.length?`<button class="btn ghost" id="prevP">上一页</button><span>第 ${state.page+1} / ${pages} 页</span><button class="btn ghost" id="nextP">下一页</button>`:"";
+  const p=$("#prevP"), n=$("#nextP");
+  if(p) p.onclick=()=>{state.page=Math.max(0,state.page-1);renderBrowse();};
+  if(n) n.onclick=()=>{state.page=Math.min(pages-1,state.page+1);renderBrowse();};
+}
+function levelButtons(el, cur, attr){
+  el.innerHTML = LEVELS.filter(lv=>lv==="全部"||byLevel[lv].length>0).map(lv=>`<button class="lv ${lv===cur?"on":""}" ${attr}="${esc(lv)}">${esc(lv)} <span style="opacity:.7;font-size:11px">${byLevel[lv].length}</span></button>`).join("");
+}
+function renderFlash(){
+  const arr = byLevel[state.flashLv];
+  if(!arr || !arr.length){ $("#flashCard").innerHTML=`<div class="empty">该级别暂无词条</div>`; $("#flashActions").innerHTML=""; return; }
+  if(state.flashDeck.length!==arr.length || state.flashDeck[0]!==state.flashLv){
+    state.flashDeck = [state.flashLv, ...shuffle(arr).map(e=>e.w)];
+    state.flashIdx = 1;
+    state.flashFlip = false;
+  }
+  const w = state.flashDeck[state.flashIdx] || state.flashDeck[1];
+  const e = coreMap.get(w);
+  $("#flashInfo").innerHTML = `${esc(state.flashLv)} · 第 ${(state.flashIdx)/(state.flashDeck.length-1)} / ${state.flashDeck.length-1} 张 · 空格翻卡，1 认识，2 不认识`;
+  if(!state.flashFlip){
+    $("#flashCard").innerHTML = `<div class="flash-word">${esc(e.w)}</div>${e.p?`<div class="phon">${esc(e.p)}</div>`:""}<button class="icon-btn" data-say="${esc(e.w)}">朗读</button><div class="meta-line">按空格或点击「显示释义」</div>`;
+    $("#flashActions").innerHTML = `<button class="btn" id="flipBtn">显示释义</button>`;
+    $("#flipBtn").onclick=()=>{state.flashFlip=true;state.stats.flash++;save();renderFlash();};
+  } else {
+    $("#flashCard").innerHTML = `<div class="flash-word">${esc(e.w)}</div><div class="flash-mean">${esc(e.d)}</div><div class="tags" style="justify-content:center">${tagHtml(e)}</div>`;
+    $("#flashActions").innerHTML = `<button class="btn warn" id="noBtn">2 不认识</button><button class="btn ok" id="yesBtn">1 认识</button>`;
+    $("#noBtn").onclick=()=>markFlash(false);
+    $("#yesBtn").onclick=()=>markFlash(true);
+  }
+}
+function markFlash(ok){
+  const w = state.flashDeck[state.flashIdx];
+  if(ok){ if(!state.learned.includes(w)) state.learned.push(w); state.fav=state.fav.filter(x=>x!==w); }
+  else { if(!state.wrong.includes(w)) state.wrong.push(w); }
+  save();
+  state.flashIdx++;
+  if(state.flashIdx>=state.flashDeck.length){ state.flashDeck=[]; }
+  state.flashFlip=false;
+  renderFlash();
+}
+function newQuiz(){
+  const pool = byLevel[state.quizLv].filter(e=>e.w.length>=3 && e.d.length>=2);
+  if(!pool.length){ $("#qStem").textContent="该级别暂无题目"; $("#qOpts").innerHTML=""; return; }
+  const zh2en = Math.random()<0.5;
+  const right = pool[Math.floor(Math.random()*pool.length)];
+  const distract = shuffle(pool.filter(e=>e.w!==right.w)).slice(0,3);
+  const opts = shuffle([right,...distract]);
+  state.quizQ = {right, zh2en, opts};
+  state.quizAnswered = false;
+  $("#quizHead").innerHTML = `<b>${esc(state.quizLv)}</b> · ${zh2en?"根据中文选英文":"根据英文选中文"} · 已答 ${state.stats.answered} 题，正确率 ${state.stats.answered?Math.round(state.stats.correct/state.stats.answered*100):0}%`;
+  $("#qStem").innerHTML = zh2en ? `「${esc(right.d.split(/[；;]/)[0])}」对应的单词是？` : `「${esc(right.w)}」的意思是？`;
+  $("#qOpts").innerHTML = opts.map((e,i)=>`<button class="opt" data-i="${i}">${esc(zh2en?e.w:e.d)}</button>`).join("");
+  $("#qFb").style.display="none";
+  $("#quizActions").innerHTML = `<button class="btn ghost" id="skipQ">换一题</button>`;
+  $("#skipQ").onclick=newQuiz;
+  $$("#qOpts .opt").forEach((b,i)=>b.onclick=()=>answerQuiz(i));
+}
+function answerQuiz(i){
+  if(state.quizAnswered) return;
+  state.quizAnswered=true;
+  const {right,zh2en,opts}=state.quizQ;
+  const ok = opts[i].w===right.w;
+  state.stats.answered++; if(ok) state.stats.correct++;
+  if(!ok && !state.wrong.includes(right.w)) state.wrong.push(right.w);
+  save();
+  $$("#qOpts .opt").forEach((b,j)=>{
+    if(opts[j].w===right.w) b.classList.add("right");
+    else if(j===i) b.classList.add("wrong");
+  });
+  $("#qFb").style.display="block";
+  $("#qFb").innerHTML = `${ok?"✅ 回答正确":"❌ 回答错误"} · <b>${esc(right.w)}</b> ${esc(right.p)}：${esc(right.d)}`;
+  $("#quizActions").innerHTML = `<button class="btn" id="nextQ">下一题</button>`;
+  $("#nextQ").onclick=newQuiz;
+}
+function renderNotebook(){
+  const arr = state[state.nb].map(w=>coreMap.get(w)).filter(Boolean);
+  $("#statBox").innerHTML = [
+    ["总题目与知识点", META.coreCount.toLocaleString()+" 核心词"],
+    ["全英语词表", META.allWordCount.toLocaleString()+" 词"],
+    ["累计答题", state.stats.answered],
+    ["答题正确率", state.stats.answered?Math.round(state.stats.correct/state.stats.answered*100)+"%":"0%"],
+    ["收藏 / 错词 / 已掌握", `${state.fav.length} / ${state.wrong.length} / ${state.learned.length}`]
+  ].map(([k,v])=>`<div class="stat"><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join("");
+  $("#nbGrid").innerHTML = arr.length?arr.map(e=>cardHtml(e,true)).join(""):`<div class="empty">这里还没有单词</div>`;
+}
+function renderAffix(){
+  const mk = arr => arr.map(([k,v,ex])=>`<div class="affix"><b>${esc(k)}</b> ${esc(v)}<div style="color:var(--ink3);font-size:11.5px">${esc(ex)}</div></div>`).join("");
+  $("#preGrid").innerHTML=mk(PREFIX);
+  $("#sufGrid").innerHTML=mk(SUFFIX);
+  $("#rootGrid").innerHTML=mk(ROOTS);
+}
+function renderTop(){
+  $("#topStats").innerHTML = [
+    [META.allWordCount.toLocaleString(),"全英语词表（含派生/专业词）"],
+    [META.coreCount.toLocaleString(),"核心带释义词条"],
+    [Object.keys(META.levels||{}).length,"分级标签（四六级/考研等）"],
+    ["100%","纯离线单文件"]
+  ].map(([v,k])=>`<div class="stat"><b>${v}</b><span>${k}</span></div>`).join("");
+}
+function switchTab(t){
+  state.tab=t;
+  $$(".tab").forEach(b=>b.classList.toggle("on",b.dataset.tab===t));
+  $$(".panel").forEach(p=>p.classList.toggle("on",p.id==="p-"+t));
+  if(t==="browse") renderBrowse();
+  if(t==="flash") renderFlash();
+  if(t==="quiz" && !state.quizQ) newQuiz();
+  if(t==="notebook") renderNotebook();
+}
+function applyTheme(){
+  const dark = LS.get("dark",false);
+  document.documentElement.dataset.theme = dark?"dark":"light";
+  $("#themeBtn").textContent = dark?"切换浅色":"切换深色";
+}
+// 全局点击委托
+document.addEventListener("click",ev=>{
+  const t=ev.target.closest("[data-word],[data-fav],[data-say],.tab,.lv,[data-nb]");
+  if(!t) return;
+  if(t.dataset.tab){ switchTab(t.dataset.tab); return; }
+  if(t.dataset.lv){ state.lv=t.dataset.lv; state.page=0; levelButtons($("#browseLevels"),state.lv,"data-lv"); renderBrowse(); return; }
+  if(t.dataset.flashLv){ state.flashLv=t.dataset.flashLv; state.flashDeck=[]; levelButtons($("#flashLevels"),state.flashLv,"data-flashLv"); renderFlash(); return; }
+  if(t.dataset.quizLv){ state.quizLv=t.dataset.quizLv; state.quizQ=null; levelButtons($("#quizLevels"),state.quizLv,"data-quizLv"); newQuiz(); return; }
+  if(t.dataset.nb){ state.nb=t.dataset.nb; $$("[data-nb]").forEach(b=>b.classList.toggle("on",b.dataset.nb===state.nb)); renderNotebook(); return; }
+  if(t.dataset.say){ speak(t.dataset.say); return; }
+  if(t.dataset.fav){
+    const w=t.dataset.fav;
+    if(state.fav.includes(w)) state.fav=state.fav.filter(x=>x!==w); else state.fav.push(w);
+    save();
+    $("#result").innerHTML=cardHtml(coreMap.get(w)||{w,d:"",t:[]});
+    renderNotebook(); return;
+  }
+  if(t.dataset.word){
+    $("#q").value=t.dataset.word; switchTab("lookup"); doLookup(t.dataset.word); return;
+  }
+});
+$("#goBtn").onclick=()=>doLookup($("#q").value);
+$("#q").addEventListener("keydown",e=>{ if(e.key==="Enter") doLookup(e.target.value); });
+$("#q").addEventListener("input",e=>{ const v=e.target.value.trim(); if(v.length>=2) doLookup(v); });
+document.addEventListener("keydown",e=>{
+  if((e.ctrlKey||e.metaKey) && e.key.toLowerCase()==="k"){ e.preventDefault(); switchTab("lookup"); $("#q").focus(); $("#q").select(); }
+  if(e.key==="Escape" && state.tab==="lookup"){ $("#q").value=""; doLookup(""); }
+  if(state.tab==="flash" && !state.flashFlip && e.code==="Space"){ e.preventDefault(); $("#flipBtn") && $("#flipBtn").click(); }
+  if(state.tab==="flash" && state.flashFlip && e.key==="1"){ $("#yesBtn") && $("#yesBtn").click(); }
+  if(state.tab==="flash" && state.flashFlip && e.key==="2"){ $("#noBtn") && $("#noBtn").click(); }
+});
+$("#themeBtn").onclick=()=>{ LS.set("dark",!LS.get("dark",false)); applyTheme(); };
+$("#exportBtn").onclick=()=>{
+  const blob=new Blob([JSON.stringify({meta:META,words:CORE})],{type:"application/json"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="english_vocab.json"; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+$("#exportNb").onclick=()=>{
+  const rows=[["word","phonetic","definition","tags","list"]];
+  for(const k of ["fav","wrong","learned"]) for(const w of state[k]){ const e=coreMap.get(w); if(e) rows.push([e.w,e.p,e.d,(e.t||[]).join("/"),k]); }
+  const csv="\ufeff"+rows.map(r=>r.map(x=>'"'+String(x==null?"":x).replace(/"/g,'""')+'"').join(",")).join("\n");
+  const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="my_wordbook.csv"; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+$("#clearNb").onclick=()=>{ state[state.nb]=[]; save(); renderNotebook(); };
+applyTheme(); renderTop(); renderGuess(); renderAffix();
+levelButtons($("#browseLevels"),state.lv,"data-lv");
+levelButtons($("#flashLevels"),state.flashLv,"data-flashLv");
+levelButtons($("#quizLevels"),state.quizLv,"data-quizLv");
+doLookup("");
+})();
+</script>
+</body>
+</html>

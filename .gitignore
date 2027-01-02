@@ -20,6 +20,9 @@ build/*.sln
 build/*.vcxproj*
 build/windows-release/
 
+# 抓取的原始词表缓存（体积大，可由 build 脚本重新下载）
+english/build/raw/
+
 # 生成中的临时数据
 build/_bank_fix.txt
 build/_new_points.txt
